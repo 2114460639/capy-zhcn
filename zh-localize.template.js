@@ -34,7 +34,7 @@
   var ATTR_PREFIX = [
     ['Earlier plan · ', '之前的计划 · '],
     ['Tasks · ', '任务 · '],
-    ['Threads · ', '线程 · ']
+    ['Threads · ', '会话 · ']
   ];
 
   // 这些文案出现在普通 div/span 里（不在 CHROME_SEL 语义元素内），但确属界面文案
@@ -50,7 +50,13 @@
     if (!text) return '';
     if (Object.prototype.hasOwnProperty.call(DICT, text)) return DICT[text];
     var collapsed = text.replace(/\s+/g, ' ').trim();
-    return Object.prototype.hasOwnProperty.call(DICT, collapsed) ? DICT[collapsed] : '';
+    if (Object.prototype.hasOwnProperty.call(DICT, collapsed)) return DICT[collapsed];
+    // 应用常在动态拼接的句尾附加标点，精确匹配失败时去掉尾部标点再试一次
+    var stripped = collapsed.replace(/[.,;:!?、，。；：]+$/, '').trim();
+    if (stripped && stripped !== collapsed && Object.prototype.hasOwnProperty.call(DICT, stripped)) {
+      return DICT[stripped];
+    }
+    return '';
   }
 
   // 活动汇总标签（如 "Edited files, ran scripts"）首字母会被应用大写，词典键统一用小写
@@ -65,6 +71,13 @@
   function trInner(s) {
     var z = lookup(s);
     return z || s;
+  }
+
+  // "4m 26s" / "1h 2m" 这类耗时片段转中文
+  function timeZh(s) {
+    var m = s.match(/^(?:(\d+)\s*h)?\s*(?:(\d+)\s*m)?\s*(?:(\d+)\s*s)?$/i);
+    if (!m || (!m[1] && !m[2] && !m[3])) return '';
+    return (m[1] ? m[1] + ' 小时' : '') + (m[2] ? m[2] + ' 分' : '') + (m[3] ? m[3] + ' 秒' : '');
   }
 
   var MONTHS = {
@@ -82,7 +95,7 @@
     [/^Edit shortcut for (.+)$/, function (m) { return '编辑快捷键：' + trInner(m[1]); }],
     [/^Actions for (.+)$/, function (m) { return '操作：' + trInner(m[1]); }],
     [/^Threads from (.+), (Desktop app|Slack)$/, function (m) {
-      return '来自' + trInner(m[1]) + '的线程（' + trInner(m[2]) + '）';
+      return '来自' + trInner(m[1]) + '的会话（' + trInner(m[2]) + '）';
     }],
     [/^(Mentioned you|Failed|Pull request merged|Review finished), (Desktop app|Slack)$/, function (m) {
       return trInner(m[1]) + '（' + trInner(m[2]) + '）';
@@ -115,6 +128,25 @@
       var inner = trInner(m[1]);
       if (inner === m[1]) return '';
       return '使用「' + inner + '」';
+    }],
+    [/^Worked for (.+)$/, function (m) {
+      return '工作了 ' + (timeZh(m[1]) || m[1]);
+    }],
+    [/^Ran for (.+)$/, function (m) {
+      return '运行了 ' + (timeZh(m[1]) || m[1]);
+    }],
+    [/^Access on (.+)$/, function (m) {
+      return '对 ' + m[1] + ' 的访问权限';
+    }],
+    [/^Device grants for (.+?) live in its settings\. Everything runs under your local git identity$/, function (m) {
+      return m[1] + ' 的设备授权位于其设置中。所有操作都以你的本地 git 身份运行。';
+    }],
+    [/^Serves models nothing else serves, except (.+) models$/, function (m) {
+      return '提供其他来源没有的模型（' + m[1] + ' 模型除外）';
+    }],
+    [/^Sort by (.+)$/, function (m) {
+      var inner = trInner(m[1]);
+      return inner === m[1] ? '' : '按' + inner + '排序';
     }]
   ];
 
@@ -124,7 +156,7 @@
     [/^(\d+)\s*(?:m|min|mins|minutes?)$/i, '$1 分钟'],
     [/^(\d+)\s*(?:h|hr|hrs|hours?)$/i, '$1 小时'],
     [/^(\d+)\s*(?:d|days?)$/i, '$1 天'],
-    [/^(\d+)\s*threads?$/i, '$1 个线程'],
+    [/^(\d+)\s*threads?$/i, '$1 个会话'],
     [/^(\d+)\s*files?$/i, '$1 个文件'],
     [/^(\d+)\s*selected$/i, '已选 $1 项'],
     [/^(\d+)\s*left$/i, '还剩 $1 项'],
