@@ -1,0 +1,14 @@
+{
+  "name": "capy-zh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Capy 桌面版简体中文界面翻译层（运行时 DOM 翻译，不改应用逻辑）",
+  "license": "MIT",
+  "scripts": {
+    "extract": "node extract-candidates.cjs",
+    "build": "node zh-build.cjs",
+    "apply": "node install-zh.cjs",
+    "check": "node check-status.cjs",
+    "restore": "node restore-zh.cjs"
+  }
+}
