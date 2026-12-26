@@ -31,7 +31,9 @@ Capy 桌面版是 Electron 应用：界面是本地 `resources/renderer` 下的 
 
 ```text
 capy-zh/
-├─ zh-dict.json              # 渲染层词典：英文原文 → 中文（当前 1200+ 条）
+├─ dict-base.json            # 渲染层底稿词典：批量收录的全量词条（8524 条）
+├─ zh-dict.json              # 渲染层人工校订词典：优先于底稿（1249 条）
+├─ dict-override.json        # 渲染层质量修正层：优先级最高（160 条）
 ├─ zh-localize.template.js   # 渲染层模板（占位符 __DICT__）
 ├─ zh-localize.js            # 渲染层构建产物，安装时复制到应用目录
 ├─ zh-main.dict.json         # 主进程词典：托盘/菜单/对话框/通知（当前 60+ 条）
@@ -39,7 +41,7 @@ capy-zh/
 ├─ zh-main-patch.js          # 主进程补丁构建产物，安装时打进 app.asar
 ├─ asar-tool.cjs             # 极简 asar 读写（解包 / 重打包，无第三方依赖）
 ├─ locales/zh-CN.pak         # Electron 45.3.3 官方简体中文语言包
-├─ zh-build.cjs              # 模板 + 词典 → zh-localize.js / zh-main-patch.js
+├─ zh-build.cjs              # 三层词典合并 + 模板 → zh-localize.js / zh-main-patch.js
 ├─ install-zh.cjs            # 备份并注入渲染层、重打 app.asar、安装语言包
 ├─ restore-zh.cjs            # 从 backup-capy/ 还原全部改动
 ├─ check-status.cjs          # 自检（两层补丁 + 语言包）与词典覆盖率
@@ -74,6 +76,18 @@ node restore-zh.cjs
 ```
 
 会把 `backup-capy\_shell.html` 和 `backup-capy\app.asar` 还原回应用目录，删除 `zh-localize.js` 与本方案安装的 `locales/zh-CN.pak`，然后重启 Capy。
+
+## 词典分层
+
+渲染层词典由三个 JSON 按顺序合并而成，后者覆盖前者，`zh-build.cjs` 构建时拍平成一份 `DICT`：
+
+| 文件 | 条数 | 定位 |
+| --- | --- | --- |
+| `dict-base.json` | 8524 | 批量机器翻译的底稿，覆盖面最广，个别术语有误译 |
+| `zh-dict.json` | 1249 | 人工校订的手写词条，覆盖常见界面 |
+| `dict-override.json` | 160 | 质量修正层，专修底稿里的机翻事故，优先级最高 |
+
+合并后共 8675 条。底稿里把 `Flash` 译成「闪存」、`Grok` 译成「格洛克」、`Ollama Cloud` 译成「奥拉马云」这类问题，都在 `dict-override.json` 里恢复为原文；改一条只需加一行，不必翻动 8000 多条底稿。
 
 ## 词典怎么工作
 
@@ -122,7 +136,7 @@ node filter-candidates.cjs     # 过滤 Tailwind/语法高亮噪声，生成 can
 node check-status.cjs --list 200   # 列出出现频率最高、但词典还没收录的文案
 ```
 
-把需要的条目加进 `zh-dict.json`（键为界面英文原文，值为中文），然后：
+把需要的条目加进 `dict-override.json`（键为界面英文原文，值为中文）。单条修正放这里最省事——它在合并时优先级最高，不会被底稿或手写层覆盖；成批新增的日常词条也可以放 `zh-dict.json`。然后：
 
 ```bash
 node zh-build.cjs && node install-zh.cjs
