@@ -7,8 +7,15 @@ const appRoot = path.dirname(resDir);
 const rendererDir = path.join(resDir, 'renderer');
 const shellFile = path.join(rendererDir, '_shell.html');
 const scriptDst = path.join(rendererDir, 'zh-localize.js');
-const dict = JSON.parse(fs.readFileSync(path.join(__dirname, 'zh-dict.json'), 'utf8'));
-const mainDict = JSON.parse(fs.readFileSync(path.join(__dirname, 'zh-main.dict.json'), 'utf8'));
+const readJson = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, f), 'utf8'));
+// 与 zh-build.cjs 一致：三层合并后才是实际生效的渲染层词典
+const dict = Object.assign(
+  Object.create(null),
+  readJson('dict-base.json'),
+  readJson('zh-dict.json'),
+  readJson('dict-override.json')
+);
+const mainDict = readJson('zh-main.dict.json');
 
 const installed = fs.existsSync(shellFile) && fs.readFileSync(shellFile, 'utf8').includes('/zh-localize.js');
 const asarPath = path.join(resDir, 'app.asar');
@@ -25,7 +32,7 @@ console.log('_shell.html 已注入:', installed ? '是' : '否');
 console.log('zh-localize.js 已部署:', fs.existsSync(scriptDst) ? '是' : '否');
 console.log('app.asar 主进程补丁:', mainInstalled ? '是' : '否');
 console.log('locales/zh-CN.pak:', fs.existsSync(pak) ? '是' : '否');
-console.log('渲染层词典条目:', Object.keys(dict).length, '| 主进程词典条目:', Object.keys(mainDict).length);
+console.log('渲染层词典条目:', Object.keys(dict).length, '(底稿+手写+修正合并) | 主进程词典条目:', Object.keys(mainDict).length);
 
 const candFile = path.join(__dirname, 'candidates.json');
 if (!fs.existsSync(candFile)) { console.log('（无 candidates.json，跳过覆盖率统计：先运行 node extract-candidates.cjs）'); process.exit(0); }

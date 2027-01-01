@@ -5,7 +5,7 @@
  },
  {
   "s": "Enter",
-  "c": 163
+  "c": 165
  },
  {
   "s": "Success",
@@ -17,19 +17,19 @@
  },
  {
   "s": "Cancel",
-  "c": 120
+  "c": 122
  },
  {
   "s": "Retry",
-  "c": 117
+  "c": 120
  },
  {
   "s": "Done",
-  "c": 109
+  "c": 110
  },
  {
   "s": "None",
-  "c": 105
+  "c": 95
  },
  {
   "s": "Union",
@@ -40,11 +40,11 @@
   "c": 86
  },
  {
-  "s": "Millis",
-  "c": 66
+  "s": "Project",
+  "c": 67
  },
  {
-  "s": "Project",
+  "s": "Millis",
   "c": 66
  },
  {
@@ -64,19 +64,15 @@
   "c": 62
  },
  {
+  "s": "Status",
+  "c": 60
+ },
+ {
   "s": "Arrays",
   "c": 59
  },
  {
-  "s": "Status",
-  "c": 57
- },
- {
   "s": "Number",
-  "c": 56
- },
- {
-  "s": "Some",
   "c": 56
  },
  {
@@ -89,7 +85,7 @@
  },
  {
   "s": "Open",
-  "c": 53
+  "c": 52
  },
  {
   "s": "Name",
@@ -100,11 +96,15 @@
   "c": 50
  },
  {
-  "s": "Backspace",
-  "c": 47
+  "s": "Save",
+  "c": 48
  },
  {
   "s": "Captain",
+  "c": 47
+ },
+ {
+  "s": "Remove",
   "c": 47
  },
  {
@@ -112,15 +112,15 @@
   "c": 46
  },
  {
-  "s": "Save",
-  "c": 46
+  "s": "Backspace",
+  "c": 45
  },
  {
   "s": "Declaration",
   "c": 45
  },
  {
-  "s": "Remove",
+  "s": "Off",
   "c": 44
  },
  {
@@ -132,11 +132,15 @@
   "c": 43
  },
  {
+  "s": "Capy",
+  "c": 41
+ },
+ {
   "s": "Literal",
   "c": 41
  },
  {
-  "s": "Off",
+  "s": "Some",
   "c": 41
  },
  {
@@ -144,12 +148,8 @@
   "c": 41
  },
  {
-  "s": "Capy",
-  "c": 40
- },
- {
   "s": "Untitled thread",
-  "c": 40
+  "c": 41
  },
  {
   "s": "@@toPrimitive must return a primitive value.",
@@ -164,11 +164,15 @@
   "c": 35
  },
  {
-  "s": "Filter",
-  "c": 34
+  "s": "Close",
+  "c": 32
  },
  {
-  "s": "Close",
+  "s": "Filter",
+  "c": 32
+ },
+ {
+  "s": "Thread",
   "c": 32
  },
  {
@@ -188,6 +192,10 @@
   "c": 30
  },
  {
+  "s": "You",
+  "c": 30
+ },
+ {
   "s": "Home",
   "c": 29
  },
@@ -204,12 +212,12 @@
   "c": 29
  },
  {
-  "s": "Ended",
-  "c": 28
+  "s": "Text",
+  "c": 29
  },
  {
-  "s": "Continue",
-  "c": 27
+  "s": "Ended",
+  "c": 28
  },
  {
   "s": "Duration",
@@ -220,24 +228,36 @@
   "c": 27
  },
  {
-  "s": "Text",
-  "c": 27
- },
- {
-  "s": "Thread",
-  "c": 27
- },
- {
   "s": "Utc",
   "c": 27
  },
  {
-  "s": "You",
-  "c": 27
+  "s": "Continue",
+  "c": 26
  },
  {
   "s": "Copy link",
   "c": 26
+ },
+ {
+  "s": "Try again",
+  "c": 26
+ },
+ {
+  "s": "Undo",
+  "c": 26
+ },
+ {
+  "s": "Connected",
+  "c": 25
+ },
+ {
+  "s": "Multipart",
+  "c": 25
+ },
+ {
+  "s": "Organization",
+  "c": 25
  },
  {
   "s": "Owner",
@@ -246,14 +266,6 @@
  {
   "s": "Saving",
   "c": 25
- },
- {
-  "s": "Undo",
-  "c": 25
- },
- {
-  "s": "Connected",
-  "c": 24
  },
  {
   "s": "Empty",
@@ -268,7 +280,7 @@
   "c": 24
  },
  {
-  "s": "Organization",
+  "s": "Loading",
   "c": 24
  },
  {
@@ -280,11 +292,23 @@
   "c": 23
  },
  {
-  "s": "Loading",
+  "s": "Failed",
   "c": 23
  },
  {
-  "s": "Source",
+  "s": "Member",
+  "c": 23
+ },
+ {
+  "s": "Models",
+  "c": 23
+ },
+ {
+  "s": "Pull requests",
+  "c": 23
+ },
+ {
+  "s": "Stream",
   "c": 23
  },
  {
@@ -292,20 +316,20 @@
   "c": 22
  },
  {
-  "s": "Failed",
+  "s": "Edit",
   "c": 22
  },
  {
-  "s": "Multipart",
+  "s": "Model",
   "c": 22
  },
  {
-  "s": "OAuth connections aren't available in organization view",
+  "s": "Source",
   "c": 22
  },
  {
-  "s": "Pull requests",
-  "c": 22
+  "s": "Copied",
+  "c": 21
  },
  {
   "s": "Description",
@@ -316,11 +340,11 @@
   "c": 21
  },
  {
-  "s": "Edit",
+  "s": "Enum",
   "c": 21
  },
  {
-  "s": "Enum",
+  "s": "Error",
   "c": 21
  },
  {
@@ -328,11 +352,7 @@
   "c": 21
  },
  {
-  "s": "Model",
-  "c": 21
- },
- {
-  "s": "Models",
+  "s": "Share",
   "c": 21
  },
  {
@@ -352,11 +372,11 @@
   "c": 20
  },
  {
-  "s": "Created",
+  "s": "Checking",
   "c": 20
  },
  {
-  "s": "Error",
+  "s": "Created",
   "c": 20
  },
  {
@@ -364,19 +384,35 @@
   "c": 20
  },
  {
-  "s": "Stream",
+  "s": "Json",
   "c": 20
  },
  {
-  "s": "Add",
-  "c": 19
+  "s": "Link copied",
+  "c": 20
+ },
+ {
+  "s": "Machine",
+  "c": 20
+ },
+ {
+  "s": "Message delivered.",
+  "c": 20
+ },
+ {
+  "s": "OAuth connections aren't available in organization view",
+  "c": 20
+ },
+ {
+  "s": "Running",
+  "c": 20
  },
  {
   "s": "Automations",
   "c": 19
  },
  {
-  "s": "Copied",
+  "s": "Connecting",
   "c": 19
  },
  {
@@ -384,28 +420,24 @@
   "c": 19
  },
  {
-  "s": "Link copied",
+  "s": "New thread",
   "c": 19
  },
  {
-  "s": "Machine",
-  "c": 19
- },
- {
-  "s": "Member",
-  "c": 19
- },
- {
-  "s": "Running",
-  "c": 19
- },
- {
-  "s": "Try again",
+  "s": "Sign in",
   "c": 19
  },
  {
   "s": "Unknown",
   "c": 19
+ },
+ {
+  "s": "Active",
+  "c": 18
+ },
+ {
+  "s": "Add",
+  "c": 18
  },
  {
   "s": "Cloud",
@@ -420,31 +452,11 @@
   "c": 18
  },
  {
-  "s": "Connecting",
-  "c": 18
- },
- {
-  "s": "Json",
-  "c": 18
- },
- {
   "s": "Merged",
   "c": 18
  },
  {
-  "s": "Message delivered.",
-  "c": 18
- },
- {
   "s": "Middleware",
-  "c": 18
- },
- {
-  "s": "Needs you",
-  "c": 18
- },
- {
-  "s": "New thread",
   "c": 18
  },
  {
@@ -453,18 +465,6 @@
  },
  {
   "s": "Option",
-  "c": 18
- },
- {
-  "s": "Search",
-  "c": 18
- },
- {
-  "s": "Share",
-  "c": 18
- },
- {
-  "s": "Sign in",
   "c": 18
  },
  {
@@ -484,15 +484,23 @@
   "c": 17
  },
  {
-  "s": "Checking",
-  "c": 17
- },
- {
   "s": "Context",
   "c": 17
  },
  {
+  "s": "Files",
+  "c": 17
+ },
+ {
   "s": "Invalid Date",
+  "c": 17
+ },
+ {
+  "s": "Issues",
+  "c": 17
+ },
+ {
+  "s": "Needs you",
   "c": 17
  },
  {
@@ -512,15 +520,23 @@
   "c": 17
  },
  {
+  "s": "Reload",
+  "c": 17
+ },
+ {
+  "s": "Review",
+  "c": 17
+ },
+ {
   "s": "Transition",
   "c": 17
  },
  {
-  "s": "Active",
+  "s": "Adding",
   "c": 16
  },
  {
-  "s": "Adding",
+  "s": "Admin",
   "c": 16
  },
  {
@@ -540,6 +556,10 @@
   "c": 16
  },
  {
+  "s": "Could not copy link",
+  "c": 16
+ },
+ {
   "s": "Draft",
   "c": 16
  },
@@ -548,11 +568,11 @@
   "c": 16
  },
  {
-  "s": "Files",
+  "s": "Link",
   "c": 16
  },
  {
-  "s": "Issues",
+  "s": "Object",
   "c": 16
  },
  {
@@ -568,19 +588,15 @@
   "c": 16
  },
  {
-  "s": "Reload",
-  "c": 16
- },
- {
-  "s": "Review",
-  "c": 16
- },
- {
   "s": "Role",
   "c": 16
  },
  {
   "s": "Search repositories",
+  "c": 16
+ },
+ {
+  "s": "Turn on",
   "c": 16
  },
  {
@@ -592,10 +608,6 @@
   "c": 15
  },
  {
-  "s": "Could not copy link",
-  "c": 15
- },
- {
   "s": "Creating",
   "c": 15
  },
@@ -604,19 +616,7 @@
   "c": 15
  },
  {
-  "s": "Everyone",
-  "c": 15
- },
- {
-  "s": "Object",
-  "c": 15
- },
- {
   "s": "Only specific people",
-  "c": 15
- },
- {
-  "s": "Open in new tab",
   "c": 15
  },
  {
@@ -628,7 +628,11 @@
   "c": 15
  },
  {
-  "s": "Reply",
+  "s": "Ready",
+  "c": 15
+ },
+ {
+  "s": "Search",
   "c": 15
  },
  {
@@ -644,11 +648,11 @@
   "c": 15
  },
  {
-  "s": "Turn on",
+  "s": "Updating",
   "c": 15
  },
  {
-  "s": "Updating",
+  "s": "Waiting",
   "c": 15
  },
  {
@@ -664,7 +668,15 @@
   "c": 14
  },
  {
+  "s": "Everyone",
+  "c": 14
+ },
+ {
   "s": "Group",
+  "c": 14
+ },
+ {
+  "s": "Loading more",
   "c": 14
  },
  {
@@ -672,7 +684,19 @@
   "c": 14
  },
  {
+  "s": "Next",
+  "c": 14
+ },
+ {
   "s": "Not connected",
+  "c": 14
+ },
+ {
+  "s": "Open in new tab",
+  "c": 14
+ },
+ {
+  "s": "Plugin",
   "c": 14
  },
  {
@@ -688,7 +712,19 @@
   "c": 14
  },
  {
+  "s": "Reply",
+  "c": 14
+ },
+ {
+  "s": "Service",
+  "c": 14
+ },
+ {
   "s": "Alt",
+  "c": 13
+ },
+ {
+  "s": "Archive",
   "c": 13
  },
  {
@@ -697,10 +733,6 @@
  },
  {
   "s": "Available to",
-  "c": 13
- },
- {
-  "s": "Closing",
   "c": 13
  },
  {
@@ -724,14 +756,6 @@
   "c": 13
  },
  {
-  "s": "Link",
-  "c": 13
- },
- {
-  "s": "Loading more",
-  "c": 13
- },
- {
   "s": "Machines",
   "c": 13
  },
@@ -740,11 +764,7 @@
   "c": 13
  },
  {
-  "s": "Next",
-  "c": 13
- },
- {
-  "s": "Offline",
+  "s": "New tab",
   "c": 13
  },
  {
@@ -756,7 +776,7 @@
   "c": 13
  },
  {
-  "s": "Ready",
+  "s": "Retry loading",
   "c": 13
  },
  {
@@ -768,23 +788,11 @@
   "c": 13
  },
  {
-  "s": "Waiting",
-  "c": 13
- },
- {
   "s": "Zoned",
   "c": 13
  },
  {
-  "s": "Admin",
-  "c": 12
- },
- {
   "s": "Animation",
-  "c": 12
- },
- {
-  "s": "Archive",
   "c": 12
  },
  {
@@ -792,7 +800,15 @@
   "c": 12
  },
  {
+  "s": "Closing",
+  "c": 12
+ },
+ {
   "s": "Collapse",
+  "c": 12
+ },
+ {
+  "s": "Dismiss",
   "c": 12
  },
  {
@@ -816,11 +832,11 @@
   "c": 12
  },
  {
-  "s": "Find member",
+  "s": "Folder",
   "c": 12
  },
  {
-  "s": "Folder",
+  "s": "Free",
   "c": 12
  },
  {
@@ -836,11 +852,7 @@
   "c": 12
  },
  {
-  "s": "New tab",
-  "c": 12
- },
- {
-  "s": "Not now",
+  "s": "Offline",
   "c": 12
  },
  {
@@ -856,7 +868,7 @@
   "c": 12
  },
  {
-  "s": "Plugin",
+  "s": "People",
   "c": 12
  },
  {
@@ -876,19 +888,11 @@
   "c": 12
  },
  {
-  "s": "Retry loading",
-  "c": 12
- },
- {
   "s": "Search projects",
   "c": 12
  },
  {
   "s": "Select",
-  "c": 12
- },
- {
-  "s": "Service",
   "c": 12
  },
  {
@@ -900,7 +904,15 @@
   "c": 12
  },
  {
+  "s": "Tokens",
+  "c": 12
+ },
+ {
   "s": "Transform",
+  "c": 12
+ },
+ {
+  "s": "Type",
   "c": 12
  },
  {
@@ -940,11 +952,7 @@
   "c": 11
  },
  {
-  "s": "Discard",
-  "c": 11
- },
- {
-  "s": "Free",
+  "s": "Expired",
   "c": 11
  },
  {
@@ -964,7 +972,11 @@
   "c": 11
  },
  {
-  "s": "People",
+  "s": "Not now",
+  "c": 11
+ },
+ {
+  "s": "Projects",
   "c": 11
  },
  {
@@ -996,10 +1008,6 @@
   "c": 11
  },
  {
-  "s": "Tokens",
-  "c": 11
- },
- {
   "s": "Updated",
   "c": 11
  },
@@ -1021,6 +1029,10 @@
  },
  {
   "s": "API key",
+  "c": 10
+ },
+ {
+  "s": "Approved",
   "c": 10
  },
  {
@@ -1048,11 +1060,7 @@
   "c": 10
  },
  {
-  "s": "Dismiss",
-  "c": 10
- },
- {
-  "s": "Expired",
+  "s": "Discard",
   "c": 10
  },
  {
@@ -1060,11 +1068,23 @@
   "c": 10
  },
  {
+  "s": "Find member",
+  "c": 10
+ },
+ {
   "s": "Folders",
   "c": 10
  },
  {
+  "s": "Maya's MacBook Pro",
+  "c": 10
+ },
+ {
   "s": "Medium",
+  "c": 10
+ },
+ {
+  "s": "No project",
   "c": 10
  },
  {
@@ -1080,11 +1100,7 @@
   "c": 10
  },
  {
-  "s": "Pinned",
-  "c": 10
- },
- {
-  "s": "Range",
+  "s": "Reconnect needed",
   "c": 10
  },
  {
@@ -1112,7 +1128,11 @@
   "c": 10
  },
  {
-  "s": "Type",
+  "s": "Try again in a moment",
+  "c": 10
+ },
+ {
+  "s": "Two-step verification",
   "c": 10
  },
  {
@@ -1160,6 +1180,14 @@
   "c": 9
  },
  {
+  "s": "Could not copy",
+  "c": 9
+ },
+ {
+  "s": "Debug",
+  "c": 9
+ },
+ {
   "s": "Effect",
   "c": 9
  },
@@ -1176,15 +1204,15 @@
   "c": 9
  },
  {
+  "s": "Labels",
+  "c": 9
+ },
+ {
   "s": "Map",
   "c": 9
  },
  {
   "s": "Max",
-  "c": 9
- },
- {
-  "s": "Maya's MacBook Pro",
   "c": 9
  },
  {
@@ -1197,10 +1225,6 @@
  },
  {
   "s": "No limit",
-  "c": 9
- },
- {
-  "s": "No project",
   "c": 9
  },
  {
@@ -1228,11 +1252,11 @@
   "c": 9
  },
  {
-  "s": "Priority",
+  "s": "Pinned",
   "c": 9
  },
  {
-  "s": "Projects",
+  "s": "Priority",
   "c": 9
  },
  {
@@ -1272,7 +1296,7 @@
   "c": 9
  },
  {
-  "s": "Two-step verification",
+  "s": "Title",
   "c": 9
  },
  {
@@ -1296,10 +1320,6 @@
   "c": 8
  },
  {
-  "s": "Approved",
-  "c": 8
- },
- {
   "s": "Badge",
   "c": 8
  },
@@ -1317,10 +1337,6 @@
  },
  {
   "s": "Connect GitHub",
-  "c": 8
- },
- {
-  "s": "Could not copy",
   "c": 8
  },
  {
@@ -1348,11 +1364,11 @@
   "c": 8
  },
  {
-  "s": "Discard changes",
+  "s": "Disable",
   "c": 8
  },
  {
-  "s": "Dismissed",
+  "s": "Discard changes",
   "c": 8
  },
  {
@@ -1365,10 +1381,6 @@
  },
  {
   "s": "Image",
-  "c": 8
- },
- {
-  "s": "Labels",
   "c": 8
  },
  {
@@ -1408,6 +1420,10 @@
   "c": 8
  },
  {
+  "s": "Note",
+  "c": 8
+ },
+ {
   "s": "Optional",
   "c": 8
  },
@@ -1428,11 +1444,11 @@
   "c": 8
  },
  {
-  "s": "Reasoning",
+  "s": "Range",
   "c": 8
  },
  {
-  "s": "Reconnect needed",
+  "s": "Reasoning",
   "c": 8
  },
  {
@@ -1448,7 +1464,7 @@
   "c": 8
  },
  {
-  "s": "Settled",
+  "s": "SHA-256",
   "c": 8
  },
  {
@@ -1469,14 +1485,6 @@
  },
  {
   "s": "This thread",
-  "c": 8
- },
- {
-  "s": "Title",
-  "c": 8
- },
- {
-  "s": "Try again in a moment",
   "c": 8
  },
  {
@@ -1509,6 +1517,10 @@
  },
  {
   "s": "All repositories",
+  "c": 7
+ },
+ {
+  "s": "Android",
   "c": 7
  },
  {
@@ -1556,7 +1568,7 @@
   "c": 7
  },
  {
-  "s": "Disable",
+  "s": "Dismissed",
   "c": 7
  },
  {
@@ -1576,15 +1588,19 @@
   "c": 7
  },
  {
-  "s": "Find project",
-  "c": 7
- },
- {
   "s": "Grouping",
   "c": 7
  },
  {
+  "s": "In progress",
+  "c": 7
+ },
+ {
   "s": "Issue",
+  "c": 7
+ },
+ {
+  "s": "Kenji Mori",
   "c": 7
  },
  {
@@ -1624,15 +1640,7 @@
   "c": 7
  },
  {
-  "s": "Note",
-  "c": 7
- },
- {
   "s": "Open Capy",
-  "c": 7
- },
- {
-  "s": "Open in new window",
   "c": 7
  },
  {
@@ -1660,6 +1668,18 @@
   "c": 7
  },
  {
+  "s": "Private threads only",
+  "c": 7
+ },
+ {
+  "s": "Pull request",
+  "c": 7
+ },
+ {
+  "s": "Queued",
+  "c": 7
+ },
+ {
   "s": "Read-only",
   "c": 7
  },
@@ -1684,11 +1704,11 @@
   "c": 7
  },
  {
-  "s": "Setup",
+  "s": "Settled",
   "c": 7
  },
  {
-  "s": "SHA-256",
+  "s": "Setup",
   "c": 7
  },
  {
@@ -1697,6 +1717,10 @@
  },
  {
   "s": "Skill",
+  "c": 7
+ },
+ {
+  "s": "Skip",
   "c": 7
  },
  {
@@ -1716,11 +1740,19 @@
   "c": 7
  },
  {
+  "s": "Unknown project",
+  "c": 7
+ },
+ {
   "s": "Unpin",
   "c": 7
  },
  {
   "s": "Unsubscribe",
+  "c": 7
+ },
+ {
+  "s": "Used up",
   "c": 7
  },
  {
@@ -1744,15 +1776,15 @@
   "c": 6
  },
  {
+  "s": "Allowed",
+  "c": 6
+ },
+ {
   "s": "An asynchronous Effect was executed with Effect.runSync",
   "c": 6
  },
  {
   "s": "An error occurred in Effect.try",
-  "c": 6
- },
- {
-  "s": "Android",
   "c": 6
  },
  {
@@ -1776,6 +1808,14 @@
   "c": 6
  },
  {
+  "s": "Build the group look on iOS",
+  "c": 6
+ },
+ {
+  "s": "Building",
+  "c": 6
+ },
+ {
   "s": "Cannot convert infinite duration to nanos",
   "c": 6
  },
@@ -1788,6 +1828,10 @@
   "c": 6
  },
  {
+  "s": "Check your connection and try again",
+  "c": 6
+ },
+ {
   "s": "Clear search",
   "c": 6
  },
@@ -1797,10 +1841,6 @@
  },
  {
   "s": "Close pull request",
-  "c": 6
- },
- {
-  "s": "Close search",
   "c": 6
  },
  {
@@ -1824,10 +1864,6 @@
   "c": 6
  },
  {
-  "s": "Debug",
-  "c": 6
- },
- {
   "s": "Desktop menu",
   "c": 6
  },
@@ -1844,11 +1880,23 @@
   "c": 6
  },
  {
+  "s": "Display options",
+  "c": 6
+ },
+ {
+  "s": "Docks",
+  "c": 6
+ },
+ {
   "s": "Domain",
   "c": 6
  },
  {
   "s": "Effect.evaluate: Not implemented",
+  "c": 6
+ },
+ {
+  "s": "Event",
   "c": 6
  },
  {
@@ -1876,6 +1924,10 @@
   "c": 6
  },
  {
+  "s": "Find project",
+  "c": 6
+ },
+ {
   "s": "Finishing",
   "c": 6
  },
@@ -1900,6 +1952,10 @@
   "c": 6
  },
  {
+  "s": "Google",
+  "c": 6
+ },
+ {
   "s": "Google Workspace OAuth",
   "c": 6
  },
@@ -1912,7 +1968,7 @@
   "c": 6
  },
  {
-  "s": "In progress",
+  "s": "Headers",
   "c": 6
  },
  {
@@ -1924,11 +1980,15 @@
   "c": 6
  },
  {
+  "s": "Input",
+  "c": 6
+ },
+ {
   "s": "Iterator",
   "c": 6
  },
  {
-  "s": "Kenji Mori",
+  "s": "Load more",
   "c": 6
  },
  {
@@ -1988,15 +2048,19 @@
   "c": 6
  },
  {
-  "s": "No node provided",
-  "c": 6
- },
- {
   "s": "Not supported!",
   "c": 6
  },
  {
+  "s": "Nothing was applied",
+  "c": 6
+ },
+ {
   "s": "Objects property names must be strings",
+  "c": 6
+ },
+ {
+  "s": "Open in new window",
   "c": 6
  },
  {
@@ -2036,11 +2100,7 @@
   "c": 6
  },
  {
-  "s": "Participants",
-  "c": 6
- },
- {
-  "s": "Private threads only",
+  "s": "Plan",
   "c": 6
  },
  {
@@ -2052,11 +2112,7 @@
   "c": 6
  },
  {
-  "s": "Pull request",
-  "c": 6
- },
- {
-  "s": "Queued",
+  "s": "PRs merged",
   "c": 6
  },
  {
@@ -2081,6 +2137,10 @@
  },
  {
   "s": "Restore",
+  "c": 6
+ },
+ {
+  "s": "Restoring",
   "c": 6
  },
  {
@@ -2109,10 +2169,6 @@
  },
  {
   "s": "Show less",
-  "c": 6
- },
- {
-  "s": "Skip",
   "c": 6
  },
  {
@@ -2172,10 +2228,6 @@
   "c": 6
  },
  {
-  "s": "Unknown project",
-  "c": 6
- },
- {
   "s": "Unlink",
   "c": 6
  },
@@ -2188,19 +2240,19 @@
   "c": 6
  },
  {
-  "s": "Used up",
-  "c": 6
- },
- {
   "s": "VideoSample is closed.",
   "c": 6
  },
  {
-  "s": "Wednesday",
+  "s": "Warn",
   "c": 6
  },
  {
-  "s": "Weekly",
+  "s": "Web",
+  "c": 6
+ },
+ {
+  "s": "Wednesday",
   "c": 6
  },
  {
@@ -2224,6 +2276,10 @@
   "c": 5
  },
  {
+  "s": "Ada Lovelace",
+  "c": 5
+ },
+ {
   "s": "Add a description",
   "c": 5
  },
@@ -2233,6 +2289,10 @@
  },
  {
   "s": "Add instruction",
+  "c": 5
+ },
+ {
+  "s": "Add people",
   "c": 5
  },
  {
@@ -2264,6 +2324,10 @@
   "c": 5
  },
  {
+  "s": "Archive thread",
+  "c": 5
+ },
+ {
   "s": "Billed by Capy",
   "c": 5
  },
@@ -2276,11 +2340,11 @@
   "c": 5
  },
  {
-  "s": "Building",
+  "s": "Button",
   "c": 5
  },
  {
-  "s": "Button",
+  "s": "Capy is still loading, try again",
   "c": 5
  },
  {
@@ -2301,10 +2365,6 @@
  },
  {
   "s": "Chat",
-  "c": 5
- },
- {
-  "s": "Check your connection and try again",
   "c": 5
  },
  {
@@ -2348,6 +2408,10 @@
   "c": 5
  },
  {
+  "s": "Date",
+  "c": 5
+ },
+ {
   "s": "Delete folder",
   "c": 5
  },
@@ -2364,15 +2428,7 @@
   "c": 5
  },
  {
-  "s": "Display",
-  "c": 5
- },
- {
-  "s": "Display options",
-  "c": 5
- },
- {
-  "s": "Docks",
+  "s": "Docks need a paid plan",
   "c": 5
  },
  {
@@ -2381,6 +2437,10 @@
  },
  {
   "s": "Empty cause",
+  "c": 5
+ },
+ {
+  "s": "Encode only schema",
   "c": 5
  },
  {
@@ -2393,10 +2453,6 @@
  },
  {
   "s": "Est. API value",
-  "c": 5
- },
- {
-  "s": "Event",
   "c": 5
  },
  {
@@ -2428,19 +2484,15 @@
   "c": 5
  },
  {
+  "s": "Former member",
+  "c": 5
+ },
+ {
   "s": "Fragment",
   "c": 5
  },
  {
   "s": "Fri",
-  "c": 5
- },
- {
-  "s": "Google",
-  "c": 5
- },
- {
-  "s": "Headers",
   "c": 5
  },
  {
@@ -2452,7 +2504,7 @@
   "c": 5
  },
  {
-  "s": "Input",
+  "s": "In review",
   "c": 5
  },
  {
@@ -2464,15 +2516,15 @@
   "c": 5
  },
  {
+  "s": "Integrations",
+  "c": 5
+ },
+ {
   "s": "Invalid input",
   "c": 5
  },
  {
   "s": "Left",
-  "c": 5
- },
- {
-  "s": "Load more",
   "c": 5
  },
  {
@@ -2528,11 +2580,11 @@
   "c": 5
  },
  {
-  "s": "options.maxCacheSize, when provided, must be a non-negative number.",
+  "s": "Parent",
   "c": 5
  },
  {
-  "s": "Parent",
+  "s": "Participants",
   "c": 5
  },
  {
@@ -2544,15 +2596,7 @@
   "c": 5
  },
  {
-  "s": "Plan",
-  "c": 5
- },
- {
   "s": "Plugins",
-  "c": 5
- },
- {
-  "s": "PRs merged",
   "c": 5
  },
  {
@@ -2569,10 +2613,6 @@
  },
  {
   "s": "Reset to default",
-  "c": 5
- },
- {
-  "s": "Restoring",
   "c": 5
  },
  {
@@ -2604,6 +2644,10 @@
   "c": 5
  },
  {
+  "s": "Setup change",
+  "c": 5
+ },
+ {
   "s": "Shared file",
   "c": 5
  },
@@ -2625,6 +2669,10 @@
  },
  {
   "s": "Something went wrong",
+  "c": 5
+ },
+ {
+  "s": "Sonnet",
   "c": 5
  },
  {
@@ -2720,6 +2768,10 @@
   "c": 5
  },
  {
+  "s": "Verified",
+  "c": 5
+ },
+ {
   "s": "Video",
   "c": 5
  },
@@ -2728,15 +2780,27 @@
   "c": 5
  },
  {
+  "s": "Waited",
+  "c": 5
+ },
+ {
   "s": "Wallpaper",
   "c": 5
  },
  {
-  "s": "Warn",
+  "s": "Wed",
   "c": 5
  },
  {
-  "s": "Wed",
+  "s": "Weekly",
+  "c": 5
+ },
+ {
+  "s": "Withdraw",
+  "c": 5
+ },
+ {
+  "s": "Withdrawn",
   "c": 5
  },
  {
@@ -2745,14 +2809,6 @@
  },
  {
   "s": "Your drive",
-  "c": 5
- },
- {
-  "s": "Zoom in",
-  "c": 5
- },
- {
-  "s": "Zoom out",
   "c": 5
  },
  {
@@ -2796,14 +2852,6 @@
   "c": 4
  },
  {
-  "s": "Add credits",
-  "c": 4
- },
- {
-  "s": "Add people",
-  "c": 4
- },
- {
   "s": "Add repositories",
   "c": 4
  },
@@ -2832,14 +2880,6 @@
   "c": 4
  },
  {
-  "s": "Allow",
-  "c": 4
- },
- {
-  "s": "Allowed",
-  "c": 4
- },
- {
   "s": "Alternator",
   "c": 4
  },
@@ -2865,10 +2905,6 @@
  },
  {
   "s": "Apply",
-  "c": 4
- },
- {
-  "s": "Archive thread",
   "c": 4
  },
  {
@@ -2901,10 +2937,6 @@
  },
  {
   "s": "Backfill the staging metrics dashboard",
-  "c": 4
- },
- {
-  "s": "Block",
   "c": 4
  },
  {
@@ -3012,6 +3044,10 @@
   "c": 4
  },
  {
+  "s": "Close search",
+  "c": 4
+ },
+ {
   "s": "Combobox",
   "c": 4
  },
@@ -3049,6 +3085,10 @@
  },
  {
   "s": "Copy code",
+  "c": 4
+ },
+ {
+  "s": "Copy image",
   "c": 4
  },
  {
@@ -3128,11 +3168,7 @@
   "c": 4
  },
  {
-  "s": "Date",
-  "c": 4
- },
- {
-  "s": "Deep links",
+  "s": "Dead",
   "c": 4
  },
  {
@@ -3141,10 +3177,6 @@
  },
  {
   "s": "Deleted",
-  "c": 4
- },
- {
-  "s": "Deleting",
   "c": 4
  },
  {
@@ -3160,7 +3192,7 @@
   "c": 4
  },
  {
-  "s": "Docks need a paid plan",
+  "s": "Docks are turned off for this organization",
   "c": 4
  },
  {
@@ -3188,6 +3220,18 @@
   "c": 4
  },
  {
+  "s": "Expected a valid JSON line",
+  "c": 4
+ },
+ {
+  "s": "Expected a valid JSON line, got an unterminated final line",
+  "c": 4
+ },
+ {
+  "s": "Expected valid UTF-8",
+  "c": 4
+ },
+ {
   "s": "Expires",
   "c": 4
  },
@@ -3208,7 +3252,7 @@
   "c": 4
  },
  {
-  "s": "Find in checks",
+  "s": "Favorite model",
   "c": 4
  },
  {
@@ -3233,10 +3277,6 @@
  },
  {
   "s": "Forest",
-  "c": 4
- },
- {
-  "s": "Former member",
   "c": 4
  },
  {
@@ -3316,15 +3356,15 @@
   "c": 4
  },
  {
-  "s": "Integrations",
-  "c": 4
- },
- {
   "s": "Internal",
   "c": 4
  },
  {
   "s": "Interrupted",
+  "c": 4
+ },
+ {
+  "s": "Invited",
   "c": 4
  },
  {
@@ -3353,6 +3393,10 @@
  },
  {
   "s": "Line",
+  "c": 4
+ },
+ {
+  "s": "lines changed in merged PRs",
   "c": 4
  },
  {
@@ -3480,10 +3524,6 @@
   "c": 4
  },
  {
-  "s": "Next match",
-  "c": 4
- },
- {
   "s": "No agent time in selected period",
   "c": 4
  },
@@ -3505,6 +3545,10 @@
  },
  {
   "s": "Not added",
+  "c": 4
+ },
+ {
+  "s": "Not approved",
   "c": 4
  },
  {
@@ -3560,15 +3604,15 @@
   "c": 4
  },
  {
-  "s": "options.handleUnhandledError, when provided, must be a function.",
-  "c": 4
- },
- {
   "s": "Out of usage",
   "c": 4
  },
  {
   "s": "Output has been canceled.",
+  "c": 4
+ },
+ {
+  "s": "Pack",
   "c": 4
  },
  {
@@ -3644,10 +3688,6 @@
   "c": 4
  },
  {
-  "s": "Red",
-  "c": 4
- },
- {
   "s": "Redacted",
   "c": 4
  },
@@ -3657,6 +3697,10 @@
  },
  {
   "s": "Remove condition",
+  "c": 4
+ },
+ {
+  "s": "Remove link",
   "c": 4
  },
  {
@@ -3677,6 +3721,10 @@
  },
  {
   "s": "Right",
+  "c": 4
+ },
+ {
+  "s": "Roles",
   "c": 4
  },
  {
@@ -3712,10 +3760,6 @@
   "c": 4
  },
  {
-  "s": "Send now",
-  "c": 4
- },
- {
   "s": "Server",
   "c": 4
  },
@@ -3740,6 +3784,10 @@
   "c": 4
  },
  {
+  "s": "Signed out",
+  "c": 4
+ },
+ {
   "s": "Signing you in to the preview",
   "c": 4
  },
@@ -3756,15 +3804,7 @@
   "c": 4
  },
  {
-  "s": "Sonnet",
-  "c": 4
- },
- {
   "s": "Split the importer into parser and writer",
-  "c": 4
- },
- {
-  "s": "Stop annotating",
   "c": 4
  },
  {
@@ -3848,10 +3888,6 @@
   "c": 4
  },
  {
-  "s": "Thread settings",
-  "c": 4
- },
- {
   "s": "Throttled",
   "c": 4
  },
@@ -3888,6 +3924,10 @@
   "c": 4
  },
  {
+  "s": "Update connection",
+  "c": 4
+ },
+ {
   "s": "Update needs you",
   "c": 4
  },
@@ -3917,6 +3957,10 @@
  },
  {
   "s": "Value expected",
+  "c": 4
+ },
+ {
+  "s": "Via",
   "c": 4
  },
  {
@@ -3968,6 +4012,18 @@
   "c": 4
  },
  {
+  "s": "YYYY-MM-DD",
+  "c": 4
+ },
+ {
+  "s": "Zoom in",
+  "c": 4
+ },
+ {
+  "s": "Zoom out",
+  "c": 4
+ },
+ {
   "s": "'NEWLINE', 'EOF'",
   "c": 3
  },
@@ -3981,6 +4037,10 @@
  },
  {
   "s": "a JSON-serializable request body",
+  "c": 3
+ },
+ {
+  "s": "A member",
   "c": 3
  },
  {
@@ -4048,6 +4108,10 @@
   "c": 3
  },
  {
+  "s": "Add credits",
+  "c": 3
+ },
+ {
   "s": "Add domain",
   "c": 3
  },
@@ -4057,6 +4121,10 @@
  },
  {
   "s": "Add ignore paths",
+  "c": 3
+ },
+ {
+  "s": "Add more",
   "c": 3
  },
  {
@@ -4080,7 +4148,15 @@
   "c": 3
  },
  {
+  "s": "Akhil Gupta",
+  "c": 3
+ },
+ {
   "s": "All providers",
+  "c": 3
+ },
+ {
+  "s": "Allow",
   "c": 3
  },
  {
@@ -4089,6 +4165,10 @@
  },
  {
   "s": "AM/PM",
+  "c": 3
+ },
+ {
+  "s": "Ambassador",
   "c": 3
  },
  {
@@ -4140,10 +4220,6 @@
   "c": 3
  },
  {
-  "s": "audioBuffer must be an AudioBuffer.",
-  "c": 3
- },
- {
   "s": "August",
   "c": 3
  },
@@ -4192,6 +4268,10 @@
   "c": 3
  },
  {
+  "s": "Block",
+  "c": 3
+ },
+ {
   "s": "Blue/orange",
   "c": 3
  },
@@ -4209,6 +4289,10 @@
  },
  {
   "s": "C++",
+  "c": 3
+ },
+ {
+  "s": "Cached",
   "c": 3
  },
  {
@@ -4260,6 +4344,10 @@
   "c": 3
  },
  {
+  "s": "Capturing",
+  "c": 3
+ },
+ {
   "s": "Capy - Agent swarms for your engineering team",
   "c": 3
  },
@@ -4308,15 +4396,15 @@
   "c": 3
  },
  {
+  "s": "Checks passed",
+  "c": 3
+ },
+ {
   "s": "Choice",
   "c": 3
  },
  {
   "s": "Clear all",
-  "c": 3
- },
- {
-  "s": "Close find",
   "c": 3
  },
  {
@@ -4388,10 +4476,6 @@
   "c": 3
  },
  {
-  "s": "Content-Encoding",
-  "c": 3
- },
- {
   "s": "Content-Security-Policy",
   "c": 3
  },
@@ -4400,11 +4484,11 @@
   "c": 3
  },
  {
-  "s": "Converted to draft",
+  "s": "Contribution",
   "c": 3
  },
  {
-  "s": "Copy image",
+  "s": "Converted to draft",
   "c": 3
  },
  {
@@ -4477,6 +4561,10 @@
  },
  {
   "s": "Could not read the image",
+  "c": 3
+ },
+ {
+  "s": "Could not remove person",
   "c": 3
  },
  {
@@ -4568,15 +4656,15 @@
   "c": 3
  },
  {
+  "s": "Dark mode toggle",
+  "c": 3
+ },
+ {
   "s": "data must be a Uint8Array.",
   "c": 3
  },
  {
   "s": "Daybreak",
-  "c": 3
- },
- {
-  "s": "Dead",
   "c": 3
  },
  {
@@ -4608,6 +4696,10 @@
   "c": 3
  },
  {
+  "s": "Deleting",
+  "c": 3
+ },
+ {
   "s": "Deny",
   "c": 3
  },
@@ -4624,6 +4716,10 @@
   "c": 3
  },
  {
+  "s": "Display",
+  "c": 3
+ },
+ {
   "s": "Display name",
   "c": 3
  },
@@ -4633,10 +4729,6 @@
  },
  {
   "s": "Dock unavailable",
-  "c": 3
- },
- {
-  "s": "Docks are turned off for this organization",
   "c": 3
  },
  {
@@ -4656,19 +4748,11 @@
   "c": 3
  },
  {
-  "s": "Edit in composer",
-  "c": 3
- },
- {
   "s": "Edit instruction",
   "c": 3
  },
  {
   "s": "Editing",
-  "c": 3
- },
- {
-  "s": "Encode only schema",
   "c": 3
  },
  {
@@ -4724,14 +4808,6 @@
   "c": 3
  },
  {
-  "s": "Expected a valid JSON line",
-  "c": 3
- },
- {
-  "s": "Expected a valid JSON line, got an unterminated final line",
-  "c": 3
- },
- {
   "s": "Expected a valid UTC timestamp",
   "c": 3
  },
@@ -4741,10 +4817,6 @@
  },
  {
   "s": "Expected browser-observed timestamped touches or a GPC opt-out marker",
-  "c": 3
- },
- {
-  "s": "Expected valid UTF-8",
   "c": 3
  },
  {
@@ -4788,6 +4860,10 @@
   "c": 3
  },
  {
+  "s": "Find in checks",
+  "c": 3
+ },
+ {
   "s": "Finish setting up",
   "c": 3
  },
@@ -4812,6 +4888,10 @@
   "c": 3
  },
  {
+  "s": "For support and API requests",
+  "c": 3
+ },
+ {
   "s": "Fork",
   "c": 3
  },
@@ -4824,10 +4904,6 @@
   "c": 3
  },
  {
-  "s": "GitHub Copilot",
-  "c": 3
- },
- {
   "s": "GitHub installation",
   "c": 3
  },
@@ -4837,6 +4913,10 @@
  },
  {
   "s": "Google Cloud",
+  "c": 3
+ },
+ {
+  "s": "Got it",
   "c": 3
  },
  {
@@ -4880,6 +4960,14 @@
   "c": 3
  },
  {
+  "s": "Icons",
+  "c": 3
+ },
+ {
+  "s": "Image copied",
+  "c": 3
+ },
+ {
   "s": "Image load cancelled",
   "c": 3
  },
@@ -4896,7 +4984,7 @@
   "c": 3
  },
  {
-  "s": "In review",
+  "s": "Inactive",
   "c": 3
  },
  {
@@ -4941,10 +5029,6 @@
  },
  {
   "s": "Invite members",
-  "c": 3
- },
- {
-  "s": "Invited",
   "c": 3
  },
  {
@@ -5056,6 +5140,10 @@
   "c": 3
  },
  {
+  "s": "Loading pull request",
+  "c": 3
+ },
+ {
   "s": "Log out",
   "c": 3
  },
@@ -5140,10 +5228,6 @@
   "c": 3
  },
  {
-  "s": "Matroska",
-  "c": 3
- },
- {
   "s": "Maya Chen",
   "c": 3
  },
@@ -5164,7 +5248,7 @@
   "c": 3
  },
  {
-  "s": "Missing arguments",
+  "s": "Minimum severity",
   "c": 3
  },
  {
@@ -5256,6 +5340,10 @@
   "c": 3
  },
  {
+  "s": "Next match",
+  "c": 3
+ },
+ {
   "s": "Next page",
   "c": 3
  },
@@ -5328,10 +5416,6 @@
   "c": 3
  },
  {
-  "s": "Not approved",
-  "c": 3
- },
- {
   "s": "Not built",
   "c": 3
  },
@@ -5345,6 +5429,10 @@
  },
  {
   "s": "Not read yet",
+  "c": 3
+ },
+ {
+  "s": "Not saved",
   "c": 3
  },
  {
@@ -5384,7 +5472,15 @@
   "c": 3
  },
  {
+  "s": "Only Admins can change this",
+  "c": 3
+ },
+ {
   "s": "Only organization admins can change this",
+  "c": 3
+ },
+ {
+  "s": "Only people added",
   "c": 3
  },
  {
@@ -5393,6 +5489,10 @@
  },
  {
   "s": "Open desktop app",
+  "c": 3
+ },
+ {
+  "s": "Open link",
   "c": 3
  },
  {
@@ -5408,10 +5508,6 @@
   "c": 3
  },
  {
-  "s": "options.appendOnly, when provided, must be a boolean.",
-  "c": 3
- },
- {
   "s": "Organization access lost",
   "c": 3
  },
@@ -5424,11 +5520,11 @@
   "c": 3
  },
  {
-  "s": "Out of credits",
+  "s": "Other models",
   "c": 3
  },
  {
-  "s": "Outline",
+  "s": "Out of credits",
   "c": 3
  },
  {
@@ -5441,10 +5537,6 @@
  },
  {
   "s": "Overview",
-  "c": 3
- },
- {
-  "s": "Pack",
   "c": 3
  },
  {
@@ -5484,6 +5576,10 @@
   "c": 3
  },
  {
+  "s": "Payload",
+  "c": 3
+ },
+ {
   "s": "Payload must be a FormData",
   "c": 3
  },
@@ -5512,6 +5608,14 @@
   "c": 3
  },
  {
+  "s": "Plan limit",
+  "c": 3
+ },
+ {
+  "s": "Platform",
+  "c": 3
+ },
+ {
   "s": "Platform not installed",
   "c": 3
  },
@@ -5525,6 +5629,10 @@
  },
  {
   "s": "Port",
+  "c": 3
+ },
+ {
+  "s": "Posted",
   "c": 3
  },
  {
@@ -5652,7 +5760,7 @@
   "c": 3
  },
  {
-  "s": "React",
+  "s": "Read Slack as you",
   "c": 3
  },
  {
@@ -5681,6 +5789,10 @@
  },
  {
   "s": "Reconnect required",
+  "c": 3
+ },
+ {
+  "s": "Red",
   "c": 3
  },
  {
@@ -5716,6 +5828,10 @@
   "c": 3
  },
  {
+  "s": "Remove from this list",
+  "c": 3
+ },
+ {
   "s": "Remove limit",
   "c": 3
  },
@@ -5725,6 +5841,10 @@
  },
  {
   "s": "Reopened",
+  "c": 3
+ },
+ {
+  "s": "Replaced",
   "c": 3
  },
  {
@@ -5748,6 +5868,10 @@
   "c": 3
  },
  {
+  "s": "Roll back",
+  "c": 3
+ },
+ {
   "s": "Row",
   "c": 3
  },
@@ -5768,11 +5892,15 @@
   "c": 3
  },
  {
-  "s": "Running low",
+  "s": "Running tests",
   "c": 3
  },
  {
-  "s": "Running tests",
+  "s": "Running the reconnect suite",
+  "c": 3
+ },
+ {
+  "s": "Running the suite to reproduce it first.",
   "c": 3
  },
  {
@@ -5820,6 +5948,10 @@
   "c": 3
  },
  {
+  "s": "Security",
+  "c": 3
+ },
+ {
   "s": "Segoe UI",
   "c": 3
  },
@@ -5840,6 +5972,10 @@
   "c": 3
  },
  {
+  "s": "Send now",
+  "c": 3
+ },
+ {
   "s": "September",
   "c": 3
  },
@@ -5849,6 +5985,10 @@
  },
  {
   "s": "Sharing",
+  "c": 3
+ },
+ {
+  "s": "Show built-in view",
   "c": 3
  },
  {
@@ -5868,7 +6008,7 @@
   "c": 3
  },
  {
-  "s": "Signed out",
+  "s": "Signed-in user changed",
   "c": 3
  },
  {
@@ -5885,6 +6025,14 @@
  },
  {
   "s": "Some thread titles not searched",
+  "c": 3
+ },
+ {
+  "s": "Someone",
+  "c": 3
+ },
+ {
+  "s": "Sort",
   "c": 3
  },
  {
@@ -5909,6 +6057,10 @@
  },
  {
   "s": "Starting soon",
+  "c": 3
+ },
+ {
+  "s": "Stop annotating",
   "c": 3
  },
  {
@@ -5948,6 +6100,10 @@
   "c": 3
  },
  {
+  "s": "Submit for approval",
+  "c": 3
+ },
+ {
   "s": "Subscribing",
   "c": 3
  },
@@ -5969,6 +6125,10 @@
  },
  {
   "s": "Sync adapter can only throw schema errors",
+  "c": 3
+ },
+ {
+  "s": "Tag",
   "c": 3
  },
  {
@@ -6028,6 +6188,10 @@
   "c": 3
  },
  {
+  "s": "The machine didn't answer",
+  "c": 3
+ },
+ {
   "s": "This browser",
   "c": 3
  },
@@ -6065,6 +6229,10 @@
  },
  {
   "s": "Thread menu open",
+  "c": 3
+ },
+ {
+  "s": "Thread settings",
   "c": 3
  },
  {
@@ -6144,10 +6312,6 @@
   "c": 3
  },
  {
-  "s": "Update connection",
-  "c": 3
- },
- {
   "s": "Update needed",
   "c": 3
  },
@@ -6224,7 +6388,7 @@
   "c": 3
  },
  {
-  "s": "Via",
+  "s": "Verify failed",
   "c": 3
  },
  {
@@ -6272,6 +6436,10 @@
   "c": 3
  },
  {
+  "s": "Waiting for Setup",
+  "c": 3
+ },
+ {
   "s": "Waiting on",
   "c": 3
  },
@@ -6289,10 +6457,6 @@
  },
  {
   "s": "Warnings",
-  "c": 3
- },
- {
-  "s": "Web",
   "c": 3
  },
  {
@@ -6320,7 +6484,7 @@
   "c": 3
  },
  {
-  "s": "Wrap lines",
+  "s": "Wrapped 2026",
   "c": 3
  },
  {
@@ -6345,6 +6509,10 @@
  },
  {
   "s": "Yield",
+  "c": 3
+ },
+ {
+  "s": "Your 2026 in Capy",
   "c": 3
  },
  {
@@ -6373,10 +6541,6 @@
  },
  {
   "s": "Your threads",
-  "c": 3
- },
- {
-  "s": "YYYY-MM-DD",
   "c": 3
  },
  {
@@ -6429,6 +6593,10 @@
  },
  {
   "s": "\"u4E0Au5348/u4E0Bu5348 \"hh\"u6642\"mm\"u5206\"ss\"u79D2 \"",
+  "c": 2
+ },
+ {
+  "s": "\\ No newline at end of file",
   "c": 2
  },
  {
@@ -6488,10 +6656,6 @@
   "c": 2
  },
  {
-  "s": "A member",
-  "c": 2
- },
- {
   "s": "A Promise cannot resolve to itself",
   "c": 2
  },
@@ -6501,14 +6665,6 @@
  },
  {
   "s": "A thread",
-  "c": 2
- },
- {
-  "s": "A_DTS/EXPRESS",
-  "c": 2
- },
- {
-  "s": "A_DTS/LOSSLESS",
   "c": 2
  },
  {
@@ -6560,7 +6716,7 @@
   "c": 2
  },
  {
-  "s": "Ada Lovelace",
+  "s": "Add a dark mode toggle to the settings page",
   "c": 2
  },
  {
@@ -6612,10 +6768,6 @@
   "c": 2
  },
  {
-  "s": "Add more",
-  "c": 2
- },
- {
   "s": "Add people or service users",
   "c": 2
  },
@@ -6648,6 +6800,10 @@
   "c": 2
  },
  {
+  "s": "Admins only",
+  "c": 2
+ },
+ {
   "s": "AES-CTR",
   "c": 2
  },
@@ -6676,7 +6832,7 @@
   "c": 2
  },
  {
-  "s": "Akhil Gupta",
+  "s": "Alan Kay",
   "c": 2
  },
  {
@@ -6844,6 +7000,10 @@
   "c": 2
  },
  {
+  "s": "Area",
+  "c": 2
+ },
+ {
   "s": "Aside prefix",
   "c": 2
  },
@@ -6908,7 +7068,11 @@
   "c": 2
  },
  {
-  "s": "audioTrack must be an InputAudioTrack.",
+  "s": "audioBuffer must be an AudioBuffer.",
+  "c": 2
+ },
+ {
+  "s": "Audit log",
   "c": 2
  },
  {
@@ -7004,11 +7168,27 @@
   "c": 2
  },
  {
+  "s": "Base UI",
+  "c": 2
+ },
+ {
+  "s": "Basic",
+  "c": 2
+ },
+ {
   "s": "Big Guy",
   "c": 2
  },
  {
+  "s": "Biggest month",
+  "c": 2
+ },
+ {
   "s": "Billing interval",
+  "c": 2
+ },
+ {
+  "s": "Billing suite",
   "c": 2
  },
  {
@@ -7036,7 +7216,15 @@
   "c": 2
  },
  {
+  "s": "Blood",
+  "c": 2
+ },
+ {
   "s": "Blushing Pink",
+  "c": 2
+ },
+ {
+  "s": "Body",
   "c": 2
  },
  {
@@ -7116,10 +7304,6 @@
   "c": 2
  },
  {
-  "s": "Cached",
-  "c": 2
- },
- {
   "s": "Caligraphic-Regular",
   "c": 2
  },
@@ -7160,14 +7344,6 @@
   "c": 2
  },
  {
-  "s": "Cancel editing",
-  "c": 2
- },
- {
-  "s": "Cancel reply",
-  "c": 2
- },
- {
   "s": "Cannot close `",
   "c": 2
  },
@@ -7188,6 +7364,10 @@
   "c": 2
  },
  {
+  "s": "Canvas 2D unavailable",
+  "c": 2
+ },
+ {
   "s": "Cap monthly reloads",
   "c": 2
  },
@@ -7200,11 +7380,11 @@
   "c": 2
  },
  {
-  "s": "Captains and Issues are GA",
+  "s": "Captain ID",
   "c": 2
  },
  {
-  "s": "Capturing",
+  "s": "Captains and Issues are GA",
   "c": 2
  },
  {
@@ -7232,11 +7412,19 @@
   "c": 2
  },
  {
+  "s": "Capy could not load this data",
+  "c": 2
+ },
+ {
   "s": "Capy credits only",
   "c": 2
  },
  {
   "s": "Capy didn't approve this version",
+  "c": 2
+ },
+ {
+  "s": "Capy is still loading",
   "c": 2
  },
  {
@@ -7344,10 +7532,6 @@
   "c": 2
  },
  {
-  "s": "Checks passed",
-  "c": 2
- },
- {
   "s": "Cherry-pick the fix onto a fresh branch",
   "c": 2
  },
@@ -7385,6 +7569,10 @@
  },
  {
   "s": "Claude Opus 5.5",
+  "c": 2
+ },
+ {
+  "s": "Cleanup",
   "c": 2
  },
  {
@@ -7436,6 +7624,10 @@
   "c": 2
  },
  {
+  "s": "Close find",
+  "c": 2
+ },
+ {
   "s": "Close pane",
   "c": 2
  },
@@ -7473,6 +7665,10 @@
  },
  {
   "s": "Code copied",
+  "c": 2
+ },
+ {
+  "s": "Cold start trace",
   "c": 2
  },
  {
@@ -7568,6 +7764,10 @@
   "c": 2
  },
  {
+  "s": "Connected, checking the host",
+  "c": 2
+ },
+ {
   "s": "Connection attempt aborted",
   "c": 2
  },
@@ -7584,19 +7784,15 @@
   "c": 2
  },
  {
+  "s": "Contact us",
+  "c": 2
+ },
+ {
   "s": "Container expected",
   "c": 2
  },
  {
   "s": "Content",
-  "c": 2
- },
- {
-  "s": "Content-Length",
-  "c": 2
- },
- {
-  "s": "Content-Range",
   "c": 2
  },
  {
@@ -7616,11 +7812,15 @@
   "c": 2
  },
  {
-  "s": "Contribution",
+  "s": "Contributions",
   "c": 2
  },
  {
   "s": "Convert to draft",
+  "c": 2
+ },
+ {
+  "s": "Copy address",
   "c": 2
  },
  {
@@ -7629,6 +7829,10 @@
  },
  {
   "s": "Copy branch",
+  "c": 2
+ },
+ {
+  "s": "Copy Captain ID",
   "c": 2
  },
  {
@@ -7669,6 +7873,10 @@
  },
  {
   "s": "Copying",
+  "c": 2
+ },
+ {
+  "s": "Cost",
   "c": 2
  },
  {
@@ -7725,6 +7933,10 @@
  },
  {
   "s": "Could not change your email",
+  "c": 2
+ },
+ {
+  "s": "Could not copy Captain ID",
   "c": 2
  },
  {
@@ -7804,7 +8016,15 @@
   "c": 2
  },
  {
+  "s": "Could not load people",
+  "c": 2
+ },
+ {
   "s": "Could not load skills",
+  "c": 2
+ },
+ {
+  "s": "Could not load the web bundle",
   "c": 2
  },
  {
@@ -7812,7 +8032,15 @@
   "c": 2
  },
  {
+  "s": "Could not load this request",
+  "c": 2
+ },
+ {
   "s": "Could not load this skill",
+  "c": 2
+ },
+ {
+  "s": "Could not load your connection, try again in a moment",
   "c": 2
  },
  {
@@ -7833,6 +8061,10 @@
  },
  {
   "s": "Could not open storage",
+  "c": 2
+ },
+ {
+  "s": "Could not post the comment",
   "c": 2
  },
  {
@@ -7857,10 +8089,6 @@
  },
  {
   "s": "Could not remove from crew",
-  "c": 2
- },
- {
-  "s": "Could not remove person",
   "c": 2
  },
  {
@@ -7932,6 +8160,10 @@
   "c": 2
  },
  {
+  "s": "Could not send your message, try again",
+  "c": 2
+ },
+ {
   "s": "Could not share",
   "c": 2
  },
@@ -7949,6 +8181,10 @@
  },
  {
   "s": "Could not start the login",
+  "c": 2
+ },
+ {
+  "s": "Could not start the thread",
   "c": 2
  },
  {
@@ -8016,6 +8252,10 @@
   "c": 2
  },
  {
+  "s": "Couldn't copy the image",
+  "c": 2
+ },
+ {
   "s": "Couldn't load",
   "c": 2
  },
@@ -8024,7 +8264,23 @@
   "c": 2
  },
  {
+  "s": "Couldn't move",
+  "c": 2
+ },
+ {
+  "s": "Couldn't open the link",
+  "c": 2
+ },
+ {
+  "s": "Couldn't open X",
+  "c": 2
+ },
+ {
   "s": "Couldn't reach Capy, check your connection and try again",
+  "c": 2
+ },
+ {
+  "s": "Couldn't send the change for approval",
   "c": 2
  },
  {
@@ -8048,6 +8304,10 @@
   "c": 2
  },
  {
+  "s": "Create projects",
+  "c": 2
+ },
+ {
   "s": "Create skill",
   "c": 2
  },
@@ -8057,10 +8317,6 @@
  },
  {
   "s": "Created at",
-  "c": 2
- },
- {
-  "s": "Created by",
   "c": 2
  },
  {
@@ -8125,6 +8381,10 @@
  },
  {
   "s": "Data",
+  "c": 2
+ },
+ {
+  "s": "Daybreak Blue",
   "c": 2
  },
  {
@@ -8204,6 +8464,10 @@
   "c": 2
  },
  {
+  "s": "Dependency repositories",
+  "c": 2
+ },
+ {
   "s": "Deprecated: the model ids of `favoriteModels`, in order, for older clients.",
   "c": 2
  },
@@ -8268,6 +8532,10 @@
   "c": 2
  },
  {
+  "s": "Dialog",
+  "c": 2
+ },
+ {
   "s": "Diff selection",
   "c": 2
  },
@@ -8277,10 +8545,6 @@
  },
  {
   "s": "Digit",
-  "c": 2
- },
- {
-  "s": "Disable line wrapping",
   "c": 2
  },
  {
@@ -8304,7 +8568,15 @@
   "c": 2
  },
  {
+  "s": "Docker settings changed after the last check",
+  "c": 2
+ },
+ {
   "s": "Dockerfile",
+  "c": 2
+ },
+ {
+  "s": "Docs",
   "c": 2
  },
  {
@@ -8360,10 +8632,6 @@
   "c": 2
  },
  {
-  "s": "Drive history",
-  "c": 2
- },
- {
   "s": "Drive is full",
   "c": 2
  },
@@ -8376,11 +8644,19 @@
   "c": 2
  },
  {
+  "s": "Each dot is an agent",
+  "c": 2
+ },
+ {
   "s": "Each member",
   "c": 2
  },
  {
-  "s": "Edit message",
+  "s": "Edit in composer",
+  "c": 2
+ },
+ {
+  "s": "Edit machine Setup",
   "c": 2
  },
  {
@@ -8504,7 +8780,7 @@
   "c": 2
  },
  {
-  "s": "Error while reading response stream. Attempting to resume.",
+  "s": "Estimated at your current pace",
   "c": 2
  },
  {
@@ -8525,6 +8801,10 @@
  },
  {
   "s": "Everyone in the org",
+  "c": 2
+ },
+ {
+  "s": "Everything else",
   "c": 2
  },
  {
@@ -8557,10 +8837,6 @@
  },
  {
   "s": "Expected a control sequence",
-  "c": 2
- },
- {
-  "s": "Expected ADTS frame, didn't get one.",
   "c": 2
  },
  {
@@ -8653,6 +8929,10 @@
  },
  {
   "s": "Filter by",
+  "c": 2
+ },
+ {
+  "s": "Filter issues",
   "c": 2
  },
  {
@@ -8772,10 +9052,6 @@
   "c": 2
  },
  {
-  "s": "For support and API requests",
-  "c": 2
- },
- {
   "s": "Force merge",
   "c": 2
  },
@@ -8844,7 +9120,15 @@
   "c": 2
  },
  {
+  "s": "Full page",
+  "c": 2
+ },
+ {
   "s": "Full repository name, e.g. owner/repo.",
+  "c": 2
+ },
+ {
+  "s": "Full text",
   "c": 2
  },
  {
@@ -8876,7 +9160,15 @@
   "c": 2
  },
  {
+  "s": "GitHub comments",
+  "c": 2
+ },
+ {
   "s": "GitHub connected",
+  "c": 2
+ },
+ {
+  "s": "GitHub Copilot",
   "c": 2
  },
  {
@@ -8928,10 +9220,6 @@
   "c": 2
  },
  {
-  "s": "Got it",
-  "c": 2
- },
- {
   "s": "GPT-5.6 Sol",
   "c": 2
  },
@@ -8961,6 +9249,10 @@
  },
  {
   "s": "Group events",
+  "c": 2
+ },
+ {
+  "s": "Growth",
   "c": 2
  },
  {
@@ -9036,10 +9328,6 @@
   "c": 2
  },
  {
-  "s": "Icons",
-  "c": 2
- },
- {
   "s": "Ignore",
   "c": 2
  },
@@ -9077,10 +9365,6 @@
  },
  {
   "s": "In Explore",
-  "c": 2
- },
- {
-  "s": "Inactive",
   "c": 2
  },
  {
@@ -9148,10 +9432,6 @@
   "c": 2
  },
  {
-  "s": "Internal error: Monotonicity violation.",
-  "c": 2
- },
- {
   "s": "Invalid character class range",
   "c": 2
  },
@@ -9189,14 +9469,6 @@
  },
  {
   "s": "Invalid machine file range",
-  "c": 2
- },
- {
-  "s": "Invalid MP3 header in priming packet.",
-  "c": 2
- },
- {
-  "s": "Invalid MP3 header in sample.",
   "c": 2
  },
  {
@@ -9380,15 +9652,15 @@
   "c": 2
  },
  {
+  "s": "Keep looking",
+  "c": 2
+ },
+ {
   "s": "Keep on top",
   "c": 2
  },
  {
   "s": "Keep plan",
-  "c": 2
- },
- {
-  "s": "Keiki",
   "c": 2
  },
  {
@@ -9409,6 +9681,14 @@
  },
  {
   "s": "Laptop",
+  "c": 2
+ },
+ {
+  "s": "Large",
+  "c": 2
+ },
+ {
+  "s": "Last 24 hours",
   "c": 2
  },
  {
@@ -9441,6 +9721,10 @@
  },
  {
   "s": "Let Capy write the setup",
+  "c": 2
+ },
+ {
+  "s": "Level",
   "c": 2
  },
  {
@@ -9584,11 +9868,11 @@
   "c": 2
  },
  {
-  "s": "Loading preview",
+  "s": "Loading people",
   "c": 2
  },
  {
-  "s": "Loading pull request",
+  "s": "Loading preview",
   "c": 2
  },
  {
@@ -9624,11 +9908,19 @@
   "c": 2
  },
  {
+  "s": "Loading thread",
+  "c": 2
+ },
+ {
   "s": "Lobby",
   "c": 2
  },
  {
   "s": "Locate",
+  "c": 2
+ },
+ {
+  "s": "Longest streak",
   "c": 2
  },
  {
@@ -9724,7 +10016,15 @@
   "c": 2
  },
  {
+  "s": "Manage org MCP servers and plugins",
+  "c": 2
+ },
+ {
   "s": "Manage projects",
+  "c": 2
+ },
+ {
+  "s": "Manage shared environment variables",
   "c": 2
  },
  {
@@ -9737,10 +10037,6 @@
  },
  {
   "s": "Mark ready for review",
-  "c": 2
- },
- {
-  "s": "Match case",
   "c": 2
  },
  {
@@ -9813,6 +10109,10 @@
  },
  {
   "s": "Mermaid",
+  "c": 2
+ },
+ {
+  "s": "Message",
   "c": 2
  },
  {
@@ -9969,10 +10269,6 @@
  },
  {
   "s": "My team",
-  "c": 2
- },
- {
-  "s": "My workspace",
   "c": 2
  },
  {
@@ -10144,6 +10440,10 @@
   "c": 2
  },
  {
+  "s": "No longer asked for",
+  "c": 2
+ },
+ {
   "s": "No matching files",
   "c": 2
  },
@@ -10304,10 +10604,6 @@
   "c": 2
  },
  {
-  "s": "Not verified",
-  "c": 2
- },
- {
   "s": "Not visible to you",
   "c": 2
  },
@@ -10368,10 +10664,6 @@
   "c": 2
  },
  {
-  "s": "Ogg",
-  "c": 2
- },
- {
   "s": "Okta",
   "c": 2
  },
@@ -10404,15 +10696,15 @@
   "c": 2
  },
  {
+  "s": "Only Admins can manage organization MCP servers and plugins in this organization",
+  "c": 2
+ },
+ {
   "s": "Only continue if you started this login in Capy",
   "c": 2
  },
  {
   "s": "Only organization admins and owners can view the audit log",
-  "c": 2
- },
- {
-  "s": "Only people added",
   "c": 2
  },
  {
@@ -10468,10 +10760,6 @@
   "c": 2
  },
  {
-  "s": "Open link",
-  "c": 2
- },
- {
   "s": "Open model picker",
   "c": 2
  },
@@ -10492,19 +10780,11 @@
   "c": 2
  },
  {
-  "s": "Open Settings",
-  "c": 2
- },
- {
   "s": "Open terminal",
   "c": 2
  },
  {
   "s": "Open to your email domain",
-  "c": 2
- },
- {
-  "s": "Open URL",
   "c": 2
  },
  {
@@ -10520,19 +10800,7 @@
   "c": 2
  },
  {
-  "s": "options.getSize must return or resolve to a non-negative integer.",
-  "c": 2
- },
- {
   "s": "options.onFinalize, when provided, must be a function.",
-  "c": 2
- },
- {
-  "s": "options.onFrame, when provided, must be a function.",
-  "c": 2
- },
- {
-  "s": "options.timestampBase, when provided, must be one of 'synced-zero', 'zero', or 'unix'.",
   "c": 2
  },
  {
@@ -10580,6 +10848,10 @@
   "c": 2
  },
  {
+  "s": "Outline",
+  "c": 2
+ },
+ {
   "s": "Output excerpt",
   "c": 2
  },
@@ -10605,6 +10877,10 @@
  },
  {
   "s": "P-256",
+  "c": 2
+ },
+ {
+  "s": "Page not found",
   "c": 2
  },
  {
@@ -10640,7 +10916,15 @@
   "c": 2
  },
  {
+  "s": "Paste a link",
+  "c": 2
+ },
+ {
   "s": "Paste a reference to link",
+  "c": 2
+ },
+ {
+  "s": "Patchless diff passed its line limit",
   "c": 2
  },
  {
@@ -10653,6 +10937,10 @@
  },
  {
   "s": "Per minute",
+  "c": 2
+ },
+ {
+  "s": "Performance",
   "c": 2
  },
  {
@@ -10724,10 +11012,6 @@
   "c": 2
  },
  {
-  "s": "Platform",
-  "c": 2
- },
- {
   "s": "Platform default",
   "c": 2
  },
@@ -10752,10 +11036,6 @@
   "c": 2
  },
  {
-  "s": "Posted",
-  "c": 2
- },
- {
   "s": "Posted to",
   "c": 2
  },
@@ -10765,10 +11045,6 @@
  },
  {
   "s": "Power-ups",
-  "c": 2
- },
- {
-  "s": "PR status",
   "c": 2
  },
  {
@@ -10789,10 +11065,6 @@
  },
  {
   "s": "Previous item in list",
-  "c": 2
- },
- {
-  "s": "Previous match",
   "c": 2
  },
  {
@@ -10892,6 +11164,10 @@
   "c": 2
  },
  {
+  "s": "Pull request section",
+  "c": 2
+ },
+ {
   "s": "Pull request title",
   "c": 2
  },
@@ -10916,6 +11192,10 @@
   "c": 2
  },
  {
+  "s": "Query",
+  "c": 2
+ },
+ {
   "s": "Quiet Slack posts",
   "c": 2
  },
@@ -10936,15 +11216,15 @@
   "c": 2
  },
  {
-  "s": "Randomize",
-  "c": 2
- },
- {
   "s": "Re-render the tab strip in both themes",
   "c": 2
  },
  {
   "s": "Reach private services from machines on your tailnet",
+  "c": 2
+ },
+ {
+  "s": "React",
   "c": 2
  },
  {
@@ -10964,11 +11244,11 @@
   "c": 2
  },
  {
-  "s": "Read Slack as you",
+  "s": "Read when the current response finishes",
   "c": 2
  },
  {
-  "s": "Read when the current response finishes",
+  "s": "Reading document",
   "c": 2
  },
  {
@@ -10977,6 +11257,10 @@
  },
  {
   "s": "Reading presentation",
+  "c": 2
+ },
+ {
+  "s": "Reading workbook",
   "c": 2
  },
  {
@@ -11048,6 +11332,14 @@
   "c": 2
  },
  {
+  "s": "Release",
+  "c": 2
+ },
+ {
+  "s": "Reliability",
+  "c": 2
+ },
+ {
   "s": "Reload Capy",
   "c": 2
  },
@@ -11068,15 +11360,11 @@
   "c": 2
  },
  {
-  "s": "Remove from this list",
-  "c": 2
- },
- {
   "s": "Remove header",
   "c": 2
  },
  {
-  "s": "Remove link",
+  "s": "Remove link?",
   "c": 2
  },
  {
@@ -11148,6 +11436,10 @@
   "c": 2
  },
  {
+  "s": "Repository Setup file",
+  "c": 2
+ },
+ {
   "s": "Reproduce the reconnect race under load",
   "c": 2
  },
@@ -11204,7 +11496,15 @@
   "c": 2
  },
  {
+  "s": "Restrict Members",
+  "c": 2
+ },
+ {
   "s": "Resume",
+  "c": 2
+ },
+ {
+  "s": "Retry backoff in the scheduler",
   "c": 2
  },
  {
@@ -11300,10 +11600,6 @@
   "c": 2
  },
  {
-  "s": "Roll back",
-  "c": 2
- },
- {
   "s": "Rollback",
   "c": 2
  },
@@ -11312,23 +11608,11 @@
   "c": 2
  },
  {
-  "s": "Rotate left",
-  "c": 2
- },
- {
-  "s": "Rotate right",
-  "c": 2
- },
- {
   "s": "Rotate token",
   "c": 2
  },
  {
   "s": "Routing",
-  "c": 2
- },
- {
-  "s": "Rules and files Capy follows on every review",
   "c": 2
  },
  {
@@ -11369,6 +11653,10 @@
  },
  {
   "s": "Running a shell loop",
+  "c": 2
+ },
+ {
+  "s": "Running low",
   "c": 2
  },
  {
@@ -11424,6 +11712,10 @@
   "c": 2
  },
  {
+  "s": "Save anyway",
+  "c": 2
+ },
+ {
   "s": "Save changes before automating",
   "c": 2
  },
@@ -11433,6 +11725,10 @@
  },
  {
   "s": "Save keys",
+  "c": 2
+ },
+ {
+  "s": "Save the PNG instead",
   "c": 2
  },
  {
@@ -11461,6 +11757,14 @@
  },
  {
   "s": "SCO-3",
+  "c": 2
+ },
+ {
+  "s": "SCO-63602",
+  "c": 2
+ },
+ {
+  "s": "SCO-73050",
   "c": 2
  },
  {
@@ -11560,6 +11864,10 @@
   "c": 2
  },
  {
+  "s": "Secrets",
+  "c": 2
+ },
+ {
   "s": "Security check did not pass, try again",
   "c": 2
  },
@@ -11616,6 +11924,10 @@
   "c": 2
  },
  {
+  "s": "Send message",
+  "c": 2
+ },
+ {
   "s": "Sending review",
   "c": 2
  },
@@ -11625,6 +11937,10 @@
  },
  {
   "s": "Sent",
+  "c": 2
+ },
+ {
+  "s": "Sent for approval",
   "c": 2
  },
  {
@@ -11684,11 +12000,19 @@
   "c": 2
  },
  {
+  "s": "Shape",
+  "c": 2
+ },
+ {
   "s": "Shape load failed",
   "c": 2
  },
  {
   "s": "Share preview",
+  "c": 2
+ },
+ {
+  "s": "Share this page",
   "c": 2
  },
  {
@@ -11753,6 +12077,10 @@
  },
  {
   "s": "Side chat",
+  "c": 2
+ },
+ {
+  "s": "Side sheet",
   "c": 2
  },
  {
@@ -11852,6 +12180,10 @@
   "c": 2
  },
  {
+  "s": "Slack canvases",
+  "c": 2
+ },
+ {
   "s": "Slack channel",
   "c": 2
  },
@@ -11876,15 +12208,11 @@
   "c": 2
  },
  {
-  "s": "Someone",
+  "s": "Something else",
   "c": 2
  },
  {
   "s": "Something went wrong, try again",
-  "c": 2
- },
- {
-  "s": "Sort",
   "c": 2
  },
  {
@@ -11952,11 +12280,11 @@
   "c": 2
  },
  {
-  "s": "Stop watching",
+  "s": "Store for this thread",
   "c": 2
  },
  {
-  "s": "Store for this thread",
+  "s": "Sub",
   "c": 2
  },
  {
@@ -12009,10 +12337,6 @@
  },
  {
   "s": "Sysbox",
-  "c": 2
- },
- {
-  "s": "Tag",
   "c": 2
  },
  {
@@ -12120,15 +12444,19 @@
   "c": 2
  },
  {
+  "s": "The link opens the latest version",
+  "c": 2
+ },
+ {
+  "s": "The machine call was cancelled",
+  "c": 2
+ },
+ {
   "s": "The machine could not be kept awake",
   "c": 2
  },
  {
   "s": "The machine could not wake",
-  "c": 2
- },
- {
-  "s": "The machine didn't answer",
   "c": 2
  },
  {
@@ -12164,7 +12492,19 @@
   "c": 2
  },
  {
+  "s": "The plugin can read these from Capy",
+  "c": 2
+ },
+ {
+  "s": "The plugin cancelled this action",
+  "c": 2
+ },
+ {
   "s": "The plugin has not compiled yet",
+  "c": 2
+ },
+ {
+  "s": "The plugin is no longer available to you",
   "c": 2
  },
  {
@@ -12248,6 +12588,10 @@
   "c": 2
  },
  {
+  "s": "This organization requires single sign-on",
+  "c": 2
+ },
+ {
   "s": "This organization requires two-step verification",
   "c": 2
  },
@@ -12324,6 +12668,10 @@
   "c": 2
  },
  {
+  "s": "Thread pane tab",
+  "c": 2
+ },
+ {
   "s": "Thread status",
   "c": 2
  },
@@ -12356,6 +12704,10 @@
   "c": 2
  },
  {
+  "s": "To do",
+  "c": 2
+ },
+ {
   "s": "Toast stacking regression on mixed heights",
   "c": 2
  },
@@ -12384,7 +12736,7 @@
   "c": 2
  },
  {
-  "s": "Token with \"",
+  "s": "Too large to show in full, so it can't be approved",
   "c": 2
  },
  {
@@ -12397,6 +12749,14 @@
  },
  {
   "s": "Took a screenshot of",
+  "c": 2
+ },
+ {
+  "s": "Tool",
+  "c": 2
+ },
+ {
+  "s": "Tooltip",
   "c": 2
  },
  {
@@ -12664,19 +13024,11 @@
   "c": 2
  },
  {
-  "s": "Verified",
-  "c": 2
- },
- {
   "s": "Verifying",
   "c": 2
  },
  {
   "s": "Version unavailable",
-  "c": 2
- },
- {
-  "s": "videoTrack must be an InputVideoTrack.",
   "c": 2
  },
  {
@@ -12689,6 +13041,10 @@
  },
  {
   "s": "View latest",
+  "c": 2
+ },
+ {
+  "s": "View latest to share",
   "c": 2
  },
  {
@@ -12716,19 +13072,23 @@
   "c": 2
  },
  {
-  "s": "Vorbis decoder description is too short.",
+  "s": "Waiting for DNS",
   "c": 2
  },
  {
-  "s": "Waited",
+  "s": "Waiting for its machine",
   "c": 2
  },
  {
-  "s": "Waiting for Setup",
+  "s": "Waiting for the connector",
   "c": 2
  },
  {
   "s": "Waiting for the machine to connect",
+  "c": 2
+ },
+ {
+  "s": "Waiting on an Admin",
   "c": 2
  },
  {
@@ -12804,10 +13164,6 @@
   "c": 2
  },
  {
-  "s": "When both options.width and options.height are provided, options.fit must also be provided.",
-  "c": 2
- },
- {
   "s": "When Capy should use this skill",
   "c": 2
  },
@@ -12828,15 +13184,7 @@
   "c": 2
  },
  {
-  "s": "Withdraw",
-  "c": 2
- },
- {
   "s": "Withdrawing",
-  "c": 2
- },
- {
-  "s": "Withdrawn",
   "c": 2
  },
  {
@@ -12853,6 +13201,10 @@
  },
  {
   "s": "Would fail",
+  "c": 2
+ },
+ {
+  "s": "Wrap lines",
   "c": 2
  },
  {
@@ -12889,6 +13241,10 @@
  },
  {
   "s": "You've hit your 5-hour limit",
+  "c": 2
+ },
+ {
+  "s": "Your 2026",
   "c": 2
  },
  {
@@ -12964,18 +13320,6 @@
   "c": 1
  },
  {
-  "s": ",``,`**Suggested Sat/Sun/Mon grouping:**`,",
-  "c": 1
- },
- {
-  "s": ",``,`3. Verification, cost, and report`,``,",
-  "c": 1
- },
- {
-  "s": ",`Notes`,`3. inside code`,",
-  "c": 1
- },
- {
   "s": ":`Allowed dock access to personal data`,",
   "c": 1
  },
@@ -13008,10 +13352,6 @@
   "c": 1
  },
  {
-  "s": ":r instanceof Pe?",
-  "c": 1
- },
- {
   "s": ". .morphTargetsRelative must be consistent throughout all geometries.",
   "c": 1
  },
@@ -13033,6 +13373,10 @@
  },
  {
   "s": ". The geometry must have either an index or a position attribute",
+  "c": 1
+ },
+ {
+  "s": ".nnFrom a machine with that key, run:nn",
   "c": 1
  },
  {
@@ -13364,22 +13708,6 @@
   "c": 1
  },
  {
-  "s": "| A, thumbnail tray | 1 | Yes |",
-  "c": 1
- },
- {
-  "s": "| B, image in text | 2 | Yes |",
-  "c": 1
- },
- {
-  "s": "| C, chip strip | 1 | Clips after 3 |",
-  "c": 1
- },
- {
-  "s": "| Direction | Clicks to attach | Fits at 390 |",
-  "c": 1
- },
- {
   "s": "| is not an ISO8601 Duration",
   "c": 1
  },
@@ -13393,6 +13721,22 @@
  },
  {
   "s": "0 GB org capacity",
+  "c": 1
+ },
+ {
+  "s": "03:15Z",
+  "c": 1
+ },
+ {
+  "s": "04:00Z",
+  "c": 1
+ },
+ {
+  "s": "04:30Z",
+  "c": 1
+ },
+ {
+  "s": "09:00 PT",
   "c": 1
  },
  {
@@ -13560,7 +13904,11 @@
   "c": 1
  },
  {
-  "s": "470 of 512 GB",
+  "s": "450 38px Inter",
+  "c": 1
+ },
+ {
+  "s": "500 130px Inter",
   "c": 1
  },
  {
@@ -13576,11 +13924,23 @@
   "c": 1
  },
  {
-  "s": "96 of 512 GB",
+  "s": "64 GB",
   "c": 1
  },
  {
-  "s": "a \"YYYY-MM-DD\" date or \"\"",
+  "s": "7,132 GB",
+  "c": 1
+ },
+ {
+  "s": "710 130px Inter",
+  "c": 1
+ },
+ {
+  "s": "942 of 1024 GB",
+  "c": 1
+ },
+ {
+  "s": "96 of 1024 GB",
   "c": 1
  },
  {
@@ -13632,6 +13992,10 @@
   "c": 1
  },
  {
+  "s": "A card needs at least 5 threads on 3 days",
+  "c": 1
+ },
+ {
   "s": "A case reducer on a non-draftable value must not return undefined",
   "c": 1
  },
@@ -13661,6 +14025,10 @@
  },
  {
   "s": "A component received props it cannot render",
+  "c": 1
+ },
+ {
+  "s": "A contribution",
   "c": 1
  },
  {
@@ -13772,6 +14140,10 @@
   "c": 1
  },
  {
+  "s": "a JSON-serializable response body",
+  "c": 1
+ },
+ {
   "s": "A Kbd chip rides after the label",
   "c": 1
  },
@@ -13800,6 +14172,10 @@
   "c": 1
  },
  {
+  "s": "A link can name up to 50 people",
+  "c": 1
+ },
+ {
   "s": "A list's remembered layout, replayed while it loads",
   "c": 1
  },
@@ -13817,6 +14193,14 @@
  },
  {
   "s": "A machine you extended sleeps when that time ends",
+  "c": 1
+ },
+ {
+  "s": "A member's own model plans and API keys",
+  "c": 1
+ },
+ {
+  "s": "A modal or drawer cannot open another one",
   "c": 1
  },
  {
@@ -13877,6 +14261,10 @@
  },
  {
   "s": "A revoked device no longer shares folders",
+  "c": 1
+ },
+ {
+  "s": "A rounded square, never a circle",
   "c": 1
  },
  {
@@ -13944,6 +14332,10 @@
   "c": 1
  },
  {
+  "s": "A stored value cannot be null, use remove instead",
+  "c": 1
+ },
+ {
   "s": "A stronger agent for long threads",
   "c": 1
  },
@@ -14005,6 +14397,14 @@
  },
  {
   "s": "A vertical list, usually of Row children.",
+  "c": 1
+ },
+ {
+  "s": "A_DTS/EXPRESS",
+  "c": 1
+ },
+ {
+  "s": "A_DTS/LOSSLESS",
   "c": 1
  },
  {
@@ -14224,6 +14624,14 @@
   "c": 1
  },
  {
+  "s": "Acts as you",
+  "c": 1
+ },
+ {
+  "s": "Acts as you, Capy asks you to confirm each one",
+  "c": 1
+ },
+ {
   "s": "Actual Size",
   "c": 1
  },
@@ -14253,10 +14661,6 @@
  },
  {
   "s": "Add a dark mode toggle",
-  "c": 1
- },
- {
-  "s": "Add a dark mode toggle to the settings page",
   "c": 1
  },
  {
@@ -14328,6 +14732,14 @@
   "c": 1
  },
  {
+  "s": "Add card",
+  "c": 1
+ },
+ {
+  "s": "Add cloud credentials",
+  "c": 1
+ },
+ {
   "s": "Add command",
   "c": 1
  },
@@ -14392,6 +14804,10 @@
   "c": 1
  },
  {
+  "s": "Add instruction for future reviews",
+  "c": 1
+ },
+ {
   "s": "Add labels",
   "c": 1
  },
@@ -14401,6 +14817,10 @@
  },
  {
   "s": "Add Modal credentials",
+  "c": 1
+ },
+ {
+  "s": "Add nats to the kappu startup",
   "c": 1
  },
  {
@@ -14528,6 +14948,10 @@
   "c": 1
  },
  {
+  "s": "Added from X",
+  "c": 1
+ },
+ {
   "s": "Added label",
   "c": 1
  },
@@ -14644,18 +15068,6 @@
   "c": 1
  },
  {
-  "s": "Admins only",
-  "c": 1
- },
- {
-  "s": "ADTS does not support subtitles.",
-  "c": 1
- },
- {
-  "s": "ADTS does not support video.",
-  "c": 1
- },
- {
   "s": "Advanced colors",
   "c": 1
  },
@@ -14752,6 +15164,14 @@
   "c": 1
  },
  {
+  "s": "Agent work by model",
+  "c": 1
+ },
+ {
+  "s": "Agent work by month",
+  "c": 1
+ },
+ {
   "s": "Agent-created threads",
   "c": 1
  },
@@ -14785,10 +15205,6 @@
  },
  {
   "s": "Akhil's ThinkPad",
-  "c": 1
- },
- {
-  "s": "Alan Kay",
   "c": 1
  },
  {
@@ -14836,6 +15252,10 @@
   "c": 1
  },
  {
+  "s": "All others",
+  "c": 1
+ },
+ {
   "s": "All project repositories are already enabled",
   "c": 1
  },
@@ -14857,6 +15277,10 @@
  },
  {
   "s": "All Threads",
+  "c": 1
+ },
+ {
+  "s": "All time",
   "c": 1
  },
  {
@@ -14897,6 +15321,10 @@
  },
  {
   "s": "Allow Gemini 4 Neon for unit-01",
+  "c": 1
+ },
+ {
+  "s": "Allow in this thread",
   "c": 1
  },
  {
@@ -14956,11 +15384,11 @@
   "c": 1
  },
  {
-  "s": "Also waiting:",
+  "s": "also, where are we on the iOS group look?",
   "c": 1
  },
  {
-  "s": "also, where are we on the iOS group look?",
+  "s": "Alvarez",
   "c": 1
  },
  {
@@ -14984,15 +15412,15 @@
   "c": 1
  },
  {
+  "s": "Amara",
+  "c": 1
+ },
+ {
   "s": "Amazon",
   "c": 1
  },
  {
   "s": "Amazon Q Developer",
-  "c": 1
- },
- {
-  "s": "Ambassador",
   "c": 1
  },
  {
@@ -15012,15 +15440,19 @@
   "c": 1
  },
  {
-  "s": "an \"https://\" URL",
-  "c": 1
- },
- {
   "s": "An admin must enter these keys before threads can use this server",
   "c": 1
  },
  {
   "s": "An admin of this organization turns reviews on",
+  "c": 1
+ },
+ {
+  "s": "An Admin reviews each change before it applies",
+  "c": 1
+ },
+ {
+  "s": "An Admin reviews Setup changes",
   "c": 1
  },
  {
@@ -15077,6 +15509,10 @@
  },
  {
   "s": "An organization admin can check it under Settings u2192 Docks",
+  "c": 1
+ },
+ {
+  "s": "An own icon replaces the glyph and takes the color",
   "c": 1
  },
  {
@@ -15156,15 +15592,7 @@
   "c": 1
  },
  {
-  "s": "Annual return",
-  "c": 1
- },
- {
   "s": "Annual, save 20%",
-  "c": 1
- },
- {
-  "s": "Another admin changed these settings",
   "c": 1
  },
  {
@@ -15185,6 +15613,10 @@
  },
  {
   "s": "Another organization holds this repositoryu2019s review billing",
+  "c": 1
+ },
+ {
+  "s": "Another plugin window is already open",
   "c": 1
  },
  {
@@ -15213,6 +15645,10 @@
  },
  {
   "s": "Answered ask",
+  "c": 1
+ },
+ {
+  "s": "Answering the tweets thread and Justin now",
   "c": 1
  },
  {
@@ -15268,6 +15704,10 @@
   "c": 1
  },
  {
+  "s": "Anyone who can see this thread",
+  "c": 1
+ },
+ {
   "s": "Anyone with the link can open it, no account needed",
   "c": 1
  },
@@ -15317,6 +15757,10 @@
  },
  {
   "s": "API keys unavailable",
+  "c": 1
+ },
+ {
+  "s": "API reads from replicas",
   "c": 1
  },
  {
@@ -15396,6 +15840,10 @@
   "c": 1
  },
  {
+  "s": "Applies only to this repository",
+  "c": 1
+ },
+ {
   "s": "Applies to this thread only",
   "c": 1
  },
@@ -15413,6 +15861,10 @@
  },
  {
   "s": "Approve a machine asking to join Capy",
+  "c": 1
+ },
+ {
+  "s": "Approve and apply",
   "c": 1
  },
  {
@@ -15436,7 +15888,19 @@
   "c": 1
  },
  {
+  "s": "Approve the v1 build plan and start the first slice",
+  "c": 1
+ },
+ {
   "s": "Approved by Capy",
+  "c": 1
+ },
+ {
+  "s": "Approving one closes the others",
+  "c": 1
+ },
+ {
+  "s": "Approving this closes the other waiting request",
   "c": 1
  },
  {
@@ -15445,6 +15909,10 @@
  },
  {
   "s": "Ara",
+  "c": 1
+ },
+ {
+  "s": "Archive a thread",
   "c": 1
  },
  {
@@ -15465,10 +15933,6 @@
  },
  {
   "s": "Archiving",
-  "c": 1
- },
- {
-  "s": "Area",
   "c": 1
  },
  {
@@ -15512,6 +15976,14 @@
   "c": 1
  },
  {
+  "s": "AS IS",
+  "c": 1
+ },
+ {
+  "s": "As of 12:55 PM, recent usage may be missing",
+  "c": 1
+ },
+ {
   "s": "As you",
   "c": 1
  },
@@ -15541,6 +16013,10 @@
  },
  {
   "s": "Ask",
+  "c": 1
+ },
+ {
+  "s": "Ask a question or tell us what you need",
   "c": 1
  },
  {
@@ -15609,6 +16085,10 @@
  },
  {
   "s": "Ask the Captain's owner to raise or remove the limit to resume",
+  "c": 1
+ },
+ {
+  "s": "Asked for this yourself? Capy retries it as you",
   "c": 1
  },
  {
@@ -15788,14 +16268,6 @@
   "c": 1
  },
  {
-  "s": "Audio decoder already registered.",
-  "c": 1
- },
- {
-  "s": "Audio encoder already registered.",
-  "c": 1
- },
- {
   "s": "Audio slice not kept",
   "c": 1
  },
@@ -15816,11 +16288,11 @@
   "c": 1
  },
  {
-  "s": "Audit events",
+  "s": "audioTrack must be an InputAudioTrack.",
   "c": 1
  },
  {
-  "s": "Audit log",
+  "s": "Audit events",
   "c": 1
  },
  {
@@ -15893,6 +16365,10 @@
  },
  {
   "s": "Authorization credential header",
+  "c": 1
+ },
+ {
+  "s": "Authorization header",
   "c": 1
  },
  {
@@ -16152,6 +16628,10 @@
   "c": 1
  },
  {
+  "s": "Background compaction on Claude Code seats",
+  "c": 1
+ },
+ {
   "s": "Background effect",
   "c": 1
  },
@@ -16177,6 +16657,10 @@
  },
  {
   "s": "Bad input format: expected Buffer or string",
+  "c": 1
+ },
+ {
+  "s": "Badges",
   "c": 1
  },
  {
@@ -16288,6 +16772,10 @@
   "c": 1
  },
  {
+  "s": "Beam",
+  "c": 1
+ },
+ {
   "s": "Beancount",
   "c": 1
  },
@@ -16344,6 +16832,10 @@
   "c": 1
  },
  {
+  "s": "Best practices and conventions Capy follows on every review",
+  "c": 1
+ },
+ {
   "s": "Better requests",
   "c": 1
  },
@@ -16353,6 +16845,10 @@
  },
  {
   "s": "Big Guy machines",
+  "c": 1
+ },
+ {
+  "s": "Biggest swarm",
   "c": 1
  },
  {
@@ -16381,6 +16877,10 @@
  },
  {
   "s": "Billing activity",
+  "c": 1
+ },
+ {
+  "s": "Billing and usage",
   "c": 1
  },
  {
@@ -16440,14 +16940,6 @@
   "c": 1
  },
  {
-  "s": "blob must be a Blob.",
-  "c": 1
- },
- {
-  "s": "Blob reader stopped unexpectedly before all requested data was read.",
-  "c": 1
- },
- {
   "s": "Block and disconnect this dock?",
   "c": 1
  },
@@ -16461,6 +16953,10 @@
  },
  {
   "s": "Blocked by a rule on GitHub",
+  "c": 1
+ },
+ {
+  "s": "Blocked, rotate the token to reconnect",
   "c": 1
  },
  {
@@ -16616,6 +17112,10 @@
   "c": 1
  },
  {
+  "s": "Bring me directions for attachments in the composer",
+  "c": 1
+ },
+ {
   "s": "Bring sessions from other coding agents into Capy",
   "c": 1
  },
@@ -16736,10 +17236,6 @@
   "c": 1
  },
  {
-  "s": "Build the group look on iOS",
-  "c": 1
- },
- {
   "s": "Build the Windows installer",
   "c": 1
  },
@@ -16780,6 +17276,10 @@
   "c": 1
  },
  {
+  "s": "Built-in",
+  "c": 1
+ },
+ {
   "s": "Bulk bar",
   "c": 1
  },
@@ -16812,6 +17312,10 @@
   "c": 1
  },
  {
+  "s": "Busy and disabled",
+  "c": 1
+ },
+ {
   "s": "Button hover",
   "c": 1
  },
@@ -16821,6 +17325,10 @@
  },
  {
   "s": "By Capy",
+  "c": 1
+ },
+ {
+  "s": "By model",
   "c": 1
  },
  {
@@ -17016,11 +17524,19 @@
   "c": 1
  },
  {
+  "s": "Cancel editing",
+  "c": 1
+ },
+ {
   "s": "Cancel plan now",
   "c": 1
  },
  {
   "s": "Cancel plan?",
+  "c": 1
+ },
+ {
+  "s": "Cancel reply",
   "c": 1
  },
  {
@@ -17140,10 +17656,6 @@
   "c": 1
  },
  {
-  "s": "Cannot finalize an empty ADTS file: not a single packet was added.",
-  "c": 1
- },
- {
   "s": "Cannot finalize before starting.",
   "c": 1
  },
@@ -17220,10 +17732,6 @@
   "c": 1
  },
  {
-  "s": "canvas must be an HTMLCanvasElement or OffscreenCanvas.",
-  "c": 1
- },
- {
   "s": "Cap retry backoff",
   "c": 1
  },
@@ -17272,7 +17780,7 @@
   "c": 1
  },
  {
-  "s": "Captain goals",
+  "s": "Captain ID copied",
   "c": 1
  },
  {
@@ -17388,6 +17896,14 @@
   "c": 1
  },
  {
+  "s": "Capy can't search Slack with this connection",
+  "c": 1
+ },
+ {
+  "s": "Capy cannot ask for confirmation here",
+  "c": 1
+ },
+ {
   "s": "Capy cannot write here, new worktrees fail until you choose another",
   "c": 1
  },
@@ -17397,6 +17913,10 @@
  },
  {
   "s": "Capy checks the token with one short request before saving it",
+  "c": 1
+ },
+ {
+  "s": "Capy closed the confirmation",
   "c": 1
  },
  {
@@ -17424,15 +17944,19 @@
   "c": 1
  },
  {
-  "s": "Capy could not load this data",
-  "c": 1
- },
- {
   "s": "Capy could not reach the machine for this call",
   "c": 1
  },
  {
+  "s": "Capy could not reach your machine, send a message to try again",
+  "c": 1
+ },
+ {
   "s": "Capy could not sign the token, check again in a few minutes",
+  "c": 1
+ },
+ {
+  "s": "Capy could not start your machine, send a message to try again",
   "c": 1
  },
  {
@@ -17516,7 +18040,11 @@
   "c": 1
  },
  {
-  "s": "Capy is still loading",
+  "s": "Capy is still loading this file, try again",
+  "c": 1
+ },
+ {
+  "s": "Capy is still loading this folder, try again",
   "c": 1
  },
  {
@@ -17636,6 +18164,10 @@
   "c": 1
  },
  {
+  "s": "Capy support",
+  "c": 1
+ },
+ {
   "s": "Capy support will contact you",
   "c": 1
  },
@@ -17661,10 +18193,6 @@
  },
  {
   "s": "Capy web dev",
-  "c": 1
- },
- {
-  "s": "Capy will retry this action if you allow it",
   "c": 1
  },
  {
@@ -17720,14 +18248,6 @@
   "c": 1
  },
  {
-  "s": "CapySandbox machines",
-  "c": 1
- },
- {
-  "s": "CapySandbox prod cluster",
-  "c": 1
- },
- {
   "s": "Card as the field",
   "c": 1
  },
@@ -17737,6 +18257,10 @@
  },
  {
   "s": "Card hover",
+  "c": 1
+ },
+ {
+  "s": "Card in a message",
   "c": 1
  },
  {
@@ -17900,6 +18424,10 @@
   "c": 1
  },
  {
+  "s": "Changed since you asked, not carried over",
+  "c": 1
+ },
+ {
   "s": "Changed since you started editing",
   "c": 1
  },
@@ -17969,6 +18497,14 @@
  },
  {
   "s": "Changing remotes",
+  "c": 1
+ },
+ {
+  "s": "Changing this replaces your waiting request, including its other changes",
+  "c": 1
+ },
+ {
+  "s": "Changing to Pro",
   "c": 1
  },
  {
@@ -18085,6 +18621,10 @@
  },
  {
   "s": "Check key",
+  "c": 1
+ },
+ {
+  "s": "Check outdated",
   "c": 1
  },
  {
@@ -18432,6 +18972,10 @@
   "c": 1
  },
  {
+  "s": "Chip strip",
+  "c": 1
+ },
+ {
   "s": "Chip-height, for inline sentence controls",
   "c": 1
  },
@@ -18560,6 +19104,10 @@
   "c": 1
  },
  {
+  "s": "Choose what happens when a key runs out",
+  "c": 1
+ },
+ {
   "s": "Choose what happens when included usage runs out",
   "c": 1
  },
@@ -18677,6 +19225,14 @@
  },
  {
   "s": "Class diagram",
+  "c": 1
+ },
+ {
+  "s": "Classified",
+  "c": 1
+ },
+ {
+  "s": "Classifying",
   "c": 1
  },
  {
@@ -18805,6 +19361,10 @@
  },
  {
   "s": "Click a node to pin it",
+  "c": 1
+ },
+ {
+  "s": "Clickable badges gain hover and focus",
   "c": 1
  },
  {
@@ -18948,6 +19508,10 @@
   "c": 1
  },
  {
+  "s": "Cloud or paired device, with size and subagents on hover",
+  "c": 1
+ },
+ {
   "s": "Cloud phones v2",
   "c": 1
  },
@@ -19017,10 +19581,6 @@
  },
  {
   "s": "Codemode catalog",
-  "c": 1
- },
- {
-  "s": "CODEOWNERS, GitHub workflows, infra files, and lockfiles always need human approval",
   "c": 1
  },
  {
@@ -19133,6 +19693,10 @@
  },
  {
   "s": "Comment before merging",
+  "c": 1
+ },
+ {
+  "s": "Comment on a pull request as you",
   "c": 1
  },
  {
@@ -19360,10 +19924,6 @@
   "c": 1
  },
  {
-  "s": "Computer use ended",
-  "c": 1
- },
- {
   "s": "Computer use off",
   "c": 1
  },
@@ -19540,7 +20100,19 @@
   "c": 1
  },
  {
+  "s": "Connect GitHub or Google",
+  "c": 1
+ },
+ {
+  "s": "Connect GitHub or Google to use free models",
+  "c": 1
+ },
+ {
   "s": "Connect GitHub to use your bypass permissions",
+  "c": 1
+ },
+ {
+  "s": "Connect integrations",
   "c": 1
  },
  {
@@ -19589,6 +20161,10 @@
  },
  {
   "s": "Connect the Stripe MCP server",
+  "c": 1
+ },
+ {
+  "s": "Connect their own subscriptions and keys",
   "c": 1
  },
  {
@@ -19652,10 +20228,6 @@
   "c": 1
  },
  {
-  "s": "Connected, checking the host",
-  "c": 1
- },
- {
   "s": "Connecting didn't finish, remove it and connect again",
   "c": 1
  },
@@ -19696,6 +20268,10 @@
   "c": 1
  },
  {
+  "s": "Connector offline",
+  "c": 1
+ },
+ {
   "s": "Connects from its own Settings page",
   "c": 1
  },
@@ -19732,10 +20308,6 @@
   "c": 1
  },
  {
-  "s": "Contact us",
-  "c": 1
- },
- {
   "s": "Contact us to change your plan",
   "c": 1
  },
@@ -19760,7 +20332,15 @@
   "c": 1
  },
  {
+  "s": "Content-Encoding",
+  "c": 1
+ },
+ {
   "s": "Content-length",
+  "c": 1
+ },
+ {
+  "s": "Content-Length",
   "c": 1
  },
  {
@@ -19844,11 +20424,19 @@
   "c": 1
  },
  {
-  "s": "Contributions",
+  "s": "Continues this thread on your own computer",
   "c": 1
  },
  {
-  "s": "Control Calculator",
+  "s": "Contribution logged",
+  "c": 1
+ },
+ {
+  "s": "Contribution removed",
+  "c": 1
+ },
+ {
+  "s": "Contribution updated",
   "c": 1
  },
  {
@@ -19913,10 +20501,6 @@
  },
  {
   "s": "Copilot Pro or Business",
-  "c": 1
- },
- {
-  "s": "Copy address",
   "c": 1
  },
  {
@@ -20000,6 +20584,10 @@
   "c": 1
  },
  {
+  "s": "Copy only right after a click or key press",
+  "c": 1
+ },
+ {
   "s": "Copy public key",
   "c": 1
  },
@@ -20021,6 +20609,10 @@
  },
  {
   "s": "Copy the link and open it in your browser",
+  "c": 1
+ },
+ {
+  "s": "Copy the link and send it, Capy does not notify them",
   "c": 1
  },
  {
@@ -20061,10 +20653,6 @@
  },
  {
   "s": "Corrupted zip: can't find the ZIP64 end of central directory locator",
-  "c": 1
- },
- {
-  "s": "Cost",
   "c": 1
  },
  {
@@ -20140,6 +20728,10 @@
   "c": 1
  },
  {
+  "s": "Could not archive the thread",
+  "c": 1
+ },
+ {
   "s": "Could not ask for access",
   "c": 1
  },
@@ -20209,6 +20801,10 @@
  },
  {
   "s": "Could not change the passkey deadline",
+  "c": 1
+ },
+ {
+  "s": "Could not change the role",
   "c": 1
  },
  {
@@ -20580,6 +21176,10 @@
   "c": 1
  },
  {
+  "s": "Could not encode PNG",
+  "c": 1
+ },
+ {
   "s": "Could not encode the frame",
   "c": 1
  },
@@ -20617,6 +21217,10 @@
  },
  {
   "s": "Could not finish signing in",
+  "c": 1
+ },
+ {
+  "s": "Could not finish the machine call, try again",
   "c": 1
  },
  {
@@ -20808,10 +21412,6 @@
   "c": 1
  },
  {
-  "s": "Could not load people",
-  "c": 1
- },
- {
   "s": "Could not load plugin",
   "c": 1
  },
@@ -20829,6 +21429,10 @@
  },
  {
   "s": "Could not load repository settings",
+  "c": 1
+ },
+ {
+  "s": "Could not load roles",
   "c": 1
  },
  {
@@ -20868,15 +21472,15 @@
   "c": 1
  },
  {
-  "s": "Could not load this request",
-  "c": 1
- },
- {
   "s": "Could not load threads",
   "c": 1
  },
  {
   "s": "Could not load variables",
+  "c": 1
+ },
+ {
+  "s": "Could not load your ambassador page",
   "c": 1
  },
  {
@@ -20889,6 +21493,10 @@
  },
  {
   "s": "Could not load your referrals",
+  "c": 1
+ },
+ {
+  "s": "Could not log your contribution, try again",
   "c": 1
  },
  {
@@ -20940,6 +21548,10 @@
   "c": 1
  },
  {
+  "s": "Could not open the link to anyone",
+  "c": 1
+ },
+ {
   "s": "Could not open the Revyl dashboard",
   "c": 1
  },
@@ -20969,10 +21581,6 @@
  },
  {
   "s": "could not post SIF trailer, worker is missing",
-  "c": 1
- },
- {
-  "s": "Could not post the comment",
   "c": 1
  },
  {
@@ -21204,6 +21812,10 @@
   "c": 1
  },
  {
+  "s": "Could not remove this person",
+  "c": 1
+ },
+ {
   "s": "Could not remove this setting",
   "c": 1
  },
@@ -21213,6 +21825,10 @@
  },
  {
   "s": "Could not remove thread from folder",
+  "c": 1
+ },
+ {
+  "s": "Could not remove your contribution, try again",
   "c": 1
  },
  {
@@ -21384,6 +22000,10 @@
   "c": 1
  },
  {
+  "s": "Could not save GitHub comments",
+  "c": 1
+ },
+ {
   "s": "Could not save instructions",
   "c": 1
  },
@@ -21528,6 +22148,10 @@
   "c": 1
  },
  {
+  "s": "Could not save your contribution, try again",
+  "c": 1
+ },
+ {
   "s": "Could not save your web default model",
   "c": 1
  },
@@ -21568,6 +22192,10 @@
   "c": 1
  },
  {
+  "s": "Could not send the message",
+  "c": 1
+ },
+ {
   "s": "Could not send the report",
   "c": 1
  },
@@ -21593,6 +22221,10 @@
  },
  {
   "s": "Could not share the thread",
+  "c": 1
+ },
+ {
+  "s": "Could not share this file",
   "c": 1
  },
  {
@@ -21632,11 +22264,11 @@
   "c": 1
  },
  {
-  "s": "Could not start the thread",
+  "s": "Could not stop run",
   "c": 1
  },
  {
-  "s": "Could not stop run",
+  "s": "Could not stop the thread",
   "c": 1
  },
  {
@@ -21693,6 +22325,10 @@
  },
  {
   "s": "Could not turn on sound",
+  "c": 1
+ },
+ {
+  "s": "Could not turn on this plugin",
   "c": 1
  },
  {
@@ -21948,6 +22584,10 @@
   "c": 1
  },
  {
+  "s": "Couldn't approve the change",
+  "c": 1
+ },
+ {
   "s": "Couldn't check current spend",
   "c": 1
  },
@@ -21984,11 +22624,23 @@
   "c": 1
  },
  {
+  "s": "Couldn't load older messages",
+  "c": 1
+ },
+ {
   "s": "Couldn't load sharing for this file",
   "c": 1
  },
  {
   "s": "Couldn't load this conversation",
+  "c": 1
+ },
+ {
+  "s": "Couldn't load this range",
+  "c": 1
+ },
+ {
+  "s": "Couldn't make the image",
   "c": 1
  },
  {
@@ -22004,7 +22656,31 @@
   "c": 1
  },
  {
+  "s": "Couldn't reach Capy",
+  "c": 1
+ },
+ {
   "s": "Couldn't reach Claude to check the token, try again in a minute",
+  "c": 1
+ },
+ {
+  "s": "Couldn't refresh the conversation",
+  "c": 1
+ },
+ {
+  "s": "Couldn't reject the change",
+  "c": 1
+ },
+ {
+  "s": "Couldn't retry",
+  "c": 1
+ },
+ {
+  "s": "Couldn't roll back the Setup",
+  "c": 1
+ },
+ {
+  "s": "Couldn't save",
   "c": 1
  },
  {
@@ -22012,7 +22688,19 @@
   "c": 1
  },
  {
+  "s": "Couldn't share the image",
+  "c": 1
+ },
+ {
   "s": "Couldn't switch now, switch at renewal instead or contact support",
+  "c": 1
+ },
+ {
+  "s": "Couldn't withdraw the change",
+  "c": 1
+ },
+ {
+  "s": "Couldn't withdraw the request",
   "c": 1
  },
  {
@@ -22029,10 +22717,6 @@
  },
  {
   "s": "Couldnu2019t check existing names, saving may replace a variable",
-  "c": 1
- },
- {
-  "s": "Couldnu2019t check plan",
   "c": 1
  },
  {
@@ -22057,10 +22741,6 @@
  },
  {
   "s": "Couldnu2019t install on phone",
-  "c": 1
- },
- {
-  "s": "Couldnu2019t load extra machines",
   "c": 1
  },
  {
@@ -22116,6 +22796,10 @@
   "c": 1
  },
  {
+  "s": "Couldnu2019t retry this as your request, try again",
+  "c": 1
+ },
+ {
   "s": "Couldnu2019t save memory",
   "c": 1
  },
@@ -22124,11 +22808,19 @@
   "c": 1
  },
  {
+  "s": "Count",
+  "c": 1
+ },
+ {
   "s": "Count token readers in packages/web",
   "c": 1
  },
  {
   "s": "Counted",
+  "c": 1
+ },
+ {
+  "s": "Counter",
   "c": 1
  },
  {
@@ -22144,11 +22836,19 @@
   "c": 1
  },
  {
+  "s": "Counts for",
+  "c": 1
+ },
+ {
   "s": "Counts only",
   "c": 1
  },
  {
   "s": "Counts toward",
+  "c": 1
+ },
+ {
+  "s": "Counts usage recorded in this period",
   "c": 1
  },
  {
@@ -22232,6 +22932,10 @@
   "c": 1
  },
  {
+  "s": "Create automations",
+  "c": 1
+ },
+ {
   "s": "Create Captain",
   "c": 1
  },
@@ -22264,7 +22968,15 @@
   "c": 1
  },
  {
+  "s": "Create private threads",
+  "c": 1
+ },
+ {
   "s": "Create pull request",
+  "c": 1
+ },
+ {
+  "s": "Create read-write API keys",
   "c": 1
  },
  {
@@ -22297,6 +23009,10 @@
  },
  {
   "s": "Created automation",
+  "c": 1
+ },
+ {
+  "s": "Created by",
   "c": 1
  },
  {
@@ -22353,10 +23069,6 @@
  },
  {
   "s": "Creating tag",
-  "c": 1
- },
- {
-  "s": "creationTime is out of the range representable by Matroska files.",
   "c": 1
  },
  {
@@ -22548,7 +23260,15 @@
   "c": 1
  },
  {
+  "s": "Customer escalations and enterprise support",
+  "c": 1
+ },
+ {
   "s": "Cut",
+  "c": 1
+ },
+ {
+  "s": "Cut cold start on the API worker",
   "c": 1
  },
  {
@@ -22581,10 +23301,6 @@
  },
  {
   "s": "d ship **B** on desktop and keep A",
-  "c": 1
- },
- {
-  "s": "D_WEBVTT/SUBTITLES",
   "c": 1
  },
  {
@@ -22656,10 +23372,6 @@
   "c": 1
  },
  {
-  "s": "Daybreak Blue",
-  "c": 1
- },
- {
   "s": "Daybreak Blue and Red",
   "c": 1
  },
@@ -22685,10 +23397,6 @@
  },
  {
   "s": "Decide on the ring fix",
-  "c": 1
- },
- {
-  "s": "Decoder must be a CustomVideoDecoder or CustomAudioDecoder.",
   "c": 1
  },
  {
@@ -22780,6 +23488,10 @@
   "c": 1
  },
  {
+  "s": "Degraded",
+  "c": 1
+ },
+ {
   "s": "Delegate an issue to Capy from Linear",
   "c": 1
  },
@@ -22801,10 +23513,6 @@
  },
  {
   "s": "Delete column",
-  "c": 1
- },
- {
-  "s": "Delete for everyone",
   "c": 1
  },
  {
@@ -23000,10 +23708,6 @@
   "c": 1
  },
  {
-  "s": "Dependency repositories",
-  "c": 1
- },
- {
   "s": "DEPENDENCY_ARROW|GENERALIZATION|FORWARD_SOLID|BACKWARD_SOLID|MARKERLESS_SOLID|FORWARD_CIRCLE|BACKWARD_CIRCLE|FORWARD_CROSS|BACKWARD_CROSS",
   "c": 1
  },
@@ -23025,6 +23729,10 @@
  },
  {
   "s": "Deployment: dev",
+  "c": 1
+ },
+ {
+  "s": "Deployments",
   "c": 1
  },
  {
@@ -23065,6 +23773,10 @@
  },
  {
   "s": "Description saved",
+  "c": 1
+ },
+ {
+  "s": "Deselect repositories without review billing or turn on auto review for them",
   "c": 1
  },
  {
@@ -23240,10 +23952,6 @@
   "c": 1
  },
  {
-  "s": "Dialog",
-  "c": 1
- },
- {
   "s": "Did not receive reconnect response",
   "c": 1
  },
@@ -23328,11 +24036,19 @@
   "c": 1
  },
  {
+  "s": "Directions are built in the real app. Six calls are yours.",
+  "c": 1
+ },
+ {
   "s": "Disable auto-merge",
   "c": 1
  },
  {
   "s": "Disable automation",
+  "c": 1
+ },
+ {
+  "s": "Disable line wrapping",
   "c": 1
  },
  {
@@ -23365,10 +24081,6 @@
  },
  {
   "s": "Discard and close",
-  "c": 1
- },
- {
-  "s": "Discard draft and reload",
   "c": 1
  },
  {
@@ -23468,11 +24180,19 @@
   "c": 1
  },
  {
+  "s": "Dmitri",
+  "c": 1
+ },
+ {
   "s": "DNS record",
   "c": 1
  },
  {
   "s": "Do a step on the desktop",
+  "c": 1
+ },
+ {
+  "s": "Do not flag snapshot or generated file changes",
   "c": 1
  },
  {
@@ -23492,6 +24212,10 @@
   "c": 1
  },
  {
+  "s": "Dock default",
+  "c": 1
+ },
+ {
   "s": "Dock not found",
   "c": 1
  },
@@ -23508,11 +24232,11 @@
   "c": 1
  },
  {
-  "s": "Docks for your own machines, and Office file previews",
+  "s": "Docker settings changed",
   "c": 1
  },
  {
-  "s": "Docs",
+  "s": "Docks for your own machines, and Office file previews",
   "c": 1
  },
  {
@@ -23529,6 +24253,10 @@
  },
  {
   "s": "Don't have the app?",
+  "c": 1
+ },
+ {
+  "s": "Don't save",
   "c": 1
  },
  {
@@ -23553,10 +24281,6 @@
  },
  {
   "s": "Done. The change is on the branch and CI is running",
-  "c": 1
- },
- {
-  "s": "Donu2019t allow",
   "c": 1
  },
  {
@@ -23716,7 +24440,7 @@
   "c": 1
  },
  {
-  "s": "Drive history storage",
+  "s": "Drive history",
   "c": 1
  },
  {
@@ -23744,10 +24468,6 @@
   "c": 1
  },
  {
-  "s": "Drive storage",
-  "c": 1
- },
- {
   "s": "Drive unreachable",
   "c": 1
  },
@@ -23757,6 +24477,10 @@
  },
  {
   "s": "Drop files to upload",
+  "c": 1
+ },
+ {
+  "s": "Drop the legacy export endpoint",
   "c": 1
  },
  {
@@ -23801,6 +24525,10 @@
  },
  {
   "s": "DTS requires a priming packet.",
+  "c": 1
+ },
+ {
+  "s": "Dubois",
   "c": 1
  },
  {
@@ -23872,6 +24600,10 @@
   "c": 1
  },
  {
+  "s": "Each light is a merged PR",
+  "c": 1
+ },
+ {
   "s": "Each member adds an API key",
   "c": 1
  },
@@ -23893,6 +24625,10 @@
  },
  {
   "s": "Each opening and every later push",
+  "c": 1
+ },
+ {
+  "s": "Each row can be set back on its own",
   "c": 1
  },
  {
@@ -23928,6 +24664,18 @@
   "c": 1
  },
  {
+  "s": "Edit and send again",
+  "c": 1
+ },
+ {
+  "s": "Edit and submit again",
+  "c": 1
+ },
+ {
+  "s": "Edit contribution",
+  "c": 1
+ },
+ {
   "s": "Edit failed",
   "c": 1
  },
@@ -23944,11 +24692,19 @@
   "c": 1
  },
  {
+  "s": "Edit issue states and labels",
+  "c": 1
+ },
+ {
   "s": "Edit label",
   "c": 1
  },
  {
   "s": "Edit memory",
+  "c": 1
+ },
+ {
+  "s": "Edit message",
   "c": 1
  },
  {
@@ -23984,6 +24740,10 @@
   "c": 1
  },
  {
+  "s": "Edited files",
+  "c": 1
+ },
+ {
   "s": "Edited image",
   "c": 1
  },
@@ -24009,6 +24769,10 @@
  },
  {
   "s": "Editing cancels any run waiting for device access",
+  "c": 1
+ },
+ {
+  "s": "Editing files",
   "c": 1
  },
  {
@@ -24249,10 +25013,6 @@
  },
  {
   "s": "EncodedAudioChunk is not available in this environment.",
-  "c": 1
- },
- {
-  "s": "Encoder must be a CustomVideoEncoder or CustomAudioEncoder.",
   "c": 1
  },
  {
@@ -24696,6 +25456,10 @@
   "c": 1
  },
  {
+  "s": "Every row is already restricted",
+  "c": 1
+ },
+ {
   "s": "Every source",
   "c": 1
  },
@@ -24752,11 +25516,7 @@
   "c": 1
  },
  {
-  "s": "Everyone who can see this thread",
-  "c": 1
- },
- {
-  "s": "Everything else",
+  "s": "Everything a Member can do, and only Admins can",
   "c": 1
  },
  {
@@ -24785,6 +25545,14 @@
  },
  {
   "s": "Example token",
+  "c": 1
+ },
+ {
+  "s": "Except where it adds a link",
+  "c": 1
+ },
+ {
+  "s": "Except where it bolds text",
   "c": 1
  },
  {
@@ -24864,6 +25632,18 @@
   "c": 1
  },
  {
+  "s": "Expected a streaming response",
+  "c": 1
+ },
+ {
+  "s": "Expected a valid JSON body",
+  "c": 1
+ },
+ {
+  "s": "Expected ADTS frame, didn't get one.",
+  "c": 1
+ },
+ {
   "s": "Expected an `acorn` instance passed in as `options.acorn`",
   "c": 1
  },
@@ -24893,10 +25673,6 @@
  },
  {
   "s": "Expected l or c or r",
-  "c": 1
- },
- {
-  "s": "Expected match.",
   "c": 1
  },
  {
@@ -25044,10 +25820,6 @@
   "c": 1
  },
  {
-  "s": "Failed to fetch",
-  "c": 1
- },
- {
   "s": "Failed to load Clerk JS",
   "c": 1
  },
@@ -25148,6 +25920,14 @@
   "c": 1
  },
  {
+  "s": "Fallback frame",
+  "c": 1
+ },
+ {
+  "s": "Fallback on the muted fill, never the accent",
+  "c": 1
+ },
+ {
   "s": "False",
   "c": 1
  },
@@ -25188,6 +25968,10 @@
   "c": 1
  },
  {
+  "s": "Favorite model on Capy",
+  "c": 1
+ },
+ {
   "s": "Favorite models",
   "c": 1
  },
@@ -25225,6 +26009,10 @@
  },
  {
   "s": "Fennel",
+  "c": 1
+ },
+ {
+  "s": "Ferreira",
   "c": 1
  },
  {
@@ -25285,6 +26073,18 @@
  },
  {
   "s": "File actions",
+  "c": 1
+ },
+ {
+  "s": "File card in a thread",
+  "c": 1
+ },
+ {
+  "s": "File changed, review again",
+  "c": 1
+ },
+ {
+  "s": "File changed, review it before sharing",
   "c": 1
  },
  {
@@ -25532,10 +26332,6 @@
   "c": 1
  },
  {
-  "s": "Filter issues",
-  "c": 1
- },
- {
   "s": "Filter members",
   "c": 1
  },
@@ -25557,6 +26353,10 @@
  },
  {
   "s": "Filter suggestions",
+  "c": 1
+ },
+ {
+  "s": "Filtered by capy/core",
   "c": 1
  },
  {
@@ -25700,10 +26500,6 @@
   "c": 1
  },
  {
-  "s": "First byte of Vorbis decoder description must be 2.",
-  "c": 1
- },
- {
   "s": "First child",
   "c": 1
  },
@@ -25729,6 +26525,10 @@
  },
  {
   "s": "First review only, when a pull request opens",
+  "c": 1
+ },
+ {
+  "s": "First Setup",
   "c": 1
  },
  {
@@ -25776,11 +26576,7 @@
   "c": 1
  },
  {
-  "s": "FLAC does not support subtitles.",
-  "c": 1
- },
- {
-  "s": "FLAC does not support video.",
+  "s": "Flag API endpoints that skip the authorization check",
   "c": 1
  },
  {
@@ -25921,10 +26717,6 @@
  },
  {
   "s": "For every member",
-  "c": 1
- },
- {
-  "s": "For Ogg, Opus decoder description is required.",
   "c": 1
  },
  {
@@ -26076,7 +26868,15 @@
   "c": 1
  },
  {
+  "s": "Free plan",
+  "c": 1
+ },
+ {
   "s": "Free version isn't available in your region",
+  "c": 1
+ },
+ {
+  "s": "Free while you are an ambassador",
   "c": 1
  },
  {
@@ -26120,6 +26920,10 @@
   "c": 1
  },
  {
+  "s": "From a thread",
+  "c": 1
+ },
+ {
   "s": "From Captains",
   "c": 1
  },
@@ -26141,6 +26945,10 @@
  },
  {
   "s": "Frozen preview",
+  "c": 1
+ },
+ {
+  "s": "Full address",
   "c": 1
  },
  {
@@ -26169,10 +26977,6 @@
  },
  {
   "s": "Full name",
-  "c": 1
- },
- {
-  "s": "Full page",
   "c": 1
  },
  {
@@ -26464,6 +27268,10 @@
   "c": 1
  },
  {
+  "s": "GitHub or Google connection needed",
+  "c": 1
+ },
+ {
   "s": "GitHub personal access token",
   "c": 1
  },
@@ -26732,7 +27540,11 @@
   "c": 1
  },
  {
-  "s": "GPU machines",
+  "s": "GPU and Windows VMs on this key",
+  "c": 1
+ },
+ {
+  "s": "GPU or Windows VM",
   "c": 1
  },
  {
@@ -26832,10 +27644,6 @@
   "c": 1
  },
  {
-  "s": "Growth",
-  "c": 1
- },
- {
   "s": "Gruvbox",
   "c": 1
  },
@@ -26892,6 +27700,10 @@
   "c": 1
  },
  {
+  "s": "H100!",
+  "c": 1
+ },
+ {
   "s": "Hack",
   "c": 1
  },
@@ -26905,6 +27717,14 @@
  },
  {
   "s": "Half circle",
+  "c": 1
+ },
+ {
+  "s": "Hana",
+  "c": 1
+ },
+ {
+  "s": "Hana Novak",
   "c": 1
  },
  {
@@ -27012,6 +27832,10 @@
   "c": 1
  },
  {
+  "s": "Hears about",
+  "c": 1
+ },
+ {
   "s": "Heatmap in the same ink, arrow keys move between cells",
   "c": 1
  },
@@ -27025,6 +27849,10 @@
  },
  {
   "s": "Held revokes were not posted",
+  "c": 1
+ },
+ {
+  "s": "Help with an event",
   "c": 1
  },
  {
@@ -27141,10 +27969,6 @@
  },
  {
   "s": "Hjson",
-  "c": 1
- },
- {
-  "s": "HLS outputs require `OutputOptions.target` to be a PathedTarget.",
   "c": 1
  },
  {
@@ -27276,7 +28100,7 @@
   "c": 1
  },
  {
-  "s": "How thorough Capy is, what it skips, and what it follows",
+  "s": "How thorough Capy is, what it follows, and what it skips",
   "c": 1
  },
  {
@@ -27301,6 +28125,10 @@
  },
  {
   "s": "HTML extension is disabled on strict mode",
+  "c": 1
+ },
+ {
+  "s": "Http",
   "c": 1
  },
  {
@@ -27396,11 +28224,11 @@
   "c": 1
  },
  {
-  "s": "Icon only",
+  "s": "Icon button",
   "c": 1
  },
  {
-  "s": "Id: 01M1PH2S6R7Z1XK5Q0DMV3N8AB",
+  "s": "Icon only",
   "c": 1
  },
  {
@@ -27480,15 +28308,15 @@
   "c": 1
  },
  {
+  "s": "Ignored files and untracked files over 2 MiB",
+  "c": 1
+ },
+ {
   "s": "Illegal delimiter: '",
   "c": 1
  },
  {
   "s": "Illegal operation: double free on SourceRef.",
-  "c": 1
- },
- {
-  "s": "Image copied",
   "c": 1
  },
  {
@@ -27744,6 +28572,10 @@
   "c": 1
  },
  {
+  "s": "Ines",
+  "c": 1
+ },
+ {
   "s": "Inflate",
   "c": 1
  },
@@ -27800,6 +28632,10 @@
   "c": 1
  },
  {
+  "s": "Initials",
+  "c": 1
+ },
+ {
   "s": "initTarget must return or resolve to a Target.",
   "c": 1
  },
@@ -27809,10 +28645,6 @@
  },
  {
   "s": "Inkling 2 Small",
-  "c": 1
- },
- {
-  "s": "Inline",
   "c": 1
  },
  {
@@ -28104,6 +28936,10 @@
   "c": 1
  },
  {
+  "s": "Interactive",
+  "c": 1
+ },
+ {
   "s": "Interface",
   "c": 1
  },
@@ -28128,10 +28964,6 @@
   "c": 1
  },
  {
-  "s": "Internal error: track is already registered in a playlist.",
-  "c": 1
- },
- {
   "s": "Interrupt the current run",
   "c": 1
  },
@@ -28149,6 +28981,10 @@
  },
  {
   "s": "Invalid #EXT-X-KEY: AES-128 requires a URI attribute.",
+  "c": 1
+ },
+ {
+  "s": "Invalid AAC sampling frequency index.",
   "c": 1
  },
  {
@@ -28269,10 +29105,6 @@
  },
  {
   "s": "Invalid file: elements are nested too deeply.",
-  "c": 1
- },
- {
-  "s": "Invalid FLAC frame: Invalid block size.",
   "c": 1
  },
  {
@@ -28464,6 +29296,10 @@
   "c": 1
  },
  {
+  "s": "Invite people",
+  "c": 1
+ },
+ {
   "s": "Invite your team by email",
   "c": 1
  },
@@ -28584,6 +29420,10 @@
   "c": 1
  },
  {
+  "s": "Issue sync stopped",
+  "c": 1
+ },
+ {
   "s": "Issuer",
   "c": 1
  },
@@ -28597,6 +29437,10 @@
  },
  {
   "s": "Issues board, Drive editing, and a faster Capy",
+  "c": 1
+ },
+ {
+  "s": "issues Capy Review found are resolved",
   "c": 1
  },
  {
@@ -28628,10 +29472,6 @@
   "c": 1
  },
  {
-  "s": "It is shared with the organization that owns the file",
-  "c": 1
- },
- {
   "s": "It isn't answering. If it stopped, Capy is restarting it.",
   "c": 1
  },
@@ -28649,6 +29489,10 @@
  },
  {
   "s": "It may have been pruned from the build history",
+  "c": 1
+ },
+ {
+  "s": "It may have been removed, or you can't open it",
   "c": 1
  },
  {
@@ -28872,10 +29716,6 @@
   "c": 1
  },
  {
-  "s": "Keep looking",
-  "c": 1
- },
- {
   "s": "Keep new work off Capy's cloud",
   "c": 1
  },
@@ -28960,11 +29800,19 @@
   "c": 1
  },
  {
+  "s": "Keiki",
+  "c": 1
+ },
+ {
   "s": "Keiki MCP proposal declined",
   "c": 1
  },
  {
   "s": "Keiki MCP proposal waiting on you",
+  "c": 1
+ },
+ {
+  "s": "Kenji",
   "c": 1
  },
  {
@@ -29156,10 +30004,6 @@
   "c": 1
  },
  {
-  "s": "Large",
-  "c": 1
- },
- {
   "s": "Large lanes still open",
   "c": 1
  },
@@ -29184,14 +30028,6 @@
   "c": 1
  },
  {
-  "s": "Largest machine size",
-  "c": 1
- },
- {
-  "s": "Last 24 hours",
-  "c": 1
- },
- {
   "s": "Last 30 days",
   "c": 1
  },
@@ -29209,6 +30045,10 @@
  },
  {
   "s": "Last child",
+  "c": 1
+ },
+ {
+  "s": "Last hour",
   "c": 1
  },
  {
@@ -29408,10 +30248,6 @@
   "c": 1
  },
  {
-  "s": "Let Capy list, read, create, and edit Canvases in every thread",
-  "c": 1
- },
- {
   "s": "Let Capy read Slack as you",
   "c": 1
  },
@@ -29436,15 +30272,15 @@
   "c": 1
  },
  {
+  "s": "Lets Capy list, read, create, and edit Canvases in every thread",
+  "c": 1
+ },
+ {
   "s": "Lets Capy show live windows and take screenshots",
   "c": 1
  },
  {
   "s": "Lets Capy show live windows and take screenshots, reopen Capy after allowing",
-  "c": 1
- },
- {
-  "s": "Level",
   "c": 1
  },
  {
@@ -29508,6 +30344,10 @@
   "c": 1
  },
  {
+  "s": "Lindqvist",
+  "c": 1
+ },
+ {
   "s": "Line count by file category",
   "c": 1
  },
@@ -29533,10 +30373,6 @@
  },
  {
   "s": "Linear is temporarily unavailable",
-  "c": 1
- },
- {
-  "s": "Linear issue sync",
   "c": 1
  },
  {
@@ -29912,10 +30748,6 @@
   "c": 1
  },
  {
-  "s": "Load failed",
-  "c": 1
- },
- {
   "s": "Load latest",
   "c": 1
  },
@@ -29976,6 +30808,10 @@
   "c": 1
  },
  {
+  "s": "Loading Captain",
+  "c": 1
+ },
+ {
   "s": "Loading chart",
   "c": 1
  },
@@ -30012,10 +30848,6 @@
   "c": 1
  },
  {
-  "s": "Loading extra machines",
-  "c": 1
- },
- {
   "s": "Loading goals",
   "c": 1
  },
@@ -30029,6 +30861,10 @@
  },
  {
   "s": "Loading is the same plot with resting bars",
+  "c": 1
+ },
+ {
+  "s": "Loading issue",
   "c": 1
  },
  {
@@ -30057,10 +30893,6 @@
  },
  {
   "s": "Loading organization projects",
-  "c": 1
- },
- {
-  "s": "Loading people",
   "c": 1
  },
  {
@@ -30132,7 +30964,7 @@
   "c": 1
  },
  {
-  "s": "Loading thread",
+  "s": "Loading usage",
   "c": 1
  },
  {
@@ -30141,6 +30973,14 @@
  },
  {
   "s": "Loading verification",
+  "c": 1
+ },
+ {
+  "s": "Loading your ambassador page",
+  "c": 1
+ },
+ {
+  "s": "Loading your year",
   "c": 1
  },
  {
@@ -30204,7 +31044,23 @@
   "c": 1
  },
  {
+  "s": "Log a contribution",
+  "c": 1
+ },
+ {
+  "s": "Log a video, guide, repo or meetup about Capy",
+  "c": 1
+ },
+ {
+  "s": "Log contribution",
+  "c": 1
+ },
+ {
   "s": "Log file",
+  "c": 1
+ },
+ {
+  "s": "Logged",
   "c": 1
  },
  {
@@ -30237,6 +31093,10 @@
  },
  {
   "s": "Long transcript for scroll probes",
+  "c": 1
+ },
+ {
+  "s": "Look back at your agents, active days and biggest day",
   "c": 1
  },
  {
@@ -30280,7 +31140,15 @@
   "c": 1
  },
  {
+  "s": "Lowest severity to post",
+  "c": 1
+ },
+ {
   "s": "Luau",
+  "c": 1
+ },
+ {
+  "s": "Lucas",
   "c": 1
  },
  {
@@ -30748,6 +31616,10 @@
   "c": 1
  },
  {
+  "s": "Mac machines limit",
+  "c": 1
+ },
+ {
   "s": "MacBook Pro",
   "c": 1
  },
@@ -30785,6 +31657,10 @@
  },
  {
   "s": "Machine filter",
+  "c": 1
+ },
+ {
+  "s": "Machine handler",
   "c": 1
  },
  {
@@ -30880,6 +31756,10 @@
   "c": 1
  },
  {
+  "s": "Machines keep the Setup in use",
+  "c": 1
+ },
+ {
   "s": "Machines reach it directly, or through your tailnet",
   "c": 1
  },
@@ -30929,6 +31809,10 @@
  },
  {
   "s": "Make Capy look like yours",
+  "c": 1
+ },
+ {
+  "s": "Make me a member",
   "c": 1
  },
  {
@@ -31080,6 +31964,10 @@
   "c": 1
  },
  {
+  "s": "Match case",
+  "c": 1
+ },
+ {
   "s": "Match Case",
   "c": 1
  },
@@ -31093,6 +31981,10 @@
  },
  {
   "s": "Matched",
+  "c": 1
+ },
+ {
+  "s": "Matches iOS today, clips after three",
   "c": 1
  },
  {
@@ -31125,6 +32017,10 @@
  },
  {
   "s": "Material Theme Palenight",
+  "c": 1
+ },
+ {
+  "s": "Matroska",
   "c": 1
  },
  {
@@ -31276,11 +32172,19 @@
   "c": 1
  },
  {
+  "s": "Members can always",
+  "c": 1
+ },
+ {
   "s": "Members can change this",
   "c": 1
  },
  {
   "s": "Members can override fallback",
+  "c": 1
+ },
+ {
+  "s": "Members do this without asking",
   "c": 1
  },
  {
@@ -31356,6 +32260,10 @@
   "c": 1
  },
  {
+  "s": "Menon",
+  "c": 1
+ },
+ {
   "s": "Mention @Capy in a channel",
   "c": 1
  },
@@ -31400,6 +32308,10 @@
   "c": 1
  },
  {
+  "s": "Merge capy#15857, the billing page plan card",
+  "c": 1
+ },
+ {
   "s": "Merge capy#9013",
   "c": 1
  },
@@ -31432,10 +32344,6 @@
   "c": 1
  },
  {
-  "s": "Message",
-  "c": 1
- },
- {
   "s": "Message actions",
   "c": 1
  },
@@ -31465,6 +32373,10 @@
  },
  {
   "s": "Message posted",
+  "c": 1
+ },
+ {
+  "s": "Message sent",
   "c": 1
  },
  {
@@ -31568,6 +32480,10 @@
   "c": 1
  },
  {
+  "s": "Migration plan attached",
+  "c": 1
+ },
+ {
   "s": "MimeType missing from trackInfo, cannot set up E2EE cryptor",
   "c": 1
  },
@@ -31652,11 +32568,19 @@
   "c": 1
  },
  {
+  "s": "Missing or changed usage",
+  "c": 1
+ },
+ {
   "s": "Missing permissions",
   "c": 1
  },
  {
   "s": "Missing STREAMINFO metadata block! Corrupted FLAC file.",
+  "c": 1
+ },
+ {
+  "s": "Missing year",
   "c": 1
  },
  {
@@ -31688,11 +32612,7 @@
   "c": 1
  },
  {
-  "s": "Mobile settings",
-  "c": 1
- },
- {
-  "s": "Mobile turned off",
+  "s": "Mochi",
   "c": 1
  },
  {
@@ -31780,6 +32700,10 @@
   "c": 1
  },
  {
+  "s": "Model routing",
+  "c": 1
+ },
+ {
   "s": "Model settings saved",
   "c": 1
  },
@@ -31848,6 +32772,10 @@
   "c": 1
  },
  {
+  "s": "Monthly limit",
+  "c": 1
+ },
+ {
   "s": "Monthly reload cap in dollars",
   "c": 1
  },
@@ -31896,6 +32824,10 @@
   "c": 1
  },
  {
+  "s": "Mori",
+  "c": 1
+ },
+ {
   "s": "Morning standup digest",
   "c": 1
  },
@@ -31916,11 +32848,15 @@
   "c": 1
  },
  {
-  "s": "Move E2B machines",
+  "s": "Move issues to",
   "c": 1
  },
  {
-  "s": "Move issues to",
+  "s": "Move left",
+  "c": 1
+ },
+ {
+  "s": "Move right",
   "c": 1
  },
  {
@@ -31972,6 +32908,10 @@
   "c": 1
  },
  {
+  "s": "Move webhook retries to the queue",
+  "c": 1
+ },
+ {
   "s": "Moved to a new worktree",
   "c": 1
  },
@@ -31992,23 +32932,7 @@
   "c": 1
  },
  {
-  "s": "MP3 does not support subtitles.",
-  "c": 1
- },
- {
-  "s": "MP3 does not support video.",
-  "c": 1
- },
- {
   "s": "MPEG Transport Stream",
-  "c": 1
- },
- {
-  "s": "MPEG-TS",
-  "c": 1
- },
- {
-  "s": "MPEG-TS does not support subtitles.",
   "c": 1
  },
  {
@@ -32040,11 +32964,19 @@
   "c": 1
  },
  {
-  "s": "Mute new threads by default",
+  "s": "Must be a cursor that transcript.list returned",
   "c": 1
  },
  {
-  "s": "Mute track",
+  "s": "Must be a path inside the repository, such as src/index.ts",
+  "c": 1
+ },
+ {
+  "s": "Must not be empty",
+  "c": 1
+ },
+ {
+  "s": "Mute new threads by default",
   "c": 1
  },
  {
@@ -32132,11 +33064,19 @@
   "c": 1
  },
  {
+  "s": "Nami Okafor",
+  "c": 1
+ },
+ {
   "s": "Nano Banana 2",
   "c": 1
  },
  {
   "s": "Narrat Language",
+  "c": 1
+ },
+ {
+  "s": "Natarajan",
   "c": 1
  },
  {
@@ -32164,10 +33104,6 @@
   "c": 1
  },
  {
-  "s": "Needs Capy support",
-  "c": 1
- },
- {
   "s": "Needs GitHub App access",
   "c": 1
  },
@@ -32176,15 +33112,15 @@
   "c": 1
  },
  {
-  "s": "Needs Pro",
-  "c": 1
- },
- {
   "s": "Needs reconnect",
   "c": 1
  },
  {
   "s": "Needs reconnect u00B7 the provider moved its authorization server",
+  "c": 1
+ },
+ {
+  "s": "Needs review",
   "c": 1
  },
  {
@@ -32232,10 +33168,6 @@
   "c": 1
  },
  {
-  "s": "NetworkError when attempting to fetch resource",
-  "c": 1
- },
- {
   "s": "Neutral",
   "c": 1
  },
@@ -32273,6 +33205,10 @@
  },
  {
   "s": "New automations you create start with Quiet Slack posts on",
+  "c": 1
+ },
+ {
+  "s": "New card",
   "c": 1
  },
  {
@@ -32324,7 +33260,15 @@
   "c": 1
  },
  {
+  "s": "New projects from the app and imports",
+  "c": 1
+ },
+ {
   "s": "New recovery codes",
+  "c": 1
+ },
+ {
+  "s": "New release card",
   "c": 1
  },
  {
@@ -32361,6 +33305,10 @@
  },
  {
   "s": "New versions",
+  "c": 1
+ },
+ {
+  "s": "New VMs will use Capy's workspace and bill Capy credits",
   "c": 1
  },
  {
@@ -32617,6 +33565,10 @@
  },
  {
   "s": "No console available for logging",
+  "c": 1
+ },
+ {
+  "s": "No contributions yet",
   "c": 1
  },
  {
@@ -32889,10 +33841,6 @@
  },
  {
   "s": "No local changes",
-  "c": 1
- },
- {
-  "s": "No longer asked for",
   "c": 1
  },
  {
@@ -33396,10 +34344,6 @@
   "c": 1
  },
  {
-  "s": "No suitable bitrate found.",
-  "c": 1
- },
- {
   "s": "No summary was recorded for this read",
   "c": 1
  },
@@ -33433,6 +34377,10 @@
  },
  {
   "s": "No themes yet",
+  "c": 1
+ },
+ {
+  "s": "No thread composer is open",
   "c": 1
  },
  {
@@ -33497,6 +34445,14 @@
  },
  {
   "s": "No update is waiting for review",
+  "c": 1
+ },
+ {
+  "s": "No usage in the last 24 hours",
+  "c": 1
+ },
+ {
+  "s": "No usage in the last hour",
   "c": 1
  },
  {
@@ -33636,6 +34592,10 @@
   "c": 1
  },
  {
+  "s": "Not active",
+  "c": 1
+ },
+ {
   "s": "Not added to a project",
   "c": 1
  },
@@ -33692,10 +34652,6 @@
   "c": 1
  },
  {
-  "s": "Not enough Capy credits",
-  "c": 1
- },
- {
   "s": "Not enough credits",
   "c": 1
  },
@@ -33705,6 +34661,14 @@
  },
  {
   "s": "Not enough credits to wake the machine",
+  "c": 1
+ },
+ {
+  "s": "Not enough from 2026",
+  "c": 1
+ },
+ {
+  "s": "Not enough from 2026 yet",
   "c": 1
  },
  {
@@ -33828,10 +34792,6 @@
   "c": 1
  },
  {
-  "s": "Not saved",
-  "c": 1
- },
- {
   "s": "Not set, so its API keys use the organization default",
   "c": 1
  },
@@ -33884,7 +34844,15 @@
   "c": 1
  },
  {
+  "s": "Not verified",
+  "c": 1
+ },
+ {
   "s": "Not visible to Capy",
+  "c": 1
+ },
+ {
+  "s": "Not yet",
   "c": 1
  },
  {
@@ -33912,6 +34880,10 @@
   "c": 1
  },
  {
+  "s": "Nothing here",
+  "c": 1
+ },
+ {
   "s": "Nothing holding it",
   "c": 1
  },
@@ -33936,11 +34908,19 @@
   "c": 1
  },
  {
+  "s": "Nothing logged yet",
+  "c": 1
+ },
+ {
   "s": "Nothing ran on your own plans or keys in selected period",
   "c": 1
  },
  {
   "s": "Nothing shared yet",
+  "c": 1
+ },
+ {
+  "s": "Nothing to do on your side",
   "c": 1
  },
  {
@@ -33972,6 +34952,14 @@
   "c": 1
  },
  {
+  "s": "Nothing yet",
+  "c": 1
+ },
+ {
+  "s": "Notice",
+  "c": 1
+ },
+ {
   "s": "Notify me when a thread",
   "c": 1
  },
@@ -33981,6 +34969,10 @@
  },
  {
   "s": "NotSupportedError: Invalid destination format.",
+  "c": 1
+ },
+ {
+  "s": "Novak",
   "c": 1
  },
  {
@@ -34180,11 +35172,19 @@
   "c": 1
  },
  {
+  "s": "Ogg",
+  "c": 1
+ },
+ {
   "s": "OIDC cloud access",
   "c": 1
  },
  {
   "s": "Ok, rebase onto release/2026-08 and push, then re-run the suite there.",
+  "c": 1
+ },
+ {
+  "s": "Okafor",
   "c": 1
  },
  {
@@ -34316,6 +35316,10 @@
   "c": 1
  },
  {
+  "s": "One click to attach, fits on phones",
+  "c": 1
+ },
+ {
   "s": "One cloud machine per thread",
   "c": 1
  },
@@ -34380,7 +35384,19 @@
   "c": 1
  },
  {
+  "s": "Only admins can change Generic OIDC",
+  "c": 1
+ },
+ {
+  "s": "Only Admins can do this",
+  "c": 1
+ },
+ {
   "s": "Only admins can turn mobile off",
+  "c": 1
+ },
+ {
+  "s": "Only an open modal or drawer can close itself",
   "c": 1
  },
  {
@@ -34424,7 +35440,7 @@
   "c": 1
  },
  {
-  "s": "Only organization admins can change these rules",
+  "s": "Only organization admins can change these settings",
   "c": 1
  },
  {
@@ -34485,6 +35501,14 @@
  },
  {
   "s": "Only the owner of this ChatGPT account can use its resets",
+  "c": 1
+ },
+ {
+  "s": "Only the owner or a Captain admin can answer this",
+  "c": 1
+ },
+ {
+  "s": "Only the people it is shared with can open it",
   "c": 1
  },
  {
@@ -34584,6 +35608,10 @@
   "c": 1
  },
  {
+  "s": "Open a link outside Capy",
+  "c": 1
+ },
+ {
   "s": "Open a pull request from a repository branch",
   "c": 1
  },
@@ -34621,6 +35649,10 @@
  },
  {
   "s": "Open billing settings",
+  "c": 1
+ },
+ {
+  "s": "Open Calculator",
   "c": 1
  },
  {
@@ -34752,6 +35784,10 @@
   "c": 1
  },
  {
+  "s": "Open links only right after a click or key press",
+  "c": 1
+ },
+ {
   "s": "Open Members to try again",
   "c": 1
  },
@@ -34792,6 +35828,10 @@
   "c": 1
  },
  {
+  "s": "Open Settings",
+  "c": 1
+ },
+ {
   "s": "Open settings again",
   "c": 1
  },
@@ -34828,6 +35868,10 @@
   "c": 1
  },
  {
+  "s": "Open the dock to see why",
+  "c": 1
+ },
+ {
   "s": "Open the entry in Drive to read it",
   "c": 1
  },
@@ -34849,6 +35893,14 @@
  },
  {
   "s": "Open the port from its thread to change the hostname",
+  "c": 1
+ },
+ {
+  "s": "Open the project's Setup",
+  "c": 1
+ },
+ {
+  "s": "Open the Setup in use",
   "c": 1
  },
  {
@@ -34876,6 +35928,10 @@
   "c": 1
  },
  {
+  "s": "Open URL",
+  "c": 1
+ },
+ {
   "s": "Open viewer",
   "c": 1
  },
@@ -34889,6 +35945,10 @@
  },
  {
   "s": "Open window",
+  "c": 1
+ },
+ {
+  "s": "Open X",
   "c": 1
  },
  {
@@ -34960,6 +36020,10 @@
   "c": 1
  },
  {
+  "s": "Optional permissions",
+  "c": 1
+ },
+ {
   "s": "Optional pre-registered client",
   "c": 1
  },
@@ -35020,18 +36084,6 @@
   "c": 1
  },
  {
-  "s": "options.chunkSize, when provided, must be an integer and not smaller than 1024.",
-  "c": 1
- },
- {
-  "s": "options.codedHeight, when provided, must be a positive integer.",
-  "c": 1
- },
- {
-  "s": "options.codedWidth, when provided, must be a positive integer.",
-  "c": 1
- },
- {
   "s": "options.colorSpace, when provided, must be 'display-p3' or 'srgb'.",
   "c": 1
  },
@@ -35052,19 +36104,7 @@
   "c": 1
  },
  {
-  "s": "options.displayAspectHeight, when provided, must be a positive integer.",
-  "c": 1
- },
- {
-  "s": "options.displayAspectWidth, when provided, must be a positive integer.",
-  "c": 1
- },
- {
   "s": "options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.",
-  "c": 1
- },
- {
-  "s": "options.fetchFn, when provided, must be a function.",
   "c": 1
  },
  {
@@ -35076,35 +36116,7 @@
   "c": 1
  },
  {
-  "s": "options.frameRate, when provided, must be either a finite positive number or null.",
-  "c": 1
- },
- {
-  "s": "options.getInitPath, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.getPlaylistPath must return or resolve to a string",
-  "c": 1
- },
- {
-  "s": "options.getPlaylistPath, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.getRetryDelay, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.getSegmentPath, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.getSize must be a function.",
-  "c": 1
- },
- {
-  "s": "options.hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.",
+  "s": "options.handleUnhandledError, when provided, must be a function.",
   "c": 1
  },
  {
@@ -35116,15 +36128,7 @@
   "c": 1
  },
  {
-  "s": "options.maximumPageDuration, when provided, must be a positive number.",
-  "c": 1
- },
- {
-  "s": "options.maxLiveSegmentCount, when provided, must be a positive integer or Infinity.",
-  "c": 1
- },
- {
-  "s": "options.mediaTimestampBase, when provided, must be a finite number.",
+  "s": "options.maxCacheSize, when provided, must be a non-negative number.",
   "c": 1
  },
  {
@@ -35132,15 +36136,7 @@
   "c": 1
  },
  {
-  "s": "options.metadataFormat, when provided, must be either 'info' or 'id3'.",
-  "c": 1
- },
- {
   "s": "options.metadataOnly, when defined, must be a boolean.",
-  "c": 1
- },
- {
-  "s": "options.minimumClusterDuration, when provided, must be a non-negative number.",
   "c": 1
  },
  {
@@ -35148,31 +36144,7 @@
   "c": 1
  },
  {
-  "s": "options.numberOfChannels, when provided, must be a positive integer.",
-  "c": 1
- },
- {
-  "s": "options.onCluster, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onEbmlHeader, when provided, must be a function.",
-  "c": 1
- },
- {
   "s": "options.onFtyp, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onHeader, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onInit, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onMaster, when provided, must be a function.",
   "c": 1
  },
  {
@@ -35188,38 +36160,6 @@
   "c": 1
  },
  {
-  "s": "options.onPacket, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onPage, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onPlaylist, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onSegment, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onSegmentHeader, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onSegmentPopped, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.onXingFrame, when provided, must be a function.",
-  "c": 1
- },
- {
-  "s": "options.optimizeForLatency, when provided, must be a boolean.",
-  "c": 1
- },
- {
   "s": "options.output must be an Output.",
   "c": 1
  },
@@ -35232,27 +36172,7 @@
   "c": 1
  },
  {
-  "s": "options.prefetchProfile, when provided, must be one of 'none', 'fileSystem' or 'network'.",
-  "c": 1
- },
- {
-  "s": "options.read must return or resolve to a Uint8Array or a ReadableStream.",
-  "c": 1
- },
- {
-  "s": "options.requestInit, when provided, must be an object.",
-  "c": 1
- },
- {
   "s": "options.roundDimensionsTo, when provided, must be a positive integer.",
-  "c": 1
- },
- {
-  "s": "options.sampleRate, when provided, must be a positive integer.",
-  "c": 1
- },
- {
-  "s": "options.segmentFormat must be an OutputFormat or a non-empty array of OutputFormat instances.",
   "c": 1
  },
  {
@@ -35268,10 +36188,6 @@
   "c": 1
  },
  {
-  "s": "options.singleFilePerPlaylist, when provided, must be a boolean.",
-  "c": 1
- },
- {
   "s": "options.skipLiveWait, when defined, must be a boolean.",
   "c": 1
  },
@@ -35284,31 +36200,11 @@
   "c": 1
  },
  {
-  "s": "options.startTimestamp, when provided, must be a finite number.",
-  "c": 1
- },
- {
   "s": "options.target must be a Target or a PathedTarget.",
   "c": 1
  },
  {
-  "s": "options.targetDuration must be finite in live mode.",
-  "c": 1
- },
- {
-  "s": "options.targetDuration, when provided, must be a positive number.",
-  "c": 1
- },
- {
   "s": "options.targetPacketCount must be a non-negative number.",
-  "c": 1
- },
- {
-  "s": "options.timestampOffset, when provided, must be a non-negative number.",
-  "c": 1
- },
- {
-  "s": "options.useStreamReader, when provided, must be a boolean.",
   "c": 1
  },
  {
@@ -35364,10 +36260,6 @@
   "c": 1
  },
  {
-  "s": "options.xingHeader, when provided, must be a boolean.",
-  "c": 1
- },
- {
   "s": "Or pay as you go",
   "c": 1
  },
@@ -35413,6 +36305,10 @@
  },
  {
   "s": "Ordinary dialogs keep the base title step",
+  "c": 1
+ },
+ {
+  "s": "Org admin",
   "c": 1
  },
  {
@@ -35504,6 +36400,14 @@
   "c": 1
  },
  {
+  "s": "Organization profile",
+  "c": 1
+ },
+ {
+  "s": "Organization servers and plugins are set to Admins only in",
+  "c": 1
+ },
+ {
   "s": "Organization storage full",
   "c": 1
  },
@@ -35560,6 +36464,14 @@
   "c": 1
  },
  {
+  "s": "Other findings stay in Capy",
+  "c": 1
+ },
+ {
+  "s": "Other limits",
+  "c": 1
+ },
+ {
   "s": "other must be an InputTrack.",
   "c": 1
  },
@@ -35585,6 +36497,14 @@
  },
  {
   "s": "Our own org",
+  "c": 1
+ },
+ {
+  "s": "Out of date",
+  "c": 1
+ },
+ {
+  "s": "Out of date, not applied",
   "c": 1
  },
  {
@@ -35712,10 +36632,6 @@
   "c": 1
  },
  {
-  "s": "Page not found",
-  "c": 1
- },
- {
   "s": "page visible again, triggering startAudio to resume playback and update playback status",
   "c": 1
  },
@@ -35725,6 +36641,10 @@
  },
  {
   "s": "Pager",
+  "c": 1
+ },
+ {
+  "s": "Paginate the deployments table",
   "c": 1
  },
  {
@@ -35908,6 +36828,10 @@
   "c": 1
  },
  {
+  "s": "Params",
+  "c": 1
+ },
+ {
   "s": "Parent folder",
   "c": 1
  },
@@ -35921,10 +36845,6 @@
  },
  {
   "s": "Parse the importer's source formats",
-  "c": 1
- },
- {
-  "s": "parseDiffFromFile: You must pass oldFile, newFile, or both",
   "c": 1
  },
  {
@@ -35961,6 +36881,10 @@
  },
  {
   "s": "Passed to the process as environment variables when it launches",
+  "c": 1
+ },
+ {
+  "s": "Passing",
   "c": 1
  },
  {
@@ -36076,11 +37000,15 @@
   "c": 1
  },
  {
-  "s": "Paste a link",
+  "s": "Paste a link, it counts once we approve it",
   "c": 1
  },
  {
   "s": "Paste as is",
+  "c": 1
+ },
+ {
+  "s": "Paste it into your post on X",
   "c": 1
  },
  {
@@ -36180,6 +37108,10 @@
   "c": 1
  },
  {
+  "s": "Paused, starts no new sandboxes",
+  "c": 1
+ },
+ {
   "s": "Pay",
   "c": 1
  },
@@ -36272,6 +37204,10 @@
   "c": 1
  },
  {
+  "s": "People you add can open this file only",
+  "c": 1
+ },
+ {
   "s": "People you add see every thread, repository, and setting in this project",
   "c": 1
  },
@@ -36305,10 +37241,6 @@
  },
  {
   "s": "Per year",
-  "c": 1
- },
- {
-  "s": "Per-repository auto-approve rules",
   "c": 1
  },
  {
@@ -36380,6 +37312,10 @@
   "c": 1
  },
  {
+  "s": "Photo",
+  "c": 1
+ },
+ {
   "s": "Physical Requirement",
   "c": 1
  },
@@ -36429,6 +37365,10 @@
  },
  {
   "s": "Pick how to continue past the Codex usage limit",
+  "c": 1
+ },
+ {
+  "s": "Pick the composer attachment direction",
   "c": 1
  },
  {
@@ -36501,10 +37441,6 @@
  },
  {
   "s": "Pick who sees the 429 dashboard",
-  "c": 1
- },
- {
-  "s": "Picked up where I left off. The group header now matches web:",
   "c": 1
  },
  {
@@ -36676,6 +37612,10 @@
   "c": 1
  },
  {
+  "s": "Plan the 0.9.4 release",
+  "c": 1
+ },
+ {
   "s": "Plan the support docs import",
   "c": 1
  },
@@ -36808,10 +37748,6 @@
   "c": 1
  },
  {
-  "s": "poolSize must be a non-negative integer.",
-  "c": 1
- },
- {
   "s": "Popover",
   "c": 1
  },
@@ -36872,11 +37808,27 @@
   "c": 1
  },
  {
+  "s": "Post comment",
+  "c": 1
+ },
+ {
+  "s": "Post every issue",
+  "c": 1
+ },
+ {
   "s": "Post investigate findings",
   "c": 1
  },
  {
+  "s": "Post Medium and High issues",
+  "c": 1
+ },
+ {
   "s": "Post notes",
+  "c": 1
+ },
+ {
+  "s": "Post only High issues",
   "c": 1
  },
  {
@@ -36952,6 +37904,10 @@
   "c": 1
  },
  {
+  "s": "PR status",
+  "c": 1
+ },
+ {
   "s": "PR up, CI green, waiting on the merge word",
   "c": 1
  },
@@ -36969,6 +37925,10 @@
  },
  {
   "s": "Prefer email?",
+  "c": 1
+ },
+ {
+  "s": "Prefer the shared query helpers over raw SQL",
   "c": 1
  },
  {
@@ -37144,6 +38104,10 @@
   "c": 1
  },
  {
+  "s": "Previous match",
+  "c": 1
+ },
+ {
   "s": "Previous plan",
   "c": 1
  },
@@ -37192,14 +38156,6 @@
   "c": 1
  },
  {
-  "s": "Priority support",
-  "c": 1
- },
- {
-  "s": "Priority support and Slack Connect",
-  "c": 1
- },
- {
   "s": "Privacy policy",
   "c": 1
  },
@@ -37220,6 +38176,10 @@
   "c": 1
  },
  {
+  "s": "Private repository",
+  "c": 1
+ },
+ {
   "s": "Private thread",
   "c": 1
  },
@@ -37237,6 +38197,10 @@
  },
  {
   "s": "Privileged Docker grants host-equivalent access",
+  "c": 1
+ },
+ {
+  "s": "Priya",
   "c": 1
  },
  {
@@ -37392,6 +38356,10 @@
   "c": 1
  },
  {
+  "s": "Project storage needs a surface with a project",
+  "c": 1
+ },
+ {
   "s": "Project variable",
   "c": 1
  },
@@ -37460,10 +38428,6 @@
   "c": 1
  },
  {
-  "s": "ProRes packet too small, expected at least 8 bytes.",
-  "c": 1
- },
- {
   "s": "Protocol Buffer 3",
   "c": 1
  },
@@ -37481,10 +38445,6 @@
  },
  {
   "s": "Provider the key belongs to",
-  "c": 1
- },
- {
-  "s": "Provider unavailable",
   "c": 1
  },
  {
@@ -37509,6 +38469,10 @@
  },
  {
   "s": "Public API lists from replicas",
+  "c": 1
+ },
+ {
+  "s": "Public docs at docs.capy.ai and the API reference",
   "c": 1
  },
  {
@@ -37608,10 +38572,6 @@
   "c": 1
  },
  {
-  "s": "Pull request section",
-  "c": 1
- },
- {
   "s": "Pull request status",
   "c": 1
  },
@@ -37669,6 +38629,10 @@
  },
  {
   "s": "Pulling changes",
+  "c": 1
+ },
+ {
+  "s": "Pulling the seat numbers",
   "c": 1
  },
  {
@@ -37740,6 +38704,10 @@
   "c": 1
  },
  {
+  "s": "Pushed to the repository",
+  "c": 1
+ },
+ {
   "s": "Pushing",
   "c": 1
  },
@@ -37801,10 +38769,6 @@
  },
  {
   "s": "Queried GitHub",
-  "c": 1
- },
- {
-  "s": "Query",
   "c": 1
  },
  {
@@ -37944,15 +38908,15 @@
   "c": 1
  },
  {
+  "s": "Randomize",
+  "c": 1
+ },
+ {
   "s": "Range read aborted",
   "c": 1
  },
  {
   "s": "Range read failed: network error",
-  "c": 1
- },
- {
-  "s": "Range response ended without delivering any data.",
   "c": 1
  },
  {
@@ -37973,6 +38937,10 @@
  },
  {
   "s": "Rating",
+  "c": 1
+ },
+ {
+  "s": "Ravi",
   "c": 1
  },
  {
@@ -38037,6 +39005,10 @@
  },
  {
   "s": "Read a file",
+  "c": 1
+ },
+ {
+  "s": "Read about the program and apply to join",
   "c": 1
  },
  {
@@ -38200,10 +39172,6 @@
   "c": 1
  },
  {
-  "s": "ReadableStream returned by options.read must yield Uint8Array chunks.",
-  "c": 1
- },
- {
   "s": "Reading a file",
   "c": 1
  },
@@ -38256,10 +39224,6 @@
   "c": 1
  },
  {
-  "s": "Reading document",
-  "c": 1
- },
- {
   "s": "Reading environment",
   "c": 1
  },
@@ -38281,10 +39245,6 @@
  },
  {
   "s": "Reading layout",
-  "c": 1
- },
- {
-  "s": "Reading migrations from packages/core/drizzle",
   "c": 1
  },
  {
@@ -38332,6 +39292,10 @@
   "c": 1
  },
  {
+  "s": "Reading the thread now",
+  "c": 1
+ },
+ {
   "s": "Reading the window",
   "c": 1
  },
@@ -38352,10 +39316,6 @@
   "c": 1
  },
  {
-  "s": "Reading workbook",
-  "c": 1
- },
- {
   "s": "Reading workspace and dependency access",
   "c": 1
  },
@@ -38365,6 +39325,10 @@
  },
  {
   "s": "Reads",
+  "c": 1
+ },
+ {
+  "s": "Reads in threads",
   "c": 1
  },
  {
@@ -38477,6 +39441,10 @@
  },
  {
   "s": "Reconnect personal read access",
+  "c": 1
+ },
+ {
+  "s": "Reconnect the workspace above, then add each team again",
   "c": 1
  },
  {
@@ -38644,6 +39612,10 @@
   "c": 1
  },
  {
+  "s": "registerCustomLanguage: 'text' and 'ansi' are reserved language names",
+  "c": 1
+ },
+ {
   "s": "Registered control id or derived control id",
   "c": 1
  },
@@ -38657,6 +39629,14 @@
  },
  {
   "s": "Regular",
+  "c": 1
+ },
+ {
+  "s": "Reject",
+  "c": 1
+ },
+ {
+  "s": "Rejected",
   "c": 1
  },
  {
@@ -38708,11 +39688,23 @@
   "c": 1
  },
  {
+  "s": "Release note written",
+  "c": 1
+ },
+ {
+  "s": "Release trains, hotfixes, and the changelog",
+  "c": 1
+ },
+ {
   "s": "Reload amount",
   "c": 1
  },
  {
   "s": "Reload attempt started",
+  "c": 1
+ },
+ {
+  "s": "Reload Capy and sign in if asked",
   "c": 1
  },
  {
@@ -38908,6 +39900,10 @@
   "c": 1
  },
  {
+  "s": "Remove this contribution?",
+  "c": 1
+ },
+ {
   "s": "Remove this dock?",
   "c": 1
  },
@@ -39080,10 +40076,6 @@
   "c": 1
  },
  {
-  "s": "Reopen a dismissed ask",
-  "c": 1
- },
- {
   "s": "Reopen the thread this file came from to send them",
   "c": 1
  },
@@ -39164,10 +40156,6 @@
   "c": 1
  },
  {
-  "s": "Replaced",
-  "c": 1
- },
- {
   "s": "Replaced by another text capture",
   "c": 1
  },
@@ -39197,10 +40185,6 @@
  },
  {
   "s": "Replay buffered events from the last acknowledged id",
-  "c": 1
- },
- {
-  "s": "Replaying 2 migrations against a copy of the local database",
   "c": 1
  },
  {
@@ -39368,6 +40352,14 @@
   "c": 1
  },
  {
+  "s": "Requested by an app from",
+  "c": 1
+ },
+ {
+  "s": "Requested by the plugin",
+  "c": 1
+ },
+ {
   "s": "Requested changes",
   "c": 1
  },
@@ -39377,6 +40369,10 @@
  },
  {
   "s": "requestHandler must return or resolve to a Source or SourceRef.",
+  "c": 1
+ },
+ {
+  "s": "requestId is already in use",
   "c": 1
  },
  {
@@ -39433,6 +40429,10 @@
  },
  {
   "s": "Requires a plan or balance before covered work can continue",
+  "c": 1
+ },
+ {
+  "s": "Requires approval",
   "c": 1
  },
  {
@@ -39497,6 +40497,10 @@
  },
  {
   "s": "Resize developer tools",
+  "c": 1
+ },
+ {
+  "s": "Resize files and review",
   "c": 1
  },
  {
@@ -39620,6 +40624,10 @@
   "c": 1
  },
  {
+  "s": "Restrict what Members can do?",
+  "c": 1
+ },
+ {
   "s": "Restricted Linear team",
   "c": 1
  },
@@ -39664,10 +40672,6 @@
   "c": 1
  },
  {
-  "s": "Retry delay must be a non-negative finite number.",
-  "c": 1
- },
- {
   "s": "Retry failed",
   "c": 1
  },
@@ -39701,14 +40705,6 @@
  },
  {
   "s": "Retry time",
-  "c": 1
- },
- {
-  "s": "Retrying failed fetch. Error:",
-  "c": 1
- },
- {
-  "s": "Retrying range request that ended without delivering any data.",
   "c": 1
  },
  {
@@ -39768,6 +40764,10 @@
   "c": 1
  },
  {
+  "s": "Review changes",
+  "c": 1
+ },
+ {
   "s": "Review comment",
   "c": 1
  },
@@ -39777,6 +40777,10 @@
  },
  {
   "s": "Review context details",
+  "c": 1
+ },
+ {
+  "s": "Review defaults",
   "c": 1
  },
  {
@@ -39797,10 +40801,6 @@
  },
  {
   "s": "Review it before subscribing",
-  "c": 1
- },
- {
-  "s": "Review machine memory",
   "c": 1
  },
  {
@@ -39841,6 +40841,10 @@
  },
  {
   "s": "Review the changes and allow access again",
+  "c": 1
+ },
+ {
+  "s": "Review the current file before sharing",
   "c": 1
  },
  {
@@ -39996,14 +41000,6 @@
   "c": 1
  },
  {
-  "s": "Revyl hasnu2019t enabled access",
-  "c": 1
- },
- {
-  "s": "Revyl link declined",
-  "c": 1
- },
- {
   "s": "Revyl organization",
   "c": 1
  },
@@ -40056,6 +41052,10 @@
   "c": 1
  },
  {
+  "s": "Roles and member roles",
+  "c": 1
+ },
+ {
   "s": "Roll out the billing page",
   "c": 1
  },
@@ -40069,6 +41069,10 @@
  },
  {
   "s": "Roll out the new billing page",
+  "c": 1
+ },
+ {
+  "s": "Rollback tested on staging",
   "c": 1
  },
  {
@@ -40120,11 +41124,23 @@
   "c": 1
  },
  {
+  "s": "Rotate left",
+  "c": 1
+ },
+ {
   "s": "Rotate Modal credentials",
   "c": 1
  },
  {
+  "s": "Rotate right",
+  "c": 1
+ },
+ {
   "s": "Rotate signatures do not verify",
+  "c": 1
+ },
+ {
+  "s": "Rotate the staging signing key",
   "c": 1
  },
  {
@@ -40157,10 +41173,6 @@
  },
  {
   "s": "Route one Linear team's sessions to a project",
-  "c": 1
- },
- {
-  "s": "Route: /_app/jam/$jamId",
   "c": 1
  },
  {
@@ -40208,6 +41220,10 @@
   "c": 1
  },
  {
+  "s": "Run a tool with your connection",
+  "c": 1
+ },
+ {
   "s": "Run BigQuery jobs",
   "c": 1
  },
@@ -40220,7 +41236,15 @@
   "c": 1
  },
  {
+  "s": "Run checks",
+  "c": 1
+ },
+ {
   "s": "Run claude setup-token again and reconnect with the new token",
+  "c": 1
+ },
+ {
+  "s": "Run code on this thread's machine",
   "c": 1
  },
  {
@@ -40284,23 +41308,19 @@
   "c": 1
  },
  {
+  "s": "Run tool",
+  "c": 1
+ },
+ {
   "s": "Running a shell script",
   "c": 1
  },
  {
+  "s": "Running apps, terminals and browser sessions",
+  "c": 1
+ },
+ {
   "s": "Running commands",
-  "c": 1
- },
- {
-  "s": "Running machine memory",
-  "c": 1
- },
- {
-  "s": "Running machine memory one service user may hold, in GB",
-  "c": 1
- },
- {
-  "s": "Running machine memory the organization may hold at once, in GB",
   "c": 1
  },
  {
@@ -40320,19 +41340,15 @@
   "c": 1
  },
  {
-  "s": "Running the reconnect suite",
-  "c": 1
- },
- {
   "s": "Running the report total tests",
   "c": 1
  },
  {
-  "s": "Running the staging migration",
+  "s": "Running the settings tests",
   "c": 1
  },
  {
-  "s": "Running the suite to reproduce it first.",
+  "s": "Running the staging migration",
   "c": 1
  },
  {
@@ -40401,6 +41417,10 @@
  },
  {
   "s": "Runs on each thread's machine, with access to its files",
+  "c": 1
+ },
+ {
+  "s": "Runs on the thread's machine",
   "c": 1
  },
  {
@@ -40632,6 +41652,10 @@
   "c": 1
  },
  {
+  "s": "Save PNG",
+  "c": 1
+ },
+ {
   "s": "Save policy",
   "c": 1
  },
@@ -40649,6 +41673,10 @@
  },
  {
   "s": "Save the new token on the host, the connector reconnects with it",
+  "c": 1
+ },
+ {
+  "s": "Save the PNG and add it to your post",
   "c": 1
  },
  {
@@ -40697,10 +41725,6 @@
  },
  {
   "s": "Saved theme",
-  "c": 1
- },
- {
-  "s": "Saved to Downloads",
   "c": 1
  },
  {
@@ -40828,6 +41852,10 @@
   "c": 1
  },
  {
+  "s": "SCO-110859 & SCO-110898",
+  "c": 1
+ },
+ {
   "s": "SCO-1202 is blocked on the simulator pool",
   "c": 1
  },
@@ -40893,6 +41921,10 @@
  },
  {
   "s": "Screenshot attached",
+  "c": 1
+ },
+ {
+  "s": "Script error.",
   "c": 1
  },
  {
@@ -41092,7 +42124,7 @@
   "c": 1
  },
  {
-  "s": "Secrets",
+  "s": "Secret value",
   "c": 1
  },
  {
@@ -41105,10 +42137,6 @@
  },
  {
   "s": "Secure values are encrypted and sent only while using this server",
-  "c": 1
- },
- {
-  "s": "Security",
   "c": 1
  },
  {
@@ -41132,6 +42160,10 @@
   "c": 1
  },
  {
+  "s": "See and share your card",
+  "c": 1
+ },
+ {
   "s": "See its keys on API",
   "c": 1
  },
@@ -41140,7 +42172,15 @@
   "c": 1
  },
  {
+  "s": "See the program",
+  "c": 1
+ },
+ {
   "s": "See your plan",
+  "c": 1
+ },
+ {
+  "s": "See your year",
   "c": 1
  },
  {
@@ -41229,6 +42269,14 @@
  },
  {
   "s": "Self Serve Business Prolite",
+  "c": 1
+ },
+ {
+  "s": "Send a message as you",
+  "c": 1
+ },
+ {
+  "s": "Send again",
   "c": 1
  },
  {
@@ -41328,6 +42376,10 @@
   "c": 1
  },
  {
+  "s": "Sent for review",
+  "c": 1
+ },
+ {
   "s": "Sent inside each request, larger but works through any gateway",
   "c": 1
  },
@@ -41336,11 +42388,19 @@
   "c": 1
  },
  {
+  "s": "Sent the wrong start token",
+  "c": 1
+ },
+ {
   "s": "Sent to admins",
   "c": 1
  },
  {
   "s": "Sent to this thread's machines now",
+  "c": 1
+ },
+ {
+  "s": "Sent too many messages",
   "c": 1
  },
  {
@@ -41424,6 +42484,10 @@
   "c": 1
  },
  {
+  "s": "Servers and plugins shared with everyone, not a member's own",
+  "c": 1
+ },
+ {
   "s": "Serves models nothing else serves",
   "c": 1
  },
@@ -41445,10 +42509,6 @@
  },
  {
   "s": "Service user created",
-  "c": 1
- },
- {
-  "s": "Service user memory",
   "c": 1
  },
  {
@@ -41624,11 +42684,19 @@
   "c": 1
  },
  {
+  "s": "Setting minimum severity",
+  "c": 1
+ },
+ {
   "s": "Setting up machine",
   "c": 1
  },
  {
   "s": "Settings changed",
+  "c": 1
+ },
+ {
+  "s": "Settings in both themes after the ring fix, tracked in FAN-17457",
   "c": 1
  },
  {
@@ -41653,6 +42721,14 @@
  },
  {
   "s": "Setup and snapshots",
+  "c": 1
+ },
+ {
+  "s": "Setup changed after this was requested",
+  "c": 1
+ },
+ {
+  "s": "Setup changed since you asked",
   "c": 1
  },
  {
@@ -41681,6 +42757,10 @@
  },
  {
   "s": "Setup is running again",
+  "c": 1
+ },
+ {
+  "s": "Setup now needs approval",
   "c": 1
  },
  {
@@ -41732,10 +42812,6 @@
   "c": 1
  },
  {
-  "s": "Shape",
-  "c": 1
- },
- {
   "s": "Shape skeleton",
   "c": 1
  },
@@ -41745,6 +42821,10 @@
  },
  {
   "s": "Share folder",
+  "c": 1
+ },
+ {
+  "s": "Share on X",
   "c": 1
  },
  {
@@ -41797,6 +42877,10 @@
  },
  {
   "s": "Shared storage",
+  "c": 1
+ },
+ {
+  "s": "Shared storage needs permissions.shared",
   "c": 1
  },
  {
@@ -41900,7 +42984,15 @@
   "c": 1
  },
  {
+  "s": "Ship both",
+  "c": 1
+ },
+ {
   "s": "Ship desktop 0.9.4 on every platform",
+  "c": 1
+ },
+ {
+  "s": "Ship the tray walkthrough with the release card",
   "c": 1
  },
  {
@@ -42064,6 +43156,10 @@
   "c": 1
  },
  {
+  "s": "Show the failing check on the pull request",
+  "c": 1
+ },
+ {
   "s": "show the Slack conversation",
   "c": 1
  },
@@ -42081,6 +43177,10 @@
  },
  {
   "s": "Show unmodified lines",
+  "c": 1
+ },
+ {
+  "s": "Showing 12 threads",
   "c": 1
  },
  {
@@ -42136,6 +43236,10 @@
   "c": 1
  },
  {
+  "s": "Shown while text streams",
+  "c": 1
+ },
+ {
   "s": "Shown while value is \"\". Defaults to Select.",
   "c": 1
  },
@@ -42149,10 +43253,6 @@
  },
  {
   "s": "Sibling file",
-  "c": 1
- },
- {
-  "s": "Side sheet",
   "c": 1
  },
  {
@@ -42224,6 +43324,10 @@
   "c": 1
  },
  {
+  "s": "Sign in to Capy again to edit priority",
+  "c": 1
+ },
+ {
   "s": "Sign in to GitHub in the terminal",
   "c": 1
  },
@@ -42292,6 +43396,10 @@
   "c": 1
  },
  {
+  "s": "Sign-in and SSO",
+  "c": 1
+ },
+ {
   "s": "Sign-in failed",
   "c": 1
  },
@@ -42329,6 +43437,10 @@
  },
  {
   "s": "Signed out, it reconnects when you sign back in",
+  "c": 1
+ },
+ {
+  "s": "Signed-in user changed before the message was sent",
   "c": 1
  },
  {
@@ -42460,11 +43572,19 @@
   "c": 1
  },
  {
+  "s": "Site",
+  "c": 1
+ },
+ {
   "s": "Size limit reached",
   "c": 1
  },
  {
   "s": "Size3-Regular",
+  "c": 1
+ },
+ {
+  "s": "Sizes",
   "c": 1
  },
  {
@@ -42548,10 +43668,6 @@
   "c": 1
  },
  {
-  "s": "Slack canvases",
-  "c": 1
- },
- {
   "s": "Slack channels",
   "c": 1
  },
@@ -42612,6 +43728,10 @@
   "c": 1
  },
  {
+  "s": "Slack support queue, refunds, and onboarding calls",
+  "c": 1
+ },
+ {
   "s": "Slack sync paused",
   "c": 1
  },
@@ -42629,6 +43749,10 @@
  },
  {
   "s": "Sleep now",
+  "c": 1
+ },
+ {
+  "s": "Sleeping VMs are deleted right away, running VMs when they next stop",
   "c": 1
  },
  {
@@ -42724,6 +43848,14 @@
   "c": 1
  },
  {
+  "s": "Sofia",
+  "c": 1
+ },
+ {
+  "s": "Software",
+  "c": 1
+ },
+ {
   "s": "Software key",
   "c": 1
  },
@@ -42748,15 +43880,19 @@
   "c": 1
  },
  {
+  "s": "Some messages may be missing",
+  "c": 1
+ },
+ {
+  "s": "Some numbers didn't load",
+  "c": 1
+ },
+ {
   "s": "Some tracks had to be discarded from the conversion:",
   "c": 1
  },
  {
   "s": "Some views did not come back",
-  "c": 1
- },
- {
-  "s": "Something else",
   "c": 1
  },
  {
@@ -43024,6 +44160,10 @@
   "c": 1
  },
  {
+  "s": "Start a thread as you",
+  "c": 1
+ },
+ {
   "s": "Start a thread with this pull",
   "c": 1
  },
@@ -43069,6 +44209,10 @@
  },
  {
   "s": "Start the thread in a project by name or id",
+  "c": 1
+ },
+ {
+  "s": "Start thread",
   "c": 1
  },
  {
@@ -43220,7 +44364,23 @@
   "c": 1
  },
  {
+  "s": "Status colors lead with their glyph on a text-only badge",
+  "c": 1
+ },
+ {
+  "s": "Status glyph",
+  "c": 1
+ },
+ {
   "s": "Status is unavailable right now",
+  "c": 1
+ },
+ {
+  "s": "Status label",
+  "c": 1
+ },
+ {
+  "s": "Status sizes",
   "c": 1
  },
  {
@@ -43272,7 +44432,15 @@
   "c": 1
  },
  {
+  "s": "Still loading your year",
+  "c": 1
+ },
+ {
   "s": "Still missing",
+  "c": 1
+ },
+ {
+  "s": "Still only",
   "c": 1
  },
  {
@@ -43281,6 +44449,10 @@
  },
  {
   "s": "Stop a crew machine or adjust the memory limit, then try again",
+  "c": 1
+ },
+ {
+  "s": "Stop a thread",
   "c": 1
  },
  {
@@ -43297,6 +44469,10 @@
  },
  {
   "s": "Stop automatic merging",
+  "c": 1
+ },
+ {
+  "s": "Stop being an admin",
   "c": 1
  },
  {
@@ -43356,6 +44532,14 @@
   "c": 1
  },
  {
+  "s": "Stop thread",
+  "c": 1
+ },
+ {
+  "s": "Stop watching",
+  "c": 1
+ },
+ {
   "s": "Stop weekly recap",
   "c": 1
  },
@@ -43377,6 +44561,10 @@
  },
  {
   "s": "Stopped running in this thread",
+  "c": 1
+ },
+ {
+  "s": "Stopped waiting",
   "c": 1
  },
  {
@@ -43460,14 +44648,6 @@
   "c": 1
  },
  {
-  "s": "StreamTarget options, when provided, must be an object.",
-  "c": 1
- },
- {
-  "s": "StreamTarget requires a WritableStream instance.",
-  "c": 1
- },
- {
   "s": "Strict",
   "c": 1
  },
@@ -43505,10 +44685,6 @@
  },
  {
   "s": "Stylus",
-  "c": 1
- },
- {
-  "s": "Sub",
   "c": 1
  },
  {
@@ -43645,10 +44821,6 @@
  },
  {
   "s": "Subtitle metadata must include a config object.",
-  "c": 1
- },
- {
-  "s": "Subtitle tracks are not supported.",
   "c": 1
  },
  {
@@ -43956,10 +45128,6 @@
   "c": 1
  },
  {
-  "s": "Tap to pin",
-  "c": 1
- },
- {
   "s": "Taps and keys work once the phone is awake",
   "c": 1
  },
@@ -44124,6 +45292,10 @@
   "c": 1
  },
  {
+  "s": "TestFlight build 213 is green",
+  "c": 1
+ },
+ {
   "s": "Testing the saved settings",
   "c": 1
  },
@@ -44212,6 +45384,10 @@
   "c": 1
  },
  {
+  "s": "The address can carry data the plugin has read",
+  "c": 1
+ },
+ {
   "s": "The affected work has already completed or resumed without intervention.",
   "c": 1
  },
@@ -44232,6 +45408,10 @@
   "c": 1
  },
  {
+  "s": "The answer could not be sent to the frame",
+  "c": 1
+ },
+ {
   "s": "The answers did not send",
   "c": 1
  },
@@ -44240,7 +45420,15 @@
   "c": 1
  },
  {
+  "s": "The app loads a script from the network",
+  "c": 1
+ },
+ {
   "s": "The app stopped rendering. Reload to continue.",
+  "c": 1
+ },
+ {
+  "s": "The app tried to leave its page",
   "c": 1
  },
  {
@@ -44300,15 +45488,19 @@
   "c": 1
  },
  {
+  "s": "The call failed",
+  "c": 1
+ },
+ {
+  "s": "The call has the wrong shape",
+  "c": 1
+ },
+ {
   "s": "The canvas beside the thread",
   "c": 1
  },
  {
   "s": "The canvas shows your own Paper session",
-  "c": 1
- },
- {
-  "s": "the Captain and its crew",
   "c": 1
  },
  {
@@ -44328,7 +45520,19 @@
   "c": 1
  },
  {
+  "s": "The card plays the video and falls back to the still",
+  "c": 1
+ },
+ {
+  "s": "The card shows the still",
+  "c": 1
+ },
+ {
   "s": "The categorical family in assignment order, overflow last",
+  "c": 1
+ },
+ {
+  "s": "The changelog draft is up for your read",
   "c": 1
  },
  {
@@ -44433,10 +45637,6 @@
  },
  {
   "s": "The deal belongs to one organization and cannot be moved",
-  "c": 1
- },
- {
-  "s": "The deleted files changed, look at the list again before you answer",
   "c": 1
  },
  {
@@ -44564,6 +45764,10 @@
   "c": 1
  },
  {
+  "s": "The glyph follows the size's icon token",
+  "c": 1
+ },
+ {
   "s": "The goal did not change",
   "c": 1
  },
@@ -44612,10 +45816,6 @@
   "c": 1
  },
  {
-  "s": "The largest machine size the organization may start",
-  "c": 1
- },
- {
   "s": "The latest version is only on the machine",
   "c": 1
  },
@@ -44636,7 +45836,7 @@
   "c": 1
  },
  {
-  "s": "The link opens the latest version",
+  "s": "The link will stop working",
   "c": 1
  },
  {
@@ -44644,7 +45844,7 @@
   "c": 1
  },
  {
-  "s": "The live view opens when computer use starts",
+  "s": "The live view starts here when it does",
   "c": 1
  },
  {
@@ -44660,11 +45860,11 @@
   "c": 1
  },
  {
-  "s": "The machine is asleep or runs no desktop",
+  "s": "The machine got stuck while pausing",
   "c": 1
  },
  {
-  "s": "The machine isn't responding, Capy keeps trying",
+  "s": "The machine is asleep or runs no desktop",
   "c": 1
  },
  {
@@ -44688,7 +45888,7 @@
   "c": 1
  },
  {
-  "s": "The machine stopped responding",
+  "s": "The machine won't start from its last save",
   "c": 1
  },
  {
@@ -44812,6 +46012,14 @@
   "c": 1
  },
  {
+  "s": "The person cancelled several actions, wait a minute",
+  "c": 1
+ },
+ {
+  "s": "The person cancelled this action",
+  "c": 1
+ },
+ {
   "s": "The phone could not be added",
   "c": 1
  },
@@ -44844,11 +46052,15 @@
   "c": 1
  },
  {
-  "s": "The plugin can read these from Capy",
+  "s": "The plugin can send requests to this host from your browser",
   "c": 1
  },
  {
-  "s": "The plugin can send requests to this host from your browser",
+  "s": "The plugin changed while Capy asked you, try again",
+  "c": 1
+ },
+ {
+  "s": "The plugin frame has closed",
   "c": 1
  },
  {
@@ -44857,6 +46069,14 @@
  },
  {
   "s": "The plugin is no longer available",
+  "c": 1
+ },
+ {
+  "s": "The plugin is told about these as they happen",
+  "c": 1
+ },
+ {
+  "s": "The plugin is updating, try again",
   "c": 1
  },
  {
@@ -44912,6 +46132,14 @@
   "c": 1
  },
  {
+  "s": "The repository's Setup file changed after this was requested",
+  "c": 1
+ },
+ {
+  "s": "The repository's Setup file is ahead and waiting for approval",
+  "c": 1
+ },
+ {
   "s": "the retained VM lacks the new capability, so the run is preserved",
   "c": 1
  },
@@ -44953,6 +46181,10 @@
  },
  {
   "s": "The selected option value, or \"\" for none.",
+  "c": 1
+ },
+ {
+  "s": "The selection is outside the composer text",
   "c": 1
  },
  {
@@ -45012,10 +46244,6 @@
   "c": 1
  },
  {
-  "s": "The streaming affordance",
-  "c": 1
- },
- {
   "s": "The subscription belongs to one organization",
   "c": 1
  },
@@ -45037,6 +46265,10 @@
  },
  {
   "s": "The test request failed",
+  "c": 1
+ },
+ {
+  "s": "The thread is not available to you",
   "c": 1
  },
  {
@@ -45093,6 +46325,22 @@
  },
  {
   "s": "The visual kit styles lost their motion tokens",
+  "c": 1
+ },
+ {
+  "s": "The walkthrough runs 21 seconds. The still is the card's fallback frame.",
+  "c": 1
+ },
+ {
+  "s": "The web bundle does not match its approved digest",
+  "c": 1
+ },
+ {
+  "s": "The web bundle has an unknown format",
+  "c": 1
+ },
+ {
+  "s": "The web bundle is larger than 4 MiB",
   "c": 1
  },
  {
@@ -45356,6 +46604,14 @@
   "c": 1
  },
  {
+  "s": "This diff is not available right now",
+  "c": 1
+ },
+ {
+  "s": "This draft changed since you opened it",
+  "c": 1
+ },
+ {
   "s": "This draft runs without legacy filters",
   "c": 1
  },
@@ -45369,6 +46625,10 @@
  },
  {
   "s": "This file",
+  "c": 1
+ },
+ {
+  "s": "This file is binary or too large to read here",
   "c": 1
  },
  {
@@ -45460,6 +46720,10 @@
   "c": 1
  },
  {
+  "s": "This move needs credits or a plan",
+  "c": 1
+ },
+ {
   "s": "This name is already in the variables sheet",
   "c": 1
  },
@@ -45528,6 +46792,10 @@
   "c": 1
  },
  {
+  "s": "This page is for Capy ambassadors",
+  "c": 1
+ },
+ {
   "s": "This page stopped rendering. Reload to continue, other tabs are unaffected.",
   "c": 1
  },
@@ -45576,6 +46844,18 @@
   "c": 1
  },
  {
+  "s": "This plugin declares no settings",
+  "c": 1
+ },
+ {
+  "s": "This plugin is already waiting for a confirmation",
+  "c": 1
+ },
+ {
+  "s": "This plugin is no longer available",
+  "c": 1
+ },
+ {
   "s": "This plugin is no longer in the marketplace",
   "c": 1
  },
@@ -45589,6 +46869,10 @@
  },
  {
   "s": "This plugin no longer exists",
+  "c": 1
+ },
+ {
+  "s": "This plugin surface is not available",
   "c": 1
  },
  {
@@ -45628,11 +46912,27 @@
   "c": 1
  },
  {
+  "s": "This replaces your waiting request",
+  "c": 1
+ },
+ {
+  "s": "This request also changed the branch",
+  "c": 1
+ },
+ {
   "s": "This request has expired",
   "c": 1
  },
  {
   "s": "This request is not available",
+  "c": 1
+ },
+ {
+  "s": "This request isn't available",
+  "c": 1
+ },
+ {
+  "s": "This request was already answered",
   "c": 1
  },
  {
@@ -45688,7 +46988,15 @@
   "c": 1
  },
  {
+  "s": "This thread has no diff to show",
+  "c": 1
+ },
+ {
   "s": "This thread has no project, so there is no Setup to show",
+  "c": 1
+ },
+ {
+  "s": "This thread has no repository yet",
   "c": 1
  },
  {
@@ -45752,6 +47060,10 @@
   "c": 1
  },
  {
+  "s": "This X post will not be added again",
+  "c": 1
+ },
+ {
   "s": "Thought",
   "c": 1
  },
@@ -45772,6 +47084,10 @@
   "c": 1
  },
  {
+  "s": "Thread feed listener failed, the transcript continues",
+  "c": 1
+ },
+ {
   "s": "Thread header",
   "c": 1
  },
@@ -45785,6 +47101,10 @@
  },
  {
   "s": "Thread machines",
+  "c": 1
+ },
+ {
+  "s": "Thread marks",
   "c": 1
  },
  {
@@ -45805,10 +47125,6 @@
  },
  {
   "s": "Thread or subagent id",
-  "c": 1
- },
- {
-  "s": "Thread pane tab",
   "c": 1
  },
  {
@@ -45929,6 +47245,10 @@
  },
  {
   "s": "Threads without a project",
+  "c": 1
+ },
+ {
+  "s": "Threads, Captains and projects only named people see",
   "c": 1
  },
  {
@@ -46268,10 +47588,6 @@
   "c": 1
  },
  {
-  "s": "Time: 2026-09-04T15:41:07.213Z",
-  "c": 1
- },
- {
   "s": "Timeout is 1 to 3600 seconds",
   "c": 1
  },
@@ -46345,10 +47661,6 @@
  },
  {
   "s": "To add another computer, use Add a computer in the Capy menu",
-  "c": 1
- },
- {
-  "s": "To do",
   "c": 1
  },
  {
@@ -46428,7 +47740,19 @@
   "c": 1
  },
  {
+  "s": "Tomas",
+  "c": 1
+ },
+ {
   "s": "Too expensive",
+  "c": 1
+ },
+ {
+  "s": "Too large",
+  "c": 1
+ },
+ {
+  "s": "Too large to approve",
   "c": 1
  },
  {
@@ -46472,7 +47796,7 @@
   "c": 1
  },
  {
-  "s": "Tool",
+  "s": "Tool card in a thread",
   "c": 1
  },
  {
@@ -46508,10 +47832,6 @@
   "c": 1
  },
  {
-  "s": "Tooltip",
-  "c": 1
- },
- {
   "s": "Top",
   "c": 1
  },
@@ -46525,6 +47845,10 @@
  },
  {
   "s": "Top-level",
+  "c": 1
+ },
+ {
+  "s": "Topic",
   "c": 1
  },
  {
@@ -46557,14 +47881,6 @@
  },
  {
   "s": "Tracing the 6 died sandboxes across all hosts",
-  "c": 1
- },
- {
-  "s": "track must be a video MediaStreamTrack.",
-  "c": 1
- },
- {
-  "s": "track must be an audio MediaStreamTrack.",
   "c": 1
  },
  {
@@ -46604,11 +47920,27 @@
   "c": 1
  },
  {
+  "s": "Tray",
+  "c": 1
+ },
+ {
+  "s": "Tray at 1440",
+  "c": 1
+ },
+ {
+  "s": "Tray walkthrough",
+  "c": 1
+ },
+ {
   "s": "Tree connector",
   "c": 1
  },
  {
   "s": "tried to create RemoteParticipant for local participant",
+  "c": 1
+ },
+ {
+  "s": "Tried to leave its page, so Capy closed it",
   "c": 1
  },
  {
@@ -46784,6 +48116,10 @@
   "c": 1
  },
  {
+  "s": "Turn on auto review to change what Capy posts",
+  "c": 1
+ },
+ {
   "s": "Turn on automatic reviews first",
   "c": 1
  },
@@ -46893,6 +48229,10 @@
  },
  {
   "s": "Twinkle",
+  "c": 1
+ },
+ {
+  "s": "Two chips have the same id",
   "c": 1
  },
  {
@@ -47156,6 +48496,10 @@
   "c": 1
  },
  {
+  "s": "Undoing minimum severity changes",
+  "c": 1
+ },
+ {
   "s": "Undoing status check changes",
   "c": 1
  },
@@ -47256,15 +48600,15 @@
   "c": 1
  },
  {
+  "s": "Unknown team",
+  "c": 1
+ },
+ {
   "s": "Unknown tool:",
   "c": 1
  },
  {
   "s": "Unlimited credit grant",
-  "c": 1
- },
- {
-  "s": "Unlimited credits",
   "c": 1
  },
  {
@@ -47293,10 +48637,6 @@
  },
  {
   "s": "Unlocks with your first full-price payment",
-  "c": 1
- },
- {
-  "s": "Unmute track",
   "c": 1
  },
  {
@@ -47340,6 +48680,10 @@
   "c": 1
  },
  {
+  "s": "Unpushed commits on other branches, and stashes",
+  "c": 1
+ },
+ {
   "s": "Unreadable Collada document",
   "c": 1
  },
@@ -47373,6 +48717,10 @@
  },
  {
   "s": "Unsent draft",
+  "c": 1
+ },
+ {
+  "s": "Unsettled",
   "c": 1
  },
  {
@@ -47525,6 +48873,10 @@
  },
  {
   "s": "Update keys",
+  "c": 1
+ },
+ {
+  "s": "Update machine server",
   "c": 1
  },
  {
@@ -47760,15 +49112,19 @@
   "c": 1
  },
  {
-  "s": "url must be a string, URL or Request.",
-  "c": 1
- },
- {
   "s": "URL to open on the phone",
   "c": 1
  },
  {
   "s": "Usage cap",
+  "c": 1
+ },
+ {
+  "s": "Usage is delayed",
+  "c": 1
+ },
+ {
+  "s": "Usage period",
   "c": 1
  },
  {
@@ -48076,6 +49432,10 @@
   "c": 1
  },
  {
+  "s": "Variables set on a project, not a member's own or a thread's",
+  "c": 1
+ },
+ {
   "s": "Varint",
   "c": 1
  },
@@ -48153,10 +49513,6 @@
  },
  {
   "s": "Verify Expensely onboarding on device",
-  "c": 1
- },
- {
-  "s": "Verify failed",
   "c": 1
  },
  {
@@ -48268,19 +49624,7 @@
   "c": 1
  },
  {
-  "s": "Video decoder already registered.",
-  "c": 1
- },
- {
-  "s": "Video encoder already registered.",
-  "c": 1
- },
- {
   "s": "Video player",
-  "c": 1
- },
- {
-  "s": "Video tracks are not supported.",
   "c": 1
  },
  {
@@ -48293,6 +49637,10 @@
  },
  {
   "s": "videoSample must be a VideoSample.",
+  "c": 1
+ },
+ {
+  "s": "videoTrack must be an InputVideoTrack.",
   "c": 1
  },
  {
@@ -48357,6 +49705,10 @@
  },
  {
   "s": "View plugin",
+  "c": 1
+ },
+ {
+  "s": "View request",
   "c": 1
  },
  {
@@ -48552,6 +49904,10 @@
   "c": 1
  },
  {
+  "s": "Volkov",
+  "c": 1
+ },
+ {
   "s": "Volume",
   "c": 1
  },
@@ -48592,6 +49948,10 @@
   "c": 1
  },
  {
+  "s": "Wait for the surface to start",
+  "c": 1
+ },
+ {
   "s": "Wait time",
   "c": 1
  },
@@ -48620,6 +49980,14 @@
   "c": 1
  },
  {
+  "s": "Waiting for a cloud machine",
+  "c": 1
+ },
+ {
+  "s": "Waiting for a GitHub or Google connection",
+  "c": 1
+ },
+ {
   "s": "Waiting for a phone",
   "c": 1
  },
@@ -48632,15 +50000,15 @@
   "c": 1
  },
  {
+  "s": "Waiting for Admin approval",
+  "c": 1
+ },
+ {
   "s": "Waiting for an admin to enter organization keys",
   "c": 1
  },
  {
   "s": "Waiting for Codex",
-  "c": 1
- },
- {
-  "s": "Waiting for DNS",
   "c": 1
  },
  {
@@ -48653,14 +50021,6 @@
  },
  {
   "s": "Waiting for more events",
-  "c": 1
- },
- {
-  "s": "Waiting for Revyl approval",
-  "c": 1
- },
- {
-  "s": "Waiting for the connector",
   "c": 1
  },
  {
@@ -48708,6 +50068,10 @@
   "c": 1
  },
  {
+  "s": "Waiting on the owner or a Captain admin",
+  "c": 1
+ },
+ {
   "s": "Waiting on you",
   "c": 1
  },
@@ -48725,10 +50089,6 @@
  },
  {
   "s": "Waits on a person",
-  "c": 1
- },
- {
-  "s": "Waive credit limits and charges for this organization",
   "c": 1
  },
  {
@@ -48852,19 +50212,19 @@
   "c": 1
  },
  {
-  "s": "WAVE does not support subtitles.",
-  "c": 1
- },
- {
-  "s": "WAVE does not support video.",
-  "c": 1
- },
- {
   "s": "Waveform",
   "c": 1
  },
  {
+  "s": "We are fixing this",
+  "c": 1
+ },
+ {
   "s": "We couldn't confirm the payment",
+  "c": 1
+ },
+ {
+  "s": "We reply by email",
   "c": 1
  },
  {
@@ -48881,6 +50241,10 @@
  },
  {
   "s": "Web default model saved",
+  "c": 1
+ },
+ {
+  "s": "Web digest",
   "c": 1
  },
  {
@@ -49052,7 +50416,15 @@
   "c": 1
  },
  {
+  "s": "Weekly limit",
+  "c": 1
+ },
+ {
   "s": "Weekly recap",
+  "c": 1
+ },
+ {
+  "s": "Wei",
   "c": 1
  },
  {
@@ -49100,6 +50472,10 @@
   "c": 1
  },
  {
+  "s": "What every new machine in a project runs and its size",
+  "c": 1
+ },
+ {
   "s": "What happened",
   "c": 1
  },
@@ -49113,6 +50489,10 @@
  },
  {
   "s": "What moved the number",
+  "c": 1
+ },
+ {
+  "s": "What needs doing",
   "c": 1
  },
  {
@@ -49177,6 +50557,10 @@
  },
  {
   "s": "When both options.video.width and options.video.height are provided, options.video.fit must also be provided.",
+  "c": 1
+ },
+ {
+  "s": "When both options.width and options.height are provided, options.fit must also be provided.",
   "c": 1
  },
  {
@@ -49296,6 +50680,10 @@
   "c": 1
  },
  {
+  "s": "Whether a member's threads fall back to Capy credits",
+  "c": 1
+ },
+ {
   "s": "Whether it is on.",
   "c": 1
  },
@@ -49392,10 +50780,6 @@
   "c": 1
  },
  {
-  "s": "Windows machines",
-  "c": 1
- },
- {
   "s": "Windows Medium",
   "c": 1
  },
@@ -49464,6 +50848,10 @@
   "c": 1
  },
  {
+  "s": "Withdraw it and send a smaller change",
+  "c": 1
+ },
+ {
   "s": "WithHeaders cannot wrap an upgrade",
   "c": 1
  },
@@ -49481,6 +50869,10 @@
  },
  {
   "s": "Won't do",
+  "c": 1
+ },
+ {
+  "s": "Won't move, and won't be available afterwards",
   "c": 1
  },
  {
@@ -49632,11 +51024,19 @@
   "c": 1
  },
  {
+  "s": "Write review rules",
+  "c": 1
+ },
+ {
   "s": "Write the importer's writer half",
   "c": 1
  },
  {
   "s": "Writes a guide when someone opens the pull request in Capy",
+  "c": 1
+ },
+ {
+  "s": "Writing a file",
   "c": 1
  },
  {
@@ -49652,11 +51052,19 @@
   "c": 1
  },
  {
+  "s": "Wrote a file",
+  "c": 1
+ },
+ {
   "s": "Wrote signal verdict",
   "c": 1
  },
  {
   "s": "X circle",
+  "c": 1
+ },
+ {
+  "s": "X posts about Capy are added for you",
   "c": 1
  },
  {
@@ -49724,6 +51132,10 @@
   "c": 1
  },
  {
+  "s": "You are a member now",
+  "c": 1
+ },
+ {
   "s": "You can change both in Settings later",
   "c": 1
  },
@@ -49745,6 +51157,10 @@
  },
  {
   "s": "You choose who gets access",
+  "c": 1
+ },
+ {
+  "s": "You declined machine calls for this plugin in this thread",
   "c": 1
  },
  {
@@ -49864,6 +51280,10 @@
   "c": 1
  },
  {
+  "s": "Your 2026 didn't load",
+  "c": 1
+ },
+ {
   "s": "Your account authors, Capy credited as co-author",
   "c": 1
  },
@@ -49912,6 +51332,18 @@
   "c": 1
  },
  {
+  "s": "Your change",
+  "c": 1
+ },
+ {
+  "s": "Your change is still waiting",
+  "c": 1
+ },
+ {
+  "s": "Your change was rejected",
+  "c": 1
+ },
+ {
   "s": "Your changes",
   "c": 1
  },
@@ -49956,11 +51388,15 @@
   "c": 1
  },
  {
-  "s": "Your draft has not been saved",
+  "s": "Your files",
   "c": 1
  },
  {
-  "s": "Your files",
+  "s": "Your files are kept.",
+  "c": 1
+ },
+ {
+  "s": "Your GitHub and Google accounts already count for another Capy account",
   "c": 1
  },
  {
@@ -50068,6 +51504,10 @@
   "c": 1
  },
  {
+  "s": "Your plan could not be checked, try again in a few minutes",
+  "c": 1
+ },
+ {
   "s": "Your plan is active",
   "c": 1
  },
@@ -50081,6 +51521,10 @@
  },
  {
   "s": "Your previous appearance is back",
+  "c": 1
+ },
+ {
+  "s": "Your program",
   "c": 1
  },
  {
@@ -50136,6 +51580,10 @@
   "c": 1
  },
  {
+  "s": "Your year in Capy",
+  "c": 1
+ },
+ {
   "s": "YYYY-MM-DDTHH:mm:ssZ",
   "c": 1
  },
@@ -50149,6 +51597,10 @@
  },
  {
   "s": "Zero data retention models only",
+  "c": 1
+ },
+ {
+  "s": "Zhang",
   "c": 1
  },
  {
